@@ -1,17 +1,19 @@
-## Utah won 4-3 at Minnesota Wild
+## Utah wins 6-5 in a shootout at Nashville, outshooting and out-chancing the Predators
 
-Utah is 13-10-3, 7th in the Central. Game 26 (Nov 25, away): Utah won 4-3; shots on goal Utah 21, MIN 25. Expected goals Utah 2.0, MIN 2.2 (5v5: Utah 1.5, MIN 1.6); replaying every shot by its quality, Utah wins 46% of the time.
+Utah improved to 14-10-3 (31 points) with a 6-5 shootout win over Nashville on Nov 27, its second straight win. Utah had 35 shots on goal to Nashville's 21. Expected goals, which measure the quality of chances, were 4.9 for Utah and 2.5 for Nashville. Utah had 18 dangerous shots (10% or higher chance of scoring) to Nashville's 8. Replaying every shot by its quality, Utah wins this game 83% of the time.
 
 What the numbers showed:
+- **Lineup.** Gregor Biber came in and Nick DeSimone came out compared with the previous game.
+- **Goaltending vs. expected.** Karel Vejmelka allowed 5 goals on 21 shots worth 2.5 expected goals, 2.5 goals worse than expected. Nashville's Juuse Saros allowed 5 on 35 shots worth 4.9 expected goals, 0.1 goals worse than expected.
+- **Special teams.** Neither team scored on the power play (Utah 0, Nashville 0).
+- **Player Impact.** The best in goals were MacKenzie Weegar (+0.99), Clayton Keller (+0.85) and Lawson Crouse (+0.47). The lowest were Vejmelka (-2.48), Jack McBain (-0.54) and Barrett Hayton (-0.54).
+- **Season process vs. results.** Utah has 31 points against 35.2 expected from shot quality. Its season expected goals are 94.2 for and 76.1 against.
 
-- **Scoring.** Dylan Guenther (1G 1A), Lawson Crouse (1G 0A), Logan Cooley (1G 1A, 1 PPG), Dmitri Simashev (1G 0A).
-- **In net.** Jesper Wallstedt (MIN): allowed 4 on 20 shots worth 2.0 expected goals, 2.0 goals worse than expected.
-- **In net.** Karel Vejmelka (UTA): allowed 3 on 25 shots worth 2.2 expected goals, 0.8 goals worse than expected.
-- **Player Impact (goals).** Best: Logan Cooley (+0.90), Dylan Guenther (+0.57), Vincent Trocheck (+0.55). Lowest: Karel Vejmelka (-0.81), Barrett Hayton (-0.47), Jack McBain (-0.32).
-- **Process vs. results.** 29 points vs. 33.5 expected from shot quality; expected goals 89.3 for, 73.6 against.
+**Where Utah stands:** Utah is 10th in the power rankings (likely range 4th-20th), in Tier 3, with a rating of +6.8 standings points per 84 games vs. an average team. The projection is 100 points, with an 80% range of 88-111. Playoff odds are 69%, up from 67%.
 
-**Where Utah stands:** 10th in the power rankings (likely 5th-20th), Tier 3, rated +6.3 standings points per 84 games vs. an average team. Projected 98 points (80% range 87-110), 67% playoff odds, previously 64%.
+**What to watch next:**
+- Saturday, Nov 28, at Dallas (ranked 5th): Utah's win chance is 42%. This is a division game, and both teams are on the second night of a back-to-back.
+- Monday, Nov 30, home vs. Montréal (13th): 56%.
+- Wednesday, Dec 2, home vs. Winnipeg (19th): 61%. This is a division game.
 
-**What to watch next:** Friday at Nashville Predators (Utah 53%); Saturday at Dallas Stars (Utah 41%); Monday vs. Montréal Canadiens (Utah 56%).
-
-*Data note: MoneyPuck data through Nov 25; NHL results through Nov 25. Brief generated automatically from the numbers on this page.*
+*Data note: MoneyPuck data through Nov 27; NHL results through Nov 27.*

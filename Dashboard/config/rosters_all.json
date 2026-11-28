@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-27",
+ "fetched": "2026-11-28",
  "failed": [],
  "teams": {
   "ANA": [
@@ -56,12 +56,6 @@
     "name": "Roger McQueen",
     "pos": "C",
     "number": 95
-   },
-   {
-    "playerId": "8484201",
-    "name": "Nico Myatovic",
-    "pos": "L",
-    "number": 48
    },
    {
     "playerId": "8481754",
@@ -1212,6 +1206,12 @@
     "number": 39
    },
    {
+    "playerId": "8481529",
+    "name": "Trent Miner",
+    "pos": "G",
+    "number": 50
+   },
+   {
     "playerId": "8475809",
     "name": "Scott Wedgewood",
     "pos": "G",
@@ -1456,10 +1456,10 @@
     "number": 23
    },
    {
-    "playerId": "8480879",
-    "name": "Jacob Bernard-Docker",
+    "playerId": "8480196",
+    "name": "Jacob Bryson",
     "pos": "D",
-    "number": 25
+    "number": 78
    },
    {
     "playerId": "8475279",
@@ -3870,6 +3870,12 @@
     "number": 86
    },
    {
+    "playerId": "8482518",
+    "name": "Lucas Mercuri",
+    "pos": "C",
+    "number": 75
+   },
+   {
     "playerId": "8481624",
     "name": "Ilya Mikheyev",
     "pos": "R",
@@ -4396,6 +4402,12 @@
     "name": "Marco Rossi",
     "pos": "C",
     "number": 23
+   },
+   {
+    "playerId": "8481163",
+    "name": "Chase Wouters",
+    "pos": "C",
+    "number": 21
    },
    {
     "playerId": "8478465",
