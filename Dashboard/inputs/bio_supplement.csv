@@ -63,3 +63,5 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8484859,Stian Solberg,D,ANA,2005-12-29,204,"6' 2""",NOR,L,50,D,NHL API player landing 2026-11-20
 8485010,Gregor Biber,D,UTA,2006-08-09,187,"6' 3""",AUT,L,94,D,NHL API player landing 2026-11-28
 8483833,Atley Calvert,C,PIT,2003-09-17,203,"6' 1""",CAN,R,84,C,NHL API player landing 2026-11-28
+8482518,Lucas Mercuri,C,TBL,2002-03-07,227,"6' 3""",CAN,R,75,C,NHL API player landing 2026-11-29
+8485594,Yegor Borikov,R,UTA,2005-08-28,187,"6' 1""",BLR,L,65,R,NHL API player landing 2026-11-29

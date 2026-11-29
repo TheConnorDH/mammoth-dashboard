@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-28",
+ "fetched": "2026-11-29",
  "failed": [],
  "teams": {
   "ANA": [
@@ -1062,12 +1062,6 @@
     "number": 34
    },
    {
-    "playerId": "8484149",
-    "name": "Gavin Brindley",
-    "pos": "C",
-    "number": 54
-   },
-   {
     "playerId": "8486171",
     "name": "T.J. Hughes",
     "pos": "R",
@@ -1204,12 +1198,6 @@
     "name": "Mackenzie Blackwood",
     "pos": "G",
     "number": 39
-   },
-   {
-    "playerId": "8481529",
-    "name": "Trent Miner",
-    "pos": "G",
-    "number": 50
    },
    {
     "playerId": "8475809",
@@ -1558,6 +1546,12 @@
     "name": "Filip Hallander",
     "pos": "C",
     "number": 19
+   },
+   {
+    "playerId": "8483455",
+    "name": "Isaac Howard",
+    "pos": "L",
+    "number": 53
    },
    {
     "playerId": "8475786",
@@ -2544,12 +2538,6 @@
     "number": 3
    },
    {
-    "playerId": "8482806",
-    "name": "William Trudeau",
-    "pos": "D",
-    "number": 85
-   },
-   {
     "playerId": "8482482",
     "name": "Adam Wilsby",
     "pos": "D",
@@ -2774,12 +2762,6 @@
     "name": "J.T. Miller",
     "pos": "C",
     "number": 10
-   },
-   {
-    "playerId": "8481704",
-    "name": "Juuso Parssinen",
-    "pos": "C",
-    "number": 71
    },
    {
     "playerId": "8484210",
@@ -3496,6 +3478,12 @@
     "name": "Philipp Grubauer",
     "pos": "G",
     "number": 31
+   },
+   {
+    "playerId": "8483668",
+    "name": "Nikke Kokko",
+    "pos": "G",
+    "number": 39
    }
   ],
   "SJS": [
@@ -4900,6 +4888,12 @@
     "name": "Charlie Lindgren",
     "pos": "G",
     "number": 79
+   },
+   {
+    "playerId": "8483532",
+    "name": "Clay Stevenson",
+    "pos": "G",
+    "number": 33
    },
    {
     "playerId": "8480313",
