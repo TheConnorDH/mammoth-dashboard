@@ -65,3 +65,4 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8483833,Atley Calvert,C,PIT,2003-09-17,203,"6' 1""",CAN,R,84,C,NHL API player landing 2026-11-28
 8482518,Lucas Mercuri,C,TBL,2002-03-07,227,"6' 3""",CAN,R,75,C,NHL API player landing 2026-11-29
 8485594,Yegor Borikov,R,UTA,2005-08-28,187,"6' 1""",BLR,L,65,R,NHL API player landing 2026-11-29
+8481163,Chase Wouters,C,VAN,2000-02-08,182,"6' 0""",CAN,R,21,C,NHL API player landing 2026-11-30

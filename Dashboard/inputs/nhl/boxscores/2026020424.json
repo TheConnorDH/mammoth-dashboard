@@ -6,7 +6,7 @@
  "uta_score": 4,
  "opp_score": 7,
  "uta_sog": 39,
- "opp_sog": 28,
+ "opp_sog": 29,
  "last_period": "REG",
  "skaters": [
   {
@@ -319,7 +319,7 @@
    "toi": "23:29",
    "fo": 0.0,
    "pim": 0,
-   "blk": 4,
+   "blk": 5,
    "gv": 3,
    "tk": 0,
    "ppg": 0,
@@ -373,8 +373,8 @@
  "goalies": [
   {
    "name": "Sebastian Cossa",
-   "sa": 27,
-   "sv": 21,
+   "sa": 28,
+   "sv": 22,
    "ga": 6,
    "toi": "59:10",
    "start": true,

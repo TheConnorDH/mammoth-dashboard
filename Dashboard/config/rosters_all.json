@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-29",
+ "fetched": "2026-11-30",
  "failed": [],
  "teams": {
   "ANA": [
@@ -162,10 +162,10 @@
   ],
   "BOS": [
    {
-    "playerId": "8479591",
-    "name": "Michael Eyssimont",
+    "playerId": "8482213",
+    "name": "Riley Duran",
     "pos": "C",
-    "number": 81
+    "number": 62
    },
    {
     "playerId": "8479987",
@@ -2028,6 +2028,12 @@
     "number": 47
    },
    {
+    "playerId": "8475752",
+    "name": "Tyler Pitlick",
+    "pos": "C",
+    "number": 19
+   },
+   {
     "playerId": "8485702",
     "name": "Maxim Shabanov",
     "pos": "R",
@@ -2586,6 +2592,12 @@
     "name": "Victor Eklund",
     "pos": "R",
     "number": 38
+   },
+   {
+    "playerId": "8478115",
+    "name": "Pierre Engvall",
+    "pos": "L",
+    "number": 18
    },
    {
     "playerId": "8482476",
@@ -3214,12 +3226,6 @@
     "number": 41
    },
    {
-    "playerId": "8483808",
-    "name": "Andrei Kuzmenko",
-    "pos": "L",
-    "number": 62
-   },
-   {
     "playerId": "8482148",
     "name": "Hendrix Lapierre",
     "pos": "C",
@@ -3728,12 +3734,6 @@
     "name": "Alexey Toropchenko",
     "pos": "R",
     "number": 13
-   },
-   {
-    "playerId": "8477573",
-    "name": "Nathan Walker",
-    "pos": "L",
-    "number": 26
    },
    {
     "playerId": "8482111",
@@ -4422,6 +4422,12 @@
     "number": 17
    },
    {
+    "playerId": "8483467",
+    "name": "Kirill Kudryavtsev",
+    "pos": "D",
+    "number": 59
+   },
+   {
     "playerId": "8476467",
     "name": "Jamie Oleksiak",
     "pos": "D",
@@ -4852,6 +4858,12 @@
     "name": "Martin Fehérváry",
     "pos": "D",
     "number": 42
+   },
+   {
+    "playerId": "8475718",
+    "name": "Justin Holl",
+    "pos": "D",
+    "number": 4
    },
    {
     "playerId": "8484873",
