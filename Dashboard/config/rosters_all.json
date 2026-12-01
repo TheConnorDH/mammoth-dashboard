@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30",
+ "fetched": "2026-12-01",
  "failed": [],
  "teams": {
   "ANA": [
@@ -4190,6 +4190,12 @@
     "name": "Jack McBain",
     "pos": "C",
     "number": 22
+   },
+   {
+    "playerId": "8481827",
+    "name": "Ben McCartney",
+    "pos": "L",
+    "number": 62
    },
    {
     "playerId": "8477070",
