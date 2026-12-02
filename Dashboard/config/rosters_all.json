@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01",
+ "fetched": "2026-12-02",
  "failed": [],
  "teams": {
   "ANA": [
@@ -3360,6 +3360,12 @@
     "number": 7
    },
    {
+    "playerId": "8483442",
+    "name": "Jagger Firkus",
+    "pos": "R",
+    "number": 57
+   },
+   {
     "playerId": "8477919",
     "name": "Frederick Gaudreau",
     "pos": "C",
@@ -3394,6 +3400,12 @@
     "name": "Ben Meyers",
     "pos": "C",
     "number": 59
+   },
+   {
+    "playerId": "8483497",
+    "name": "Jani Nyman",
+    "pos": "R",
+    "number": 38
    },
    {
     "playerId": "8485383",
@@ -3962,12 +3974,6 @@
     "number": 73
    },
    {
-    "playerId": "8482153",
-    "name": "Brendan Brisson",
-    "pos": "C",
-    "number": 90
-   },
-   {
     "playerId": "8484158",
     "name": "Easton Cowan",
     "pos": "R",
@@ -4070,12 +4076,6 @@
     "number": 22
    },
    {
-    "playerId": "8484287",
-    "name": "Cole McWard",
-    "pos": "D",
-    "number": 82
-   },
-   {
     "playerId": "8477541",
     "name": "Dakota Mermis",
     "pos": "D",
@@ -4110,12 +4110,6 @@
     "name": "Chris Tanev",
     "pos": "D",
     "number": 8
-   },
-   {
-    "playerId": "8482515",
-    "name": "Artur Akhtyamov",
-    "pos": "G",
-    "number": 70
    },
    {
     "playerId": "8475683",
@@ -4190,12 +4184,6 @@
     "name": "Jack McBain",
     "pos": "C",
     "number": 22
-   },
-   {
-    "playerId": "8481827",
-    "name": "Ben McCartney",
-    "pos": "L",
-    "number": 62
    },
    {
     "playerId": "8477070",
