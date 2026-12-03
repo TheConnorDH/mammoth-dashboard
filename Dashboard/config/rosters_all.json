@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-02",
+ "fetched": "2026-12-03",
  "failed": [],
  "teams": {
   "ANA": [
@@ -1954,12 +1954,6 @@
     "number": 64
    },
    {
-    "playerId": "8482922",
-    "name": "Kirill Kirsanov",
-    "pos": "D",
-    "number": 78
-   },
-   {
     "playerId": "8476341",
     "name": "Anton Forsberg",
     "pos": "G",
@@ -2112,12 +2106,6 @@
     "number": 32
    },
    {
-    "playerId": "8475717",
-    "name": "Calvin Pickard",
-    "pos": "G",
-    "number": 31
-   },
-   {
     "playerId": "8482661",
     "name": "Jesper Wallstedt",
     "pos": "G",
@@ -2136,12 +2124,6 @@
     "name": "Owen Beck",
     "pos": "C",
     "number": 62
-   },
-   {
-    "playerId": "8482132",
-    "name": "Brett Berard",
-    "pos": "L",
-    "number": 37
    },
    {
     "playerId": "8482737",
@@ -2318,6 +2300,12 @@
     "name": "Arseny Gritsyuk",
     "pos": "R",
     "number": 81
+   },
+   {
+    "playerId": "8484177",
+    "name": "Lenni Hameenaho",
+    "pos": "R",
+    "number": 29
    },
    {
     "playerId": "8480002",
@@ -3080,12 +3068,6 @@
     "number": 17
    },
    {
-    "playerId": "8483787",
-    "name": "Cole Knuble",
-    "pos": "R",
-    "number": 54
-   },
-   {
     "playerId": "8478439",
     "name": "Travis Konecny",
     "pos": "R",
@@ -3206,12 +3188,6 @@
     "name": "Connor Dewar",
     "pos": "C",
     "number": 19
-   },
-   {
-    "playerId": "8482993",
-    "name": "Avery Hayes",
-    "pos": "R",
-    "number": 85
    },
    {
     "playerId": "8485414",
@@ -3790,12 +3766,6 @@
     "number": 55
    },
    {
-    "playerId": "8480157",
-    "name": "Calle Rosen",
-    "pos": "D",
-    "number": 43
-   },
-   {
     "playerId": "8481006",
     "name": "Tyler Tucker",
     "pos": "D",
@@ -3815,6 +3785,12 @@
    }
   ],
   "TBL": [
+   {
+    "playerId": "8481720",
+    "name": "Nick Abruzzese",
+    "pos": "C",
+    "number": 80
+   },
    {
     "playerId": "8478519",
     "name": "Anthony Cirelli",
@@ -3862,6 +3838,12 @@
     "name": "Pontus Holmberg",
     "pos": "R",
     "number": 29
+   },
+   {
+    "playerId": "8483752",
+    "name": "Dominic James",
+    "pos": "C",
+    "number": 17
    },
    {
     "playerId": "8476453",
@@ -4836,6 +4818,12 @@
     "number": 43
    },
    {
+    "playerId": "8483430",
+    "name": "Ryan Chesley",
+    "pos": "D",
+    "number": 41
+   },
+   {
     "playerId": "8479345",
     "name": "Jakob Chychrun",
     "pos": "D",
@@ -4852,12 +4840,6 @@
     "name": "Martin Fehérváry",
     "pos": "D",
     "number": 42
-   },
-   {
-    "playerId": "8475718",
-    "name": "Justin Holl",
-    "pos": "D",
-    "number": 4
    },
    {
     "playerId": "8484873",
