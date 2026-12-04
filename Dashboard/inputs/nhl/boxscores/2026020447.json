@@ -5,8 +5,8 @@
  "away": "WPG",
  "uta_score": 6,
  "opp_score": 5,
- "uta_sog": 38,
- "opp_sog": 30,
+ "uta_sog": 39,
+ "opp_sog": 32,
  "last_period": "SO",
  "skaters": [
   {
@@ -174,7 +174,7 @@
    "pos": "L",
    "g": 1,
    "a": 1,
-   "sog": 1,
+   "sog": 2,
    "hits": 1,
    "toi": "15:35",
    "fo": 0.0,
@@ -373,8 +373,8 @@
  "goalies": [
   {
    "name": "Karel Vejmelka",
-   "sa": 30,
-   "sv": 25,
+   "sa": 32,
+   "sv": 27,
    "ga": 5,
    "toi": "64:32",
    "start": true,

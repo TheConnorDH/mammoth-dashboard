@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03",
+ "fetched": "2026-12-04",
  "failed": [],
  "teams": {
   "ANA": [
@@ -1608,12 +1608,6 @@
     "number": 92
    },
    {
-    "playerId": "8483512",
-    "name": "Matt Savoie",
-    "pos": "C",
-    "number": 22
-   },
-   {
     "playerId": "8480803",
     "name": "Evan Bouchard",
     "pos": "D",
@@ -2716,6 +2710,12 @@
     "number": 28
    },
    {
+    "playerId": "8477320",
+    "name": "Anton Blidh",
+    "pos": "L",
+    "number": 25
+   },
+   {
     "playerId": "8482877",
     "name": "Jaroslav Chmelar",
     "pos": "R",
@@ -3068,6 +3068,12 @@
     "number": 17
    },
    {
+    "playerId": "8483787",
+    "name": "Cole Knuble",
+    "pos": "R",
+    "number": 54
+   },
+   {
     "playerId": "8478439",
     "name": "Travis Konecny",
     "pos": "R",
@@ -3188,6 +3194,12 @@
     "name": "Connor Dewar",
     "pos": "C",
     "number": 19
+   },
+   {
+    "playerId": "8482993",
+    "name": "Avery Hayes",
+    "pos": "R",
+    "number": 85
    },
    {
     "playerId": "8485414",
@@ -3786,12 +3798,6 @@
   ],
   "TBL": [
    {
-    "playerId": "8481720",
-    "name": "Nick Abruzzese",
-    "pos": "C",
-    "number": 80
-   },
-   {
     "playerId": "8478519",
     "name": "Anthony Cirelli",
     "pos": "C",
@@ -4198,12 +4204,6 @@
     "number": 56
    },
    {
-    "playerId": "8485010",
-    "name": "Gregor Biber",
-    "pos": "D",
-    "number": 94
-   },
-   {
     "playerId": "8480084",
     "name": "Nick DeSimone",
     "pos": "D",
@@ -4488,6 +4488,12 @@
     "name": "Tomas Hertl",
     "pos": "C",
     "number": 48
+   },
+   {
+    "playerId": "8482125",
+    "name": "Alexander Holtz",
+    "pos": "R",
+    "number": 10
    },
    {
     "playerId": "8479353",

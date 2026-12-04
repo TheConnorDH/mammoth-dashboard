@@ -1,16 +1,17 @@
-## Utah beats Winnipeg 6-5 in a shootout, with the better of the chances
+## Utah loses 1-6 at Vegas despite an even chance count
 
-Utah is 16-11-3 after 30 games (35 points) and has won two straight. On Dec 2 at home, Utah beat the Winnipeg Jets 6-5 in a shootout. Shots on goal were Utah 38, Winnipeg 30. Expected goals were Utah 4.6, Winnipeg 3.5. Replaying every shot by its quality, Utah wins this game 66% of the time.
+Utah is 16-12-3 (35 points, fifth in the Central) and has lost its last game. On Dec 3 it lost 1-6 to the Vegas Golden Knights on the road. Expected goals were close, Utah 2.4 and Vegas 2.5. Replaying every shot by its quality gives Utah a 48% chance to win. Shots on goal were Utah 23, Vegas 34. Logan Cooley scored Utah's goal.
 
 What the numbers showed:
-- **Lineup.** Logan Cooley came in and Liam O'Brien came out compared with the previous game.
-- **Goaltending vs. expected.** Karel Vejmelka allowed 5 on 30 shots worth 3.5 expected goals, which is 1.5 goals worse than expected.
-- **Special teams.** Power-play goals were Utah 0, Winnipeg 1.
-- **Player Impact.** Best in goals: Kevin Stenlund (+0.68) and Gregor Biber (+0.54). Lowest: Vejmelka (-1.50) and Lawson Crouse (-0.62).
-- **Season process vs. results.** Utah has 35 points vs. 38.5 expected from shot quality.
 
-**Where Utah stands:** 11th in the power rankings (likely range 5th-20th), down from 10th. Utah is in Tier 3, with a rating of +6.3 standings points per 84 games vs. an average team. The projection is 100 points, with an 80% range of 89-111. Playoff odds are 75%, up from 72%.
+- **Lineup changes.** Daniil But, Liam O'Brien and Tomas Lavoie came in. Gregor Biber, Kailer Yamamoto and Nick DeSimone came out.
+- **Goaltending vs. expected.** Sebastian Cossa allowed 5 goals on 33 shots worth 2.5 expected goals, 2.5 goals worse than expected. Adin Hill allowed 1 on 23 shots worth 2.5, 1.5 goals better than expected.
+- **Special teams.** Power play goals were Utah 0, VGK 0.
+- **Player Impact.** Best in goals: Cooley (+1.13), Dylan Guenther (+0.74), Clayton Keller (+0.37). Lowest: Cossa (-2.46), But (-0.69), Kevin Stenlund (-0.57).
+- **Season process vs. results.** Utah has 35 points vs. 39.4 expected from shot quality. Season expected goals are 107.5 for and 90.7 against.
+
+**Where Utah stands:** 13th in the power rankings (likely range 6th-22nd), down from 11th. Tier 3, rated +4.6 standings points per 84 games vs. an average team. Projection: 98 points, 80% range 88-108. Playoff odds are 67%, down from 75%.
 
 **What to watch next:**
-- Thursday, Dec 3, away at Vegas (8th in power rank): Utah win chance 36%. It is the second night of a back-to-back.
-- Saturday, Dec 5, away at Los Angeles (18th): 51%.
+- Saturday, Dec 5, away vs. the Los Angeles Kings (18th): Utah win chance 50%.
+- Thursday, Dec 10, home v
