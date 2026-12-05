@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-04",
+ "fetched": "2026-12-05",
  "failed": [],
  "teams": {
   "ANA": [
@@ -800,6 +800,12 @@
     "number": 43
    },
    {
+    "playerId": "8479423",
+    "name": "Alex Nylander",
+    "pos": "L",
+    "number": 93
+   },
+   {
     "playerId": "8482747",
     "name": "Brennan Othmann",
     "pos": "L",
@@ -1200,6 +1206,12 @@
     "number": 39
    },
    {
+    "playerId": "8484996",
+    "name": "Ilya Nabokov",
+    "pos": "G",
+    "number": 30
+   },
+   {
     "playerId": "8475809",
     "name": "Scott Wedgewood",
     "pos": "G",
@@ -1402,6 +1414,12 @@
     "number": 17
    },
    {
+    "playerId": "8484160",
+    "name": "Nate Danielson",
+    "pos": "C",
+    "number": 29
+   },
+   {
     "playerId": "8479337",
     "name": "Alex DeBrincat",
     "pos": "R",
@@ -1442,12 +1460,6 @@
     "name": "Lucas Raymond",
     "pos": "L",
     "number": 23
-   },
-   {
-    "playerId": "8480196",
-    "name": "Jacob Bryson",
-    "pos": "D",
-    "number": 78
    },
    {
     "playerId": "8475279",
@@ -1582,6 +1594,12 @@
     "name": "Kasperi Kapanen",
     "pos": "R",
     "number": 42
+   },
+   {
+    "playerId": "8482759",
+    "name": "Viljami Marjala",
+    "pos": "L",
+    "number": 57
    },
    {
     "playerId": "8478402",
@@ -2454,6 +2472,12 @@
     "number": 81
    },
    {
+    "playerId": "8475799",
+    "name": "Nino Niederreiter",
+    "pos": "R",
+    "number": 28
+   },
+   {
     "playerId": "8475158",
     "name": "Ryan O'Reilly",
     "pos": "C",
@@ -2500,12 +2524,6 @@
     "name": "Roman Josi",
     "pos": "D",
     "number": 59
-   },
-   {
-    "playerId": "8480950",
-    "name": "Ilya Lyubushkin",
-    "pos": "D",
-    "number": 46
    },
    {
     "playerId": "8480246",
@@ -3396,12 +3414,6 @@
     "number": 38
    },
    {
-    "playerId": "8485383",
-    "name": "Jake O'Brien",
-    "pos": "C",
-    "number": 44
-   },
-   {
     "playerId": "8482713",
     "name": "Mackie Samoskevich",
     "pos": "R",
@@ -3620,12 +3632,6 @@
     "number": 9
    },
    {
-    "playerId": "8484421",
-    "name": "Eric Pohlkamp",
-    "pos": "D",
-    "number": 48
-   },
-   {
     "playerId": "8476885",
     "name": "Jacob Trouba",
     "pos": "D",
@@ -3804,6 +3810,12 @@
     "number": 71
    },
    {
+    "playerId": "8482663",
+    "name": "Dylan Duke",
+    "pos": "L",
+    "number": 53
+   },
+   {
     "playerId": "8483447",
     "name": "Conor Geekie",
     "pos": "C",
@@ -3874,6 +3886,12 @@
     "name": "Sam O'Reilly",
     "pos": "R",
     "number": 23
+   },
+   {
+    "playerId": "8481592",
+    "name": "Jakob Pelletier",
+    "pos": "L",
+    "number": 22
    },
    {
     "playerId": "8478010",
@@ -4636,12 +4654,6 @@
     "number": 7
    },
    {
-    "playerId": "8475799",
-    "name": "Nino Niederreiter",
-    "pos": "R",
-    "number": 62
-   },
-   {
     "playerId": "8482149",
     "name": "Cole Perfetti",
     "pos": "C",
@@ -4694,6 +4706,12 @@
     "name": "Haydn Fleury",
     "pos": "D",
     "number": 24
+   },
+   {
+    "playerId": "8480950",
+    "name": "Ilya Lyubushkin",
+    "pos": "D",
+    "number": null
    },
    {
     "playerId": "8477504",
