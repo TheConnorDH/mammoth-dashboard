@@ -1,16 +1,19 @@
-## Utah loses 1-6 at Vegas, though the chance data was close
+## Utah loses 1-4 at Los Angeles and trails in chance quality
 
-Utah hasn't played since Dec 3, when it lost 1-6 away to the Vegas Golden Knights. The record is 16-12-3 (35 points) after 31 games, with a current streak of L1. Utah is 5th in the Central. Shots on goal were Utah 23, Vegas 33. Expected goals were Utah 2.4 and Vegas 2.5, and at 5v5 they were Utah 1.7 and Vegas 2.4. Dangerous shots (10%+ chance) were Utah 9, Vegas 7. Replaying every shot by its quality, Utah wins 48% of the time.
+Utah (16-13-3, 35 points) lost 1-4 at Los Angeles on Dec 5, its second straight loss. Shots on goal were Utah 24, Los Angeles 35. Expected goals, which measure the quality of chances, were Utah 2.2 and Los Angeles 3.9. Dangerous shots were Utah 5, Los Angeles 19. Replaying every shot by its quality, Utah wins 24% of the time. Zac Jones scored Utah's goal.
 
 What the numbers showed:
+- **Lineup.** Nick DeSimone came in and Tomas Lavoie came out.
+- **Goaltending vs. expected.** Karel Vejmelka allowed 4 goals on 3.9 expected, 0.1 worse than expected. Anton Forsberg was 1.2 goals better than expected.
+- **Special teams.** Power-play goals were Utah 0, Los Angeles 1.
+- **Player Impact.** Best in goals: Kevin Stenlund (+0.70) and MacKenzie Weegar (+0.35). Lowest: Dylan Guenther (-0.45) and Andrew Peeke (-0.39).
+- **Season process vs. results.** Utah has 35 points against 40.0 expected from shot quality.
 
-- **Lineup changes.** Daniil But, Liam O'Brien and Tomas Lavoie came in. Gregor Biber, Kailer Yamamoto and Nick DeSimone came out.
-- **Goaltending vs. expected.** Sebastian Cossa allowed 5 on 33 shots worth 2.5 expected goals, 2.5 goals worse than expected. Vegas's Adin Hill allowed 1 on 23 shots worth 2.5 expected goals, 1.5 goals better than expected.
-- **Special teams.** Power play goals were Utah 0, Vegas 0.
-- **Player Impact.** Best in goals: Logan Cooley (+1.13), Dylan Guenther (+0.74), Clayton Keller (+0.37). Lowest: Cossa (-2.46), But (-0.69), Kevin Stenlund (-0.57).
-- **Season process vs. results.** Utah has 35 points vs. 39.4 expected from shot quality. Season expected goals are 107.5 for and 90.7 against.
+**Where Utah stands:** Power rank 14th (previously 13th), likely range 7th-23rd, Tier 3, rated +3.0 standings points per 84 games vs. an average team. Projection is 96 points, with an 80% range of 85-106. Playoff odds are 58%, down from 66%.
 
-**Where Utah stands:** Power rank 13th (likely range 6th-22nd), down from 11th. Utah is in Tier 3 with a rating of +4.5 standings points per 84 games vs. an average team. The projection is 98 points, with an 80% range of 87-108. Playoff odds are 66%, down from 75%.
+**What to watch next:** All three games are against Central Division opponents.
+- Dec 10, home vs. St. Louis: 59% win chance.
+- Dec 12, at Chicago: 64%.
+- Dec 14, at Colorado: 32%.
 
-**What to watch next:**
-- Satur
+*Data note: MoneyPuck data through Dec 5; NHL results through Dec 5.*

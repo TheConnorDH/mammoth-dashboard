@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05",
+ "fetched": "2026-12-06",
  "failed": [],
  "teams": {
   "ANA": [
@@ -161,12 +161,6 @@
    }
   ],
   "BOS": [
-   {
-    "playerId": "8482213",
-    "name": "Riley Duran",
-    "pos": "C",
-    "number": 62
-   },
    {
     "playerId": "8479987",
     "name": "Morgan Geekie",
@@ -414,6 +408,12 @@
     "name": "Matt Grzelcyk",
     "pos": "D",
     "number": 24
+   },
+   {
+    "playerId": "8478452",
+    "name": "Caleb Jones",
+    "pos": "D",
+    "number": null
    },
    {
     "playerId": "8484305",
@@ -2728,12 +2728,6 @@
     "number": 28
    },
    {
-    "playerId": "8477320",
-    "name": "Anton Blidh",
-    "pos": "L",
-    "number": 25
-   },
-   {
     "playerId": "8482877",
     "name": "Jaroslav Chmelar",
     "pos": "R",
@@ -2828,6 +2822,12 @@
     "name": "Mika Zibanejad",
     "pos": "C",
     "number": 93
+   },
+   {
+    "playerId": "8481743",
+    "name": "Marc Del Gaizo",
+    "pos": "D",
+    "number": 27
    },
    {
     "playerId": "8480434",
@@ -3168,6 +3168,12 @@
     "name": "Cam York",
     "pos": "D",
     "number": 8
+   },
+   {
+    "playerId": "8482783",
+    "name": "Aleksei Kolosov",
+    "pos": "G",
+    "number": 35
    },
    {
     "playerId": "8478435",
@@ -3808,12 +3814,6 @@
     "name": "Anthony Cirelli",
     "pos": "C",
     "number": 71
-   },
-   {
-    "playerId": "8482663",
-    "name": "Dylan Duke",
-    "pos": "L",
-    "number": 53
    },
    {
     "playerId": "8483447",
@@ -4506,12 +4506,6 @@
     "name": "Tomas Hertl",
     "pos": "C",
     "number": 48
-   },
-   {
-    "playerId": "8482125",
-    "name": "Alexander Holtz",
-    "pos": "R",
-    "number": 10
    },
    {
     "playerId": "8479353",
