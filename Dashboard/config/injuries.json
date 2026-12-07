@@ -1,20 +1,20 @@
 {
- "fetched": "2026-12-06",
+ "fetched": "2026-12-07",
  "source": "ESPN injuries feed",
  "ok": true,
  "players": [
   {
    "team": "ANA",
    "teamName": "Anaheim Ducks",
-   "name": "A.J. Greer",
-   "pos": "LW",
-   "status": "Injured Reserve",
-   "ltir": true,
-   "injury": "Upper Body",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-01",
-   "note": "Greer (upper body) was spotted in a non-contact jersey during Tuesday's morning skate, per Derek Lee of The Hockey News.",
-   "detail": "Greer took a major step towards returning from his upper-body injury, as he participated in Tuesday's morning skate in a non-contact jersey for the first time since going down at the start of November. When healthy, the 29-year-old winger has posted four goals, six points, 23 shots on net and 36 hits over 13 appearances this season. His status will be monitored closely over the coming days to see if he's activated from long-term injured reserve. Upon his return, he'll likely occupy a bottom six role on the left wing."
+   "name": "Tim Washe",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Leg",
+   "returnDate": "2026-12-08",
+   "updated": "2026-12-07",
+   "note": "Washe was limited to one shift in the third period during Sunday's game against the Jets due to a cut on his leg, Zach Cavanagh of The Sporting Tribune reports.",
+   "detail": "Washe went to the locker room in the second period of Sunday's matchup and briefly returned to the game in the third period, but he was a bit sore upon his return and sat out for the remainder of the contest. It doesn't seem as though Washe's injury will be a long-term concern, and it seems possible that he'll be able to suit up Tuesday against Ottawa."
   },
   {
    "team": "BOS",
@@ -28,6 +28,19 @@
    "updated": "2026-12-01",
    "note": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal.",
    "detail": "The loss of Lindholm is devastating for Boston, as the veteran center was putting together his best season with the Bruins. Prior to going down, the 31-year-old forward had posted 11 goals, 22 points, a plus-3 rating, 52 shots on net, 16 hits and 11 blocked shots over 26 outings this season. In his absence, Matthew Poitras should see an elevated role in one of Boston's two middle-six center spots. Given his current timeline, Lindholm should have a chance to return prior to the end of the 2026-27 regular season."
+  },
+  {
+   "team": "BUF",
+   "teamName": "Buffalo Sabres",
+   "name": "Josh Norris",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Illness",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-07",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "BUF",
@@ -86,13 +99,13 @@
    "teamName": "Calgary Flames",
    "name": "Brennan Othmann",
    "pos": "LW",
-   "status": "Day-To-Day",
+   "status": "Injured Reserve",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-08",
-   "updated": "2026-12-06",
-   "note": "day-to-day",
-   "detail": "day-to-day"
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-07",
+   "note": "ir",
+   "detail": "ir"
   },
   {
    "team": "CGY",
@@ -151,26 +164,26 @@
    "teamName": "Chicago Blackhawks",
    "name": "Ryan Greene",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "ltir": false,
    "injury": "Illness",
    "returnDate": "2026-12-08",
-   "updated": "2026-12-06",
-   "note": "out",
-   "detail": "out"
+   "updated": "2026-12-07",
+   "note": "The Blackhawks announced Monday that Greene is still dealing with an illness but will travel with the team ahead of Tuesday's game against Pittsburgh, Tracey Myers of NHL.com reports.",
+   "detail": "It's not yet clear whether Greene will be available for Tuesday's matchup against the Penguins or Thursday's game in Winnipeg, but it's at least encouraging that he'll accompany the Blackhawks on their road trip. Across his 29 appearances to begin the regular season, he's recorded two goals, three assists, 28 hits, 11 blocked shots and 10 PIM while averaging 14:30 of ice time."
   },
   {
    "team": "CHI",
    "teamName": "Chicago Blackhawks",
-   "name": "Kevin Korchinski",
+   "name": "Bowen Byram",
    "pos": "D",
-   "status": "Out",
+   "status": "Injured Reserve",
    "ltir": false,
-   "injury": "Undisclosed",
-   "returnDate": "2026-12-12",
-   "updated": "2026-12-05",
-   "note": "Korchinski (undisclosed) will miss some time with the injury he sustained Friday against the Blues, Ben Pope of the Chicago Sun-Times reports.",
-   "detail": "Korchinski was injured in the second period after sustaining a hit. Ethan Del Mastro is poised to rejoin the lineup to replace Korchinski, beginning with Sunday's home game versus the Oilers."
+   "injury": "Upper Body",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-07",
+   "note": "Byram (upper body) will not be with the Blackhawks for their upcoming two-game road trip, Tracey Myers of NHL.com reports Monday.",
+   "detail": "Byram has already missed the Hawks' last 24 contests and will now be shelved for another two. The blueliner has managed one assist in six games this year to go with five shots, nine blocks and two hits. As of now, Byram remains without a clear recovery timeline and has yet to resume practicing with the team."
   },
   {
    "team": "CHI",
@@ -181,9 +194,22 @@
    "ltir": false,
    "injury": "Lower Body",
    "returnDate": "2026-12-12",
-   "updated": "2026-11-27",
-   "note": "Kane (foot) was placed on injured reserve Friday, per the NHL media site.",
-   "detail": "Kane blocked a shot late in Wednesday's 3-1 win over Seattle. He will miss at least the next three games, starting with Friday's matchup against the Rangers. However, it's unclear when he will be ready to return. Kane has registered two goals, 16 assists, 47 shots on net, 11 blocked shots and 11 hits in 22 appearances this season."
+   "updated": "2026-12-07",
+   "note": "Kane (lower body) will not be with the Blackhawks for their upcoming two-game road trip, CHGO Blackhawks reports Monday.",
+   "detail": "Kane has already missed six games due to his lower-body injury and will be out for at least two more. Prior to getting hurt, the veteran winger was riding a six-game point streak during which he has notched one goal and eight assists, including seven power-play points. With Kane still shelved, Anton Frondell and Oliver Moore are likely to continue filling top-six roles."
+  },
+  {
+   "team": "CHI",
+   "teamName": "Chicago Blackhawks",
+   "name": "Kevin Korchinski",
+   "pos": "D",
+   "status": "Out",
+   "ltir": false,
+   "injury": "Upper Body",
+   "returnDate": "2026-12-12",
+   "updated": "2026-12-07",
+   "note": "Korchinski (upper body) was placed on injured reserve Monday.",
+   "detail": "In a corresponding move, Chicago recalled Connor Mackey from AHL Rockford on Monday. Korchinski suffered an upper-body injury in the Blackhawks' 3-0 loss to St. Louis on Friday, and it's unclear when he will be available to return. He has contributed one assist, eight shots on net, three blocked shots and one hit in nine appearances this season."
   },
   {
    "team": "CHI",
@@ -199,30 +225,17 @@
    "detail": "Bedard and the Blackhawks elected to go the surgical route rather than rehabbing with respect to the 21-year-old's shoulder injury, and his recovery timeline has now come into focus. The 2023 No. 1 overall pick was placed on injured reserve Sunday, which freed up a roster spot for the team. Roman Kantserov has been centering the top line of late, and he looked good in that role with six points over the weekend in games against Calgary and Vancouver, so he could be the biggest beneficiary of Bedard's absence."
   },
   {
-   "team": "CHI",
-   "teamName": "Chicago Blackhawks",
-   "name": "Bowen Byram",
-   "pos": "D",
-   "status": "Injured Reserve",
-   "ltir": false,
-   "injury": "Upper Body",
-   "returnDate": "2026-12-20",
-   "updated": "2026-11-21",
-   "note": "Byram (upper body) didn't accompany his teammates on Chicago's three-game road trip, per Mark Lazerus of The Athletic on Saturday.",
-   "detail": "Byram was previously ruled out for Saturday's matchup against Calgary, and he won't be available for Sunday's matchup against Vancouver. It's also doubtful that he will join the team for Wednesday's contest against Seattle. It remains unclear when he will be ready to return."
-  },
-  {
    "team": "COL",
    "teamName": "Colorado Avalanche",
    "name": "Fedor Svechkov",
    "pos": "C",
-   "status": "Day-To-Day",
+   "status": "Out",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-06",
-   "note": "day-to-day",
-   "detail": "day-to-day"
+   "returnDate": "2026-12-08",
+   "updated": "2026-12-07",
+   "note": "Svechkov (lower body) won't play against the Islanders on Monday, according to Corey Masisak of The Denver Post.",
+   "detail": "Svechkov will miss his third straight game, and it's unclear if he will be ready for Tuesday's matchup against St. Louis. He has registered three goals, nine points, 23 shots on net, 16 blocked shots and 20 hits in 27 appearances this campaign."
   },
   {
    "team": "COL",
@@ -284,10 +297,36 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-17",
-   "updated": "2026-12-02",
-   "note": "Faksa (lower body) was placed on injured reserve Wednesday, retroactive to Dec. 1.",
-   "detail": "Faksa suffered a lower-body injury during Tuesday's game against the Kraken when he was hit in the leg by a skate in the second period. He returned to Dallas for further evaluation following the matchup and is officially facing a multi-game absence after landing on injured reserve. Colin Blackwell and Joel Kiviranta are candidates to see increased playing time while Faksa is sidelined."
+   "returnDate": "2027-02-08",
+   "updated": "2026-12-07",
+   "note": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday.",
+   "detail": "Faksa won't require surgery after suffering a lower-body injury in Tuesday's 4-2 win over Seattle, but he is still facing a lengthy absence. He has already missed the last two games after being placed on injured reserve. Faksa has contributed three assists, 17 shots on net, 19 blocked shots and 35 hits in 23 appearances this season."
+  },
+  {
+   "team": "DAL",
+   "teamName": "Dallas Stars",
+   "name": "Matt Duchene",
+   "pos": "C",
+   "status": "Injured Reserve",
+   "ltir": true,
+   "injury": "Abdomen",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-07",
+   "note": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",
+   "detail": "Duchene has been sidelined since the start of the regular season due to a lower-body injury, and he underwent surgery in early October. He was expected to miss approximately another month, but the fact that he's set to resume skating soon suggests that he's progressing toward a return to game action in the coming weeks. A better idea of Duchene's status will likely come into focus once he's cleared for contact, but he's trending in the right direction."
+  },
+  {
+   "team": "DAL",
+   "teamName": "Dallas Stars",
+   "name": "Lian Bichsel",
+   "pos": "D",
+   "status": "Injured Reserve",
+   "ltir": false,
+   "injury": "Lower Body",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-07",
+   "note": "Bichsel (lower body) got onto the ice for the first time Monday, Robert Tiffin of NHL.com reports.",
+   "detail": "At this point, Bichsel could be out of action through the Christmas break considering he has only started skating. Through 18 games this year, the blueliner has yet to find the back of the net while chipping in just one helper. While Bichsel offers some value in leagues that utilize hits and blocks, it's likely not enough to offset his lack of scoring."
   },
   {
    "team": "DAL",
@@ -303,69 +342,17 @@
    "detail": "Dallas also recalled Kyle Burroughs from AHL Texas on Saturday and placed Lian Bichsel (lower body) on injured reserve. Capobianco hasn't played since Oct. 27 against New Jersey. He hasn't earned a point in five appearances this season, but he has registered three shots on net, three blocked shots and two hits."
   },
   {
-   "team": "DAL",
-   "teamName": "Dallas Stars",
-   "name": "Lian Bichsel",
-   "pos": "D",
-   "status": "Injured Reserve",
-   "ltir": false,
-   "injury": "Lower Body",
-   "returnDate": "2026-12-09",
-   "updated": "2026-11-14",
-   "note": "Bichsel (lower body) was placed on injured reserve Saturday.",
-   "detail": "Dallas also recalled Kyle Burroughs from AHL Texas on Saturday and moved Kyle Capobianco (leg) to long-term injured reserve. Bichsel is week-to-week after being injured in Thursday's 8-3 loss to Winnipeg. He has one assist, 10 shots on net, 24 blocked shots and 39 hits in 18 appearances this season."
-  },
-  {
-   "team": "DAL",
-   "teamName": "Dallas Stars",
-   "name": "Matt Duchene",
-   "pos": "C",
-   "status": "Injured Reserve",
-   "ltir": true,
-   "injury": "Abdomen",
-   "returnDate": "2027-01-12",
-   "updated": "2026-10-12",
-   "note": "Duchene will be out for approximately three months after undergoing surgery to repair a core injury, the team announced Monday.",
-   "detail": "The Stars placed Duchene on long-term injured reserve just before the start of the 2026-27 campaign. It remains unclear when he will return, but his new timeline could keep him out until at least mid-January. Duchene posted 16 goals, 45 points and 89 shots on net in 57 regular-season appearances for Dallas in 2025-26."
-  },
-  {
    "team": "DET",
    "teamName": "Detroit Red Wings",
    "name": "Michael Rasmussen",
    "pos": "C",
-   "status": "Day-To-Day",
+   "status": "Out",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-09",
-   "updated": "2026-12-06",
-   "note": "day-to-day",
-   "detail": "day-to-day"
-  },
-  {
-   "team": "DET",
-   "teamName": "Detroit Red Wings",
-   "name": "William Wallinder",
-   "pos": "D",
-   "status": "Day-To-Day",
-   "ltir": false,
-   "injury": "Upper Body",
-   "returnDate": "2026-12-09",
-   "updated": "2026-12-06",
-   "note": "day-to-day",
-   "detail": "day-to-day"
-  },
-  {
-   "team": "DET",
-   "teamName": "Detroit Red Wings",
-   "name": "Simon Edvinsson",
-   "pos": "D",
-   "status": "Injured Reserve",
-   "ltir": false,
-   "injury": "Not Injury Related",
-   "returnDate": "2026-12-09",
-   "updated": "2026-12-05",
-   "note": "Edvinsson (not injury related) won't make his season debut Saturday versus Boston, per the NHL media site.",
-   "detail": "Detroit matched the two-year, $19 million offer sheet Edvinsson signed with Seattle on Tuesday, so the 23-year-old defenseman is eligible to play. However, after missing Detroit's opening 28 games of the 2026-27 campaign, Edvinsson probably needs some time to get into game shape before he'll be inserted into the lineup. He had nine goals, 25 points, 75 PIM, 94 hits and 148 blocks in 72 appearances with the Red Wings in 2025-26."
+   "returnDate": "2026-12-15",
+   "updated": "2026-12-07",
+   "note": "Rasmussen (lower body) will miss at least one week, per Ansar Khan of MLive.com on Monday.",
+   "detail": "Rasmussen sat out Saturday's 6-3 loss to Boston after suffering a lower-body injury in Thursday's 4-0 loss to Colorado. It's unclear when he will be ready to return, but he will miss at least three more games, starting with Wednesday's matchup against New Jersey. Rasmussen has chipped in one goal, three assists, 38 shots on net, 21 blocked shots and 42 hits in 27 appearances this season."
   },
   {
    "team": "DET",
@@ -392,6 +379,19 @@
    "updated": "2026-11-23",
    "note": "Montembeault (lower body), Kirby Dach, Michael Hage, a 2027 first-round pick, a 2029 first-round pick, a 2027 second-round pick and a 2028 fourth-round pick were traded to the Red Wings from the Canadiens on Sunday in exchange for Dylan Larkin, a 2028 second-round pick and a 2027 third-round pick.",
    "detail": "Montembeault hasn't yet appeared in a regular-season game during the 2026-27 campaign, as he sustained a lower-body injury during practice in early October and has been on injured reserve since then. The Canadiens indicated in late October that the netminder had been upgraded to day-to-day, but it's not yet clear when he'll be able to make his season debut. After making a career-high 62 regular-season appearances for Montreal during the 2024-25 campaign, the 30-year-old went 10-8-4 with a 3.43 GAA and .872 save percentage across 25 regular-season outings with the Canadiens last year. The Red W"
+  },
+  {
+   "team": "EDM",
+   "teamName": "Edmonton Oilers",
+   "name": "Mattias Janmark",
+   "pos": "C",
+   "status": "Injured Reserve",
+   "ltir": false,
+   "injury": "Undisclosed",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-06",
+   "note": "Janmark (undisclosed) was loaned to AHL Bakersfield on Sunday for a conditioning stint.",
+   "detail": "Janmark hasn't played since Feb. 25, but he appears to be getting closer to making his 2026-27 season debut. The 33-year-old forward will shake off some rust in the minors and could return to the Oilers' lineup soon if everything goes well during his conditioning loan."
   },
   {
    "team": "EDM",
@@ -446,19 +446,6 @@
    "detail": "Andersen, who signed a one-year, $1 million contract with Edmonton in July, is still rehabbing from a knee injury. He posted a 16-14-5 record with a 3.05 GAA and an .874 save percentage in 35 appearances for Carolina during the 2025-26 regular season. Once he's ready to play in the 2026-27 campaign with the Oilers, Andersen could compete for starts with Tristan Jarry and Devon Levi."
   },
   {
-   "team": "EDM",
-   "teamName": "Edmonton Oilers",
-   "name": "Mattias Janmark",
-   "pos": "C",
-   "status": "Injured Reserve",
-   "ltir": false,
-   "injury": "Undisclosed",
-   "returnDate": "2026-12-27",
-   "updated": "2026-09-29",
-   "note": "Janmark (undisclosed) does not have a timetable for his return from injury.",
-   "detail": "Janmark underwent an undisclosed procedure earlier in the year, but he's currently shelved until further notice. The 33-year-old winger was limited in 2025-26, where he compiled a goal and eight points across 43 regular-season outings. In his absence, Mathieu Joseph and Max Jones are expected to serve as the team's left wingers in the bottom six to open the 2026-27 campaign."
-  },
-  {
    "team": "FLA",
    "teamName": "Florida Panthers",
    "name": "Garnet Hathaway",
@@ -466,10 +453,10 @@
    "status": "Out",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-19",
-   "updated": "2026-11-28",
-   "note": "Hathaway (lower body) is expected to miss the next 1-3 weeks, George Richards of Florida Hockey Now reports Saturday.",
-   "detail": "Hathaway sustained the injury during Friday's game against Washington. He has an assist, 36 PIM and 117 hits in 26 appearances with Florida in 2026-27. Bokondji Imama might play regularly while Hathaway is unavailable."
+   "returnDate": "2026-12-15",
+   "updated": "2026-12-07",
+   "note": "Head coach Paul Maurice said Monday that Hathaway (lower body) is closing in on a return, Jameson Olive of the Panthers' official site reports.",
+   "detail": "Hathaway sustained his lower-body injury in late November and was expected to miss approximately 1-3 weeks. He's within the early range of that timetable and appears to be progressing in his recovery, with Maurice saying that he hopes Hathaway will be able to return during the Panthers' upcoming three-game road trip, which begins Saturday in Detroit."
   },
   {
    "team": "FLA",
@@ -539,28 +526,41 @@
   {
    "team": "MTL",
    "teamName": "Montreal Canadiens",
+   "name": "Ivan Demidov",
+   "pos": "RW",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Undisclosed",
+   "returnDate": "2026-12-08",
+   "updated": "2026-12-07",
+   "note": "day-to-day",
+   "detail": "day-to-day"
+  },
+  {
+   "team": "MTL",
+   "teamName": "Montreal Canadiens",
    "name": "Kaiden Guhle",
    "pos": "D",
-   "status": "Out",
+   "status": "Day-To-Day",
    "ltir": false,
    "injury": "Upper Body",
    "returnDate": "2026-12-08",
-   "updated": "2026-12-06",
-   "note": "out",
-   "detail": "out"
+   "updated": "2026-12-07",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "MTL",
    "teamName": "Montreal Canadiens",
    "name": "Zack Bolduc",
    "pos": "RW",
-   "status": "Day-To-Day",
+   "status": "Out",
    "ltir": false,
    "injury": "Undisclosed",
-   "returnDate": "2026-12-06",
+   "returnDate": "2026-12-14",
    "updated": "2026-12-06",
-   "note": "day-to-day",
-   "detail": "day-to-day"
+   "note": "out",
+   "detail": "out"
   },
   {
    "team": "MTL",
@@ -596,8 +596,8 @@
    "status": "Day-To-Day",
    "ltir": false,
    "injury": "Not Injury Related",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-06",
+   "returnDate": "2026-12-08",
+   "updated": "2026-12-07",
    "note": "day-to-day",
    "detail": "day-to-day"
   },
@@ -606,13 +606,13 @@
    "teamName": "New Jersey Devils",
    "name": "Brett Pesce",
    "pos": "D",
-   "status": "Day-To-Day",
+   "status": "Out",
    "ltir": false,
    "injury": "Neck",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-05",
-   "note": "Pesce sustained an injury to his throat in Saturday's game versus the Penguins, and he was taken to the hospital after the contest, Amanda Stein of the Devils' official site reports.",
-   "detail": "Pesce's injury is similar to the one Anthony Mantha sustained in November, which landed him on long-term injured reserve. It's too soon to tell if Pesce's injury is of a similar severity. Vladislav Kolyachonok would likely enter the lineup if Pesce misses time."
+   "returnDate": "2026-12-09",
+   "updated": "2026-12-07",
+   "note": "Pesce (throat) won't play against the Rangers on Monday.",
+   "detail": "Pesce is still being evaluated after taking a stick to the throat in Saturday's 7-4 win over Pittsburgh. He has collected one goal, 11 points, 24 shots on net, 53 blocked shots and 11 hits in 28 appearances this season."
   },
   {
    "team": "NJ",
@@ -669,15 +669,28 @@
   {
    "team": "NYI",
    "teamName": "New York Islanders",
+   "name": "Logan Stanley",
+   "pos": "D",
+   "status": "Out",
+   "ltir": false,
+   "injury": "Personal",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-07",
+   "note": "out",
+   "detail": "out"
+  },
+  {
+   "team": "NYI",
+   "teamName": "New York Islanders",
    "name": "Ryan Pulock",
    "pos": "D",
-   "status": "Day-To-Day",
+   "status": "Out",
    "ltir": false,
    "injury": "Shoulder",
-   "returnDate": "2026-12-07",
+   "returnDate": "2026-12-10",
    "updated": "2026-12-06",
-   "note": "day-to-day",
-   "detail": "day-to-day"
+   "note": "Pulock (shoulder) will not return in Monday's home clash against the Avalanche, per Andrew Gross of Newsday.",
+   "detail": "Pulock progressed to being a full participant during Sunday's morning skate, but it appears that he'll need a bit more time to recover before making his return. The 32-year-old blueliner is in line to miss his ninth consecutive game in Monday's clash, and in his absence, either Scott Mayfield or Matt Kessel will remain in the lineup. When healthy this season, Pulock has posted four points, a plus-7 rating, 15 shots on net, 12 hits and 30 blocked shots over 17 appearances."
   },
   {
    "team": "NYI",
@@ -717,19 +730,6 @@
    "updated": "2026-10-19",
    "note": "ir",
    "detail": "ir"
-  },
-  {
-   "team": "NYR",
-   "teamName": "New York Rangers",
-   "name": "Adam Fox",
-   "pos": "D",
-   "status": "Day-To-Day",
-   "ltir": false,
-   "injury": "Upper Body",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-06",
-   "note": "day-to-day",
-   "detail": "day-to-day"
   },
   {
    "team": "NYR",
@@ -842,11 +842,11 @@
    "pos": "LW",
    "status": "Out",
    "ltir": false,
-   "injury": "Upper Body",
-   "returnDate": "2026-12-12",
+   "injury": "Jaw",
+   "returnDate": "2027-01-18",
    "updated": "2026-12-06",
-   "note": "out",
-   "detail": "out"
+   "note": "Foegele is out indefinitely due to a fractured jaw, according to Bruce Garrioch of Postmedia on Sunday.",
+   "detail": "Foegele suffered the injury in Saturday's 4-0 win over Tampa Bay, and he will be out for an extended period of time. In 15 appearances this season, he has chipped in one goal, four assists, 16 shots on net and 21 hits."
   },
   {
    "team": "OTT",
@@ -864,6 +864,19 @@
   {
    "team": "PHI",
    "teamName": "Philadelphia Flyers",
+   "name": "Dan Vladar",
+   "pos": "G",
+   "status": "Injured Reserve",
+   "ltir": false,
+   "injury": "Lower Body",
+   "returnDate": "2026-12-29",
+   "updated": "2026-12-07",
+   "note": "Vladar (lower body) is expected to be out of action for 3-4 weeks, Kevin Kurz of The Athletic reports Monday.",
+   "detail": "Vladar has already been placed on injured reserve, but he will now be out at least through the Christmas break. In 15 games this year, the 29-year-old netminder has posted a 5-6-4 record, 3.19 GAA and .877 save percentage. With Vladar on the shelf, Joseph Woll figures to see the bulk of the workload moving forward with Aleksei Kolosov serving as the No. 2 option."
+  },
+  {
+   "team": "PHI",
+   "teamName": "Philadelphia Flyers",
    "name": "Noel Acciari",
    "pos": "C",
    "status": "Day-To-Day",
@@ -877,19 +890,6 @@
   {
    "team": "PHI",
    "teamName": "Philadelphia Flyers",
-   "name": "Dan Vladar",
-   "pos": "G",
-   "status": "Injured Reserve",
-   "ltir": false,
-   "injury": "Lower Body",
-   "returnDate": "2026-12-14",
-   "updated": "2026-12-05",
-   "note": "Vladar (undisclosed) was placed on injured reserve Saturday, Jordan Hall of NBC Sports Philadelphia reports.",
-   "detail": "Vladar will miss Saturday's road matchup against Minnesota, and it's unclear when he will be available to return. Joseph Woll will face the Wild, and he should make most of the starts until Vladar returns. Aleksei Kolosov will serve as the backup after he was recalled from AHL Lehigh Valley on Saturday."
-  },
-  {
-   "team": "PHI",
-   "teamName": "Philadelphia Flyers",
    "name": "Nikita Grebenkin",
    "pos": "RW",
    "status": "Injured Reserve",
@@ -899,6 +899,19 @@
    "updated": "2026-10-10",
    "note": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
    "detail": "Grebenkin's upper-body injury has been revealed to be an issue with his back, which he has successfully had repaired. The 23-year-old winger is expected to miss the majority of the 2026-27 campaign, but his current timeline for return, barring any setbacks, projects him back sometime after the All-Star break in mid-February. When he does return, Grebenkin will look to build off a positive rookie campaign, where he compiled four goals, 14 points, 32 shots on net, 86 hits and 17 blocked shots across 55 regular-season outings in 2025-26."
+  },
+  {
+   "team": "PIT",
+   "teamName": "Pittsburgh Penguins",
+   "name": "Hendrix Lapierre",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Undisclosed",
+   "returnDate": "2026-12-08",
+   "updated": "2026-12-07",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "PIT",
@@ -951,6 +964,19 @@
    "updated": "2026-09-27",
    "note": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
    "detail": "Graves will miss the beginning of the 2026-27 campaign, and it's unclear when he will be ready to return. He contributed one goal, 21 shots on net, 38 blocked shots and 23 hits in 22 regular-season appearances for Pittsburgh in 2025-26."
+  },
+  {
+   "team": "SJ",
+   "teamName": "San Jose Sharks",
+   "name": "Mason Marchment",
+   "pos": "LW",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Lower Body",
+   "returnDate": "2026-12-08",
+   "updated": "2026-12-07",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "SJ",
@@ -1046,13 +1072,39 @@
   {
    "team": "STL",
    "teamName": "St. Louis Blues",
+   "name": "Tyler Tucker",
+   "pos": "D",
+   "status": "Injured Reserve",
+   "ltir": false,
+   "injury": "Knee",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-07",
+   "note": "Tucker (knee) is considered week-to-week, per Lou Korac of NHL.com on Monday.",
+   "detail": "Tucker underwent an arthroscopic procedure on his right knee Sept. 30. He has been progressing, but it remains unclear when he will be ready to make his 2026-27 debut. The 26-year-old blueliner posted three goals, 17 points, 68 shots on net, 51 blocked shots and 100 hits in 69 appearances for the Blues during the 2025-26 regular season."
+  },
+  {
+   "team": "STL",
+   "teamName": "St. Louis Blues",
+   "name": "Dillon Dube",
+   "pos": "C",
+   "status": "Injured Reserve",
+   "ltir": false,
+   "injury": "Neck",
+   "returnDate": "2027-01-02",
+   "updated": "2026-12-07",
+   "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
+   "detail": "Dube suffered a neck injury early in the regular season and was initially expected to miss approximately eight weeks. He's now past that return timetable and isn't yet particularly close to returning to game action. A better idea of when Dube could be in the mix to suit up for games could come into focus once he's cleared for on-ice activities."
+  },
+  {
+   "team": "STL",
+   "teamName": "St. Louis Blues",
    "name": "Pavel Buchnevich",
    "pos": "LW",
    "status": "Day-To-Day",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-05",
+   "returnDate": "2026-12-08",
+   "updated": "2026-12-07",
    "note": "day-to-day",
    "detail": "day-to-day"
   },
@@ -1070,95 +1122,56 @@
    "detail": "Krug's move to long-term injured reserve was partially a financial decision, as it allows the Blues to exceed the salary cap by $4 million. The 35-year-old blueliner hasn't played since the 2023-24 campaign, but he hasn't officially ruled out a return. Regardless of when he decides to hang up his skates, the 13-year NHL veteran will be remembered as an excellent two-way player, as he currently sits at 483 points, 621 hits and 832 blocked shots across 778 regular-season outings."
   },
   {
-   "team": "STL",
-   "teamName": "St. Louis Blues",
-   "name": "Dillon Dube",
-   "pos": "C",
-   "status": "Injured Reserve",
-   "ltir": false,
-   "injury": "Neck",
-   "returnDate": "2026-12-13",
-   "updated": "2026-10-10",
-   "note": "ir",
-   "detail": "ir"
-  },
-  {
-   "team": "STL",
-   "teamName": "St. Louis Blues",
-   "name": "Tyler Tucker",
-   "pos": "D",
-   "status": "Injured Reserve",
-   "ltir": false,
-   "injury": "Knee",
-   "returnDate": "2026-12-12",
-   "updated": "2026-09-30",
-   "note": "Tucker had arthroscopic knee surgery and will be re-assessed in six weeks, the team announced Wednesday.",
-   "detail": "Based on Tucker's timeline, he shouldn't be expected back until mid-November, though it could certainly be longer. With Logan Mailloux (hand) also sidelined long-term, Adam Jiricek could see an extended run on the blue line. For his part, even once cleared to play, Tucker is unlikely to offer much in the way of fantasy value given his limited offensive upside."
-  },
-  {
-   "team": "TB",
-   "teamName": "Tampa Bay Lightning",
-   "name": "Nikita Kucherov",
-   "pos": "RW",
-   "status": "Day-To-Day",
-   "ltir": false,
-   "injury": "Upper Body",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-06",
-   "note": "day-to-day",
-   "detail": "day-to-day"
-  },
-  {
    "team": "TB",
    "teamName": "Tampa Bay Lightning",
    "name": "Anthony Cirelli",
    "pos": "C",
-   "status": "Day-To-Day",
-   "ltir": false,
-   "injury": "Lower Body",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-06",
-   "note": "day-to-day",
-   "detail": "day-to-day"
-  },
-  {
-   "team": "TB",
-   "teamName": "Tampa Bay Lightning",
-   "name": "Sam O'Reilly",
-   "pos": "RW",
-   "status": "Day-To-Day",
-   "ltir": false,
-   "injury": "Lower Body",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-06",
-   "note": "day-to-day",
-   "detail": "day-to-day"
-  },
-  {
-   "team": "TB",
-   "teamName": "Tampa Bay Lightning",
-   "name": "Emil Lilleberg",
-   "pos": "D",
    "status": "Out",
    "ltir": false,
-   "injury": "Undisclosed",
-   "returnDate": "2026-12-12",
-   "updated": "2026-12-06",
+   "injury": "Lower Body",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-07",
    "note": "out",
    "detail": "out"
   },
   {
    "team": "TB",
    "teamName": "Tampa Bay Lightning",
-   "name": "Victor Hedman",
+   "name": "Sam O'Reilly",
+   "pos": "RW",
+   "status": "Out",
+   "ltir": false,
+   "injury": "Lower Body",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-07",
+   "note": "out",
+   "detail": "out"
+  },
+  {
+   "team": "TB",
+   "teamName": "Tampa Bay Lightning",
+   "name": "Nikita Kucherov",
+   "pos": "RW",
+   "status": "Out",
+   "ltir": false,
+   "injury": "Upper Body",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-07",
+   "note": "Kucherov (upper body) will not play in Monday's clash with Columbus, Benjamin Pierce of the Lightning's official site reports.",
+   "detail": "Kucherov will miss his third straight game due to his upper-body problem. With several forwards unavailable, Tristan Allard is expected to make his NHL debut. For his part, the veteran Kucherov has racked up 10 goals and 23 assists, including 11 power-play points, and will continue to offer elite-level fantasy production once given the all-clear."
+  },
+  {
+   "team": "TB",
+   "teamName": "Tampa Bay Lightning",
+   "name": "Emil Lilleberg",
    "pos": "D",
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-05",
-   "note": "Hedman (undisclosed) isn't expected to play Saturday versus Ottawa, per Gabby Shirley of the Lightning's official site.",
-   "detail": "Hedman is set to miss his third straight game. He has four goals and six points in 23 appearances in 2026-27. Hedman's next chance to return is Monday versus Columbus."
+   "returnDate": "2027-01-26",
+   "updated": "2026-12-07",
+   "note": "ir",
+   "detail": "ir"
   },
   {
    "team": "TB",
@@ -1168,7 +1181,7 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-07",
+   "returnDate": "2026-12-10",
    "updated": "2026-12-05",
    "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
    "detail": "Hagel has missed Tampa Bay's past two games and is set to miss his third straight when the Lightning face Ottawa on Saturday. He has 13 goals and 25 points in 22 appearances in 2026-27. Hagel should resume serving in a top-six capacity once he's healthy."
@@ -1181,7 +1194,7 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Illness",
-   "returnDate": "2026-12-07",
+   "returnDate": "2026-12-10",
    "updated": "2026-12-02",
    "note": "ir",
    "detail": "ir"
@@ -1423,28 +1436,54 @@
   {
    "team": "VAN",
    "teamName": "Vancouver Canucks",
+   "name": "Elias Pettersson",
+   "pos": "C",
+   "status": "Injured Reserve",
+   "ltir": false,
+   "injury": "Upper Body",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-07",
+   "note": "Pettersson (upper body) has no timeline in place for his return to the lineup, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
+   "detail": "Pettersson will miss his ninth straight game with an upper-body injury against Washington on Monday. He has been progressing, but it remains unclear when he will be ready to return. Pettersson has collected six goals, 23 points, 30 shots on net, 32 blocked shots and 41 hits in 24 appearances this season."
+  },
+  {
+   "team": "VAN",
+   "teamName": "Vancouver Canucks",
    "name": "Jake DeBrusk",
    "pos": "LW",
-   "status": "Day-To-Day",
+   "status": "Out",
+   "ltir": false,
+   "injury": "Upper Body",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-07",
+   "note": "DeBrusk (upper body) is day-to-day and won't play against Washington on Monday, per Canucks play-by-play announcer Brendan Batchelor.",
+   "detail": "DeBrusk is still being evaluated to determine his return timeline. The Canucks ruled him out for Saturday's 5-2 loss to Dallas with a lower-body injury, but DeBrusk appears to be dealing with an upper-body injury now. He has earned nine goals, 17 points, 68 shots on net and 30 hits in 29 appearances this season."
+  },
+  {
+   "team": "VAN",
+   "teamName": "Vancouver Canucks",
+   "name": "Brendan Gallagher",
+   "pos": "RW",
+   "status": "Injured Reserve",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-06",
-   "note": "day-to-day",
-   "detail": "day-to-day"
+   "returnDate": "2026-12-16",
+   "updated": "2026-12-07",
+   "note": "Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
+   "detail": "Gallagher has yet to score a goal in 21 games this season while recording a mere 26 shots. Even once given the green light, Gallagher is far from a lock to play on a nightly basis and could find himself serving as a healthy scratch as the team tries to get its youngsters some ice time."
   },
   {
    "team": "VAN",
    "teamName": "Vancouver Canucks",
    "name": "Zeev Buium",
    "pos": "D",
-   "status": "Out",
+   "status": "Injured Reserve",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-12",
-   "updated": "2026-12-03",
-   "note": "out",
-   "detail": "out"
+   "returnDate": "2027-01-02",
+   "updated": "2026-12-07",
+   "note": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's Day, Thomas Drance of The Athletic reports.",
+   "detail": "Buium was placed on injured reserve by the Canucks on Monday after missing the last three games due to his lower-body injury, and he's facing a multi-week absence. Kirill Kudryavtsev will likely continue to have opportunities to carve out a role with the Canucks while Buium remains sidelined."
   },
   {
    "team": "VAN",
@@ -1462,38 +1501,12 @@
   {
    "team": "VAN",
    "teamName": "Vancouver Canucks",
-   "name": "Elias Pettersson",
-   "pos": "C",
-   "status": "Injured Reserve",
-   "ltir": false,
-   "injury": "Upper Body",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-03",
-   "note": "Pettersson (upper body) will miss the Canucks' next two games and is without a clear recovery timeline, Jeff Paterson of CanucksArmy.com reports Thursday.",
-   "detail": "Unless Pettersson joins his teammates on the ice soon, he should probably be considered a long shot to face the Capitals on Monday, though he hasn't been officially ruled out. With two more games on the shelf, the 28-year-old center's absence will stretch to at least eight contests. Marco Rossi will likely continue to anchor the Canucks' top line while Pettersson is on the shelf."
-  },
-  {
-   "team": "VAN",
-   "teamName": "Vancouver Canucks",
-   "name": "Brendan Gallagher",
-   "pos": "RW",
-   "status": "Injured Reserve",
-   "ltir": false,
-   "injury": "Lower Body",
-   "returnDate": "2026-12-12",
-   "updated": "2026-11-21",
-   "note": "Gallagher (lower body) was placed on injured reserve Saturday.",
-   "detail": "Gallagher will miss at least the next three games, starting with Saturday's matchup against Minnesota, but it's unclear when he will be ready to return. He has collected three assists, 26 shots on net, eight blocked shots and 32 hits in 21 appearances this campaign."
-  },
-  {
-   "team": "VAN",
-   "teamName": "Vancouver Canucks",
    "name": "Guillaume Brisebois",
    "pos": "D",
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Undisclosed",
-   "returnDate": "2026-12-07",
+   "returnDate": "2026-12-26",
    "updated": "2026-11-13",
    "note": "ir",
    "detail": "ir"
@@ -1553,25 +1566,12 @@
   {
    "team": "WSH",
    "teamName": "Washington Capitals",
-   "name": "Rasmus Sandin",
-   "pos": "D",
-   "status": "Injured Reserve",
-   "ltir": true,
-   "injury": "Knee",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-01",
-   "note": "Sandin (knee) won't be activated from long-term injured reserve to play in Tuesday's home clash against the Canucks, per Tom Gulitti of NHL.com.",
-   "detail": "While Sandin won't make his season debut Tuesday, he's been making progress and is hopeful to return during the team's upcoming six-game road trip. Across 73 regular-season appearances in the 2025-26 campaign, the 26-year-old blueliner compiled five goals, 29 points, a plus-4 rating, 90 shots on net, 88 hits and 127 blocked shots. Upon his return, he should provide a solid boost to the Caps' defensive core, given his solid two-way skill. His first chance to return during the team's upcoming road trip out west is Thursday's clash in Edmonton."
-  },
-  {
-   "team": "WSH",
-   "teamName": "Washington Capitals",
    "name": "Jakob Chychrun",
    "pos": "D",
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-07",
+   "returnDate": "2026-12-10",
    "updated": "2026-11-30",
    "note": "Chychrun (upper body) was placed on injured reserve Monday.",
    "detail": "Washington recalled Justin Holl from AHL Hershey on Monday in a corresponding move. Chychrun will miss at least the next three games, starting with Tuesday's matchup against Vancouver, but it's unclear when he will be available to return. He suffered an upper-body injury in Saturday's 4-1 win over St. Louis. The 28-year-old blueliner has amassed three goals, 16 points, 72 shots on net, 40 blocked shots and 15 hits in 24 appearances this season. With Chychrun unavailable, Cole Hutson could get an extended look on the Capitals' top power-play unit."
@@ -1630,38 +1630,6 @@
   }
  ],
  "activated": [
-  {
-   "team": "CGY",
-   "teamName": "Calgary Flames",
-   "name": "Connor Zary",
-   "pos": "C",
-   "injury": "Knee",
-   "since": "2026-11-22"
-  },
-  {
-   "team": "NYR",
-   "teamName": "New York Rangers",
-   "name": "Sean Durzi",
-   "pos": "D",
-   "injury": "Lower Body",
-   "since": "2026-11-22"
-  },
-  {
-   "team": "SEA",
-   "teamName": "Seattle Kraken",
-   "name": "Curtis Douglas",
-   "pos": "C",
-   "injury": "Upper Body",
-   "since": "2026-11-22"
-  },
-  {
-   "team": "WPG",
-   "teamName": "Winnipeg Jets",
-   "name": "Elias Salomonsson",
-   "pos": "D",
-   "injury": "Personal",
-   "since": "2026-11-22"
-  },
   {
    "team": "DET",
    "teamName": "Detroit Red Wings",
@@ -1887,14 +1855,6 @@
    "since": "2026-11-30"
   },
   {
-   "team": "MTL",
-   "teamName": "Montreal Canadiens",
-   "name": "Ivan Demidov",
-   "pos": "RW",
-   "injury": "Ankle",
-   "since": "2026-11-30"
-  },
-  {
    "team": "PIT",
    "teamName": "Pittsburgh Penguins",
    "name": "Bryan Rust",
@@ -2005,6 +1965,38 @@
    "pos": "RW",
    "injury": "Upper Body",
    "since": "2026-12-06"
+  },
+  {
+   "team": "ANA",
+   "teamName": "Anaheim Ducks",
+   "name": "A.J. Greer",
+   "pos": "LW",
+   "injury": "Upper Body",
+   "since": "2026-12-07"
+  },
+  {
+   "team": "DET",
+   "teamName": "Detroit Red Wings",
+   "name": "Simon Edvinsson",
+   "pos": "D",
+   "injury": "Not Injury Related",
+   "since": "2026-12-07"
+  },
+  {
+   "team": "TB",
+   "teamName": "Tampa Bay Lightning",
+   "name": "Victor Hedman",
+   "pos": "D",
+   "injury": "Lower Body",
+   "since": "2026-12-07"
+  },
+  {
+   "team": "WSH",
+   "teamName": "Washington Capitals",
+   "name": "Rasmus Sandin",
+   "pos": "D",
+   "injury": "Knee",
+   "since": "2026-12-07"
   }
  ]
 }
