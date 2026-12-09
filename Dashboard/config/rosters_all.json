@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08",
+ "fetched": "2026-12-09",
  "failed": [],
  "teams": {
   "ANA": [
@@ -80,6 +80,12 @@
     "name": "Frank Vatrano",
     "pos": "R",
     "number": 77
+   },
+   {
+    "playerId": "8484238",
+    "name": "Anton Wahlberg",
+    "pos": "C",
+    "number": 24
    },
    {
     "playerId": "8485512",
@@ -220,6 +226,12 @@
     "name": "Matthew Poitras",
     "pos": "C",
     "number": 51
+   },
+   {
+    "playerId": "8482634",
+    "name": "Alex Steeves",
+    "pos": "C",
+    "number": 21
    },
    {
     "playerId": "8478401",
@@ -1062,12 +1074,6 @@
   ],
   "COL": [
    {
-    "playerId": "8481550",
-    "name": "Adam Beckman",
-    "pos": "L",
-    "number": 34
-   },
-   {
     "playerId": "8486171",
     "name": "T.J. Hughes",
     "pos": "R",
@@ -1108,12 +1114,6 @@
     "name": "Nathan MacKinnon",
     "pos": "C",
     "number": 29
-   },
-   {
-    "playerId": "8482953",
-    "name": "Taylor Makar",
-    "pos": "L",
-    "number": 16
    },
    {
     "playerId": "8480039",
@@ -1560,12 +1560,6 @@
     "number": 19
    },
    {
-    "playerId": "8483455",
-    "name": "Isaac Howard",
-    "pos": "L",
-    "number": 53
-   },
-   {
     "playerId": "8475786",
     "name": "Zach Hyman",
     "pos": "L",
@@ -1752,12 +1746,6 @@
     "name": "Sam Reinhart",
     "pos": "C",
     "number": 13
-   },
-   {
-    "playerId": "8481655",
-    "name": "Cole Schwindt",
-    "pos": "R",
-    "number": 79
    },
    {
     "playerId": "8480801",
@@ -2016,6 +2004,12 @@
     "number": 71
    },
    {
+    "playerId": "8479580",
+    "name": "Dylan Gambrell",
+    "pos": "C",
+    "number": 23
+   },
+   {
     "playerId": "8477451",
     "name": "Ryan Hartman",
     "pos": "R",
@@ -2032,12 +2026,6 @@
     "name": "Michael McCarron",
     "pos": "C",
     "number": 47
-   },
-   {
-    "playerId": "8475752",
-    "name": "Tyler Pitlick",
-    "pos": "C",
-    "number": 19
    },
    {
     "playerId": "8485702",
@@ -2344,6 +2332,12 @@
     "number": 39
    },
    {
+    "playerId": "8483397",
+    "name": "Marc McLaughlin",
+    "pos": "C",
+    "number": 21
+   },
+   {
     "playerId": "8478414",
     "name": "Timo Meier",
     "pos": "R",
@@ -2362,6 +2356,12 @@
     "number": 17
    },
    {
+    "playerId": "8484834",
+    "name": "Ben Steeves",
+    "pos": "L",
+    "number": 68
+   },
+   {
     "playerId": "8479362",
     "name": "Riley Tufte",
     "pos": "L",
@@ -2378,6 +2378,12 @@
     "name": "Brenden Dillon",
     "pos": "D",
     "number": 5
+   },
+   {
+    "playerId": "8482194",
+    "name": "Ethan Edwards",
+    "pos": "D",
+    "number": 73
    },
    {
     "playerId": "8476462",
@@ -2606,6 +2612,12 @@
     "number": 18
    },
    {
+    "playerId": "8483441",
+    "name": "Quinn Finley",
+    "pos": "L",
+    "number": null
+   },
+   {
     "playerId": "8482476",
     "name": "Emil Heineman",
     "pos": "L",
@@ -2646,12 +2658,6 @@
     "name": "Kyle Palmieri",
     "pos": "C",
     "number": 21
-   },
-   {
-    "playerId": "8484221",
-    "name": "Calum Ritchie",
-    "pos": "C",
-    "number": 64
    },
    {
     "playerId": "8475170",
@@ -2734,6 +2740,12 @@
     "number": 28
    },
    {
+    "playerId": "8477320",
+    "name": "Anton Blidh",
+    "pos": "L",
+    "number": 25
+   },
+   {
     "playerId": "8482877",
     "name": "Jaroslav Chmelar",
     "pos": "R",
@@ -2750,6 +2762,12 @@
     "name": "Pavel Dorofeyev",
     "pos": "R",
     "number": 16
+   },
+   {
+    "playerId": "8475413",
+    "name": "Justin Dowling",
+    "pos": "C",
+    "number": 37
    },
    {
     "playerId": "8478446",
@@ -2834,12 +2852,6 @@
     "name": "Mika Zibanejad",
     "pos": "C",
     "number": 93
-   },
-   {
-    "playerId": "8481743",
-    "name": "Marc Del Gaizo",
-    "pos": "D",
-    "number": 27
    },
    {
     "playerId": "8480434",
@@ -3028,6 +3040,12 @@
     "name": "Jordan Spence",
     "pos": "D",
     "number": 10
+   },
+   {
+    "playerId": "8484759",
+    "name": "Carter Yakemchuk",
+    "pos": "D",
+    "number": 26
    },
    {
     "playerId": "8482245",
@@ -3232,12 +3250,6 @@
     "number": 19
    },
    {
-    "playerId": "8482993",
-    "name": "Avery Hayes",
-    "pos": "R",
-    "number": 85
-   },
-   {
     "playerId": "8485414",
     "name": "Ben Kindel",
     "pos": "C",
@@ -3424,12 +3436,6 @@
     "name": "Ben Meyers",
     "pos": "C",
     "number": 59
-   },
-   {
-    "playerId": "8483497",
-    "name": "Jani Nyman",
-    "pos": "R",
-    "number": 38
    },
    {
     "playerId": "8482713",
@@ -3816,12 +3822,6 @@
   ],
   "TBL": [
    {
-    "playerId": "8484310",
-    "name": "Tristan Allard",
-    "pos": "L",
-    "number": 13
-   },
-   {
     "playerId": "8478519",
     "name": "Anthony Cirelli",
     "pos": "C",
@@ -4004,6 +4004,12 @@
     "number": 24
    },
    {
+    "playerId": "8485467",
+    "name": "Luke Haymes",
+    "pos": "C",
+    "number": 37
+   },
+   {
     "playerId": "8478057",
     "name": "Dakota Joshua",
     "pos": "C",
@@ -4074,6 +4080,12 @@
     "name": "Nick Blankenburg",
     "pos": "D",
     "number": 3
+   },
+   {
+    "playerId": "8484464",
+    "name": "Noah Chadwick",
+    "pos": "D",
+    "number": 58
    },
    {
     "playerId": "8475171",

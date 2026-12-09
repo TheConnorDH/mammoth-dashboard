@@ -1,19 +1,17 @@
-## Utah loses 1-4 at Los Angeles, with the chance data favoring the home side
+## Utah lost 1-4 at Los Angeles Kings
 
-Utah hasn't played since Dec 5, when it lost 1-4 to the Los Angeles Kings on the road. The record is now 16-13-3 (35 points in 32 games), and Utah is on a two-game losing streak (L2). Los Angeles had more shots on goal (36 to 24) and more expected goals (3.9 to 2.2). Dangerous shots (10% or higher chance of scoring) were Utah 5, LAK 19. Replaying every shot by its quality, Utah's chance of winning was 24%, assuming average finishing and goaltending.
+Utah is 16-13-3, 6th in the Central. Game 32 (Dec 5, away): Utah lost 1-4; shots on goal Utah 24, LAK 36. Expected goals Utah 2.2, LAK 3.9 (5v5: Utah 1.8, LAK 2.3); replaying every shot by its quality, Utah wins 24% of the time.
 
 What the numbers showed:
-- **Lineup.** Nick DeSimone came in and Tomas Lavoie came out compared with the previous game.
-- **Goaltending vs. expected.** Karel Vejmelka allowed 4 goals on 3.9 expected, 0.1 goals worse than expected. Anton Forsberg (LAK) allowed 1 goal on 2.2 expected, 1.2 goals better than expected.
-- **Special teams.** Power-play goals were Utah 0, LAK 1.
-- **Player Impact.** The best marks in goals were Kevin Stenlund (+0.70), MacKenzie Weegar (+0.35) and Zac Jones (+0.18). The lowest were Dylan Guenther (-0.45), Andrew Peeke (-0.39) and Jack McBain (-0.36).
-- **Season process vs. results.** Utah has 35 points against 40.0 expected from shot quality. Season expected goals are 109.7 for and 94.6 against.
 
-**Where Utah stands:** Power rank 14th (likely range 7th-23rd), down from 13th, in Tier 3. The rating is +2.9 standings points per 84 games vs. an average team. The projection is 96 points, with an 80% range of 85-106. Playoff odds are 58%, down from 66%. Utah is 6th in the Central Division.
+- **Scoring.** Zac Jones (1G 0A).
+- **In net.** Anton Forsberg (LAK): allowed 1 on 24 shots worth 2.2 expected goals, 1.2 goals better than expected.
+- **In net.** Karel Vejmelka (UTA): allowed 4 on 36 shots worth 4.0 expected goals, 0.0 goals worse than expected.
+- **Player Impact (goals).** Best: Kevin Stenlund (+0.71), MacKenzie Weegar (+0.36), Zac Jones (+0.19). Lowest: Dylan Guenther (-0.44), Jack McBain (-0.38), Andrew Peeke (-0.38).
+- **Process vs. results.** 35 points vs. 40.0 expected from shot quality; expected goals 109.7 for, 94.8 against.
 
-**What to watch next:** All three games are against Central Division opponents, and none is a back-to-back.
-- Thursday, Dec 10, home vs. St. Louis Blues (21st in power rank): Utah win chance 59%.
-- Saturday, Dec 12, at Chicago Blackhawks (31st): 64%.
-- Monday, Dec 14, at Colorado Avalanche (2nd): 32%.
+**Where Utah stands:** 14th in the power rankings (likely 7th-23rd), Tier 4, rated +2.9 standings points per 84 games vs. an average team. Projected 96 points (80% range 85-106), 58% playoff odds, previously 66%.
 
-*Data note: MoneyPuck data through Dec 5; NHL results through Dec 7.*
+**What to watch next:** Thursday vs. St. Louis Blues (Utah 59%); Saturday at Chicago Blackhawks (Utah 64%); Monday at Colorado Avalanche (Utah 32%).
+
+*Data note: MoneyPuck data through Dec 5; NHL results through Dec 8. Brief generated automatically from the numbers on this page.*

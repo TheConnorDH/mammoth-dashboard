@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07",
+ "fetched": "2026-12-08",
  "source": "ESPN injuries feed",
  "ok": true,
  "players": [
@@ -310,7 +310,7 @@
    "status": "Injured Reserve",
    "ltir": true,
    "injury": "Abdomen",
-   "returnDate": "2026-12-27",
+   "returnDate": "2027-01-12",
    "updated": "2026-12-07",
    "note": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",
    "detail": "Duchene has been sidelined since the start of the regular season due to a lower-body injury, and he underwent surgery in early October. He was expected to miss approximately another month, but the fact that he's set to resume skating soon suggests that he's progressing toward a return to game action in the coming weeks. A better idea of Duchene's status will likely come into focus once he's cleared for contact, but he's trending in the right direction."
@@ -840,13 +840,13 @@
    "teamName": "Ottawa Senators",
    "name": "Warren Foegele",
    "pos": "LW",
-   "status": "Out",
+   "status": "Injured Reserve",
    "ltir": false,
    "injury": "Jaw",
    "returnDate": "2027-01-18",
-   "updated": "2026-12-06",
-   "note": "Foegele is out indefinitely due to a fractured jaw, according to Bruce Garrioch of Postmedia on Sunday.",
-   "detail": "Foegele suffered the injury in Saturday's 4-0 win over Tampa Bay, and he will be out for an extended period of time. In 15 appearances this season, he has chipped in one goal, four assists, 16 shots on net and 21 hits."
+   "updated": "2026-12-07",
+   "note": "ir",
+   "detail": "ir"
   },
   {
    "team": "OTT",
@@ -869,7 +869,7 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-29",
+   "returnDate": "2027-01-03",
    "updated": "2026-12-07",
    "note": "Vladar (lower body) is expected to be out of action for 3-4 weeks, Kevin Kurz of The Athletic reports Monday.",
    "detail": "Vladar has already been placed on injured reserve, but he will now be out at least through the Christmas break. In 15 games this year, the 29-year-old netminder has posted a 5-6-4 record, 3.19 GAA and .877 save percentage. With Vladar on the shelf, Joseph Woll figures to see the bulk of the workload moving forward with Aleksei Kolosov serving as the No. 2 option."
@@ -1630,30 +1630,6 @@
   }
  ],
  "activated": [
-  {
-   "team": "DET",
-   "teamName": "Detroit Red Wings",
-   "name": "Dylan Larkin",
-   "pos": "C",
-   "injury": "Suspension",
-   "since": "2026-11-23"
-  },
-  {
-   "team": "MIN",
-   "teamName": "Minnesota Wild",
-   "name": "Filip Gustavsson",
-   "pos": "G",
-   "injury": "Hip",
-   "since": "2026-11-23"
-  },
-  {
-   "team": "MTL",
-   "teamName": "Montreal Canadiens",
-   "name": "Sam Montembeault",
-   "pos": "G",
-   "injury": "Lower Body",
-   "since": "2026-11-23"
-  },
   {
    "team": "UTA",
    "teamName": "Utah Mammoth",
