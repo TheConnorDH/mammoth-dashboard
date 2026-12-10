@@ -1,17 +1,21 @@
-## Utah lost 1-4 at Los Angeles Kings
+## Utah lost 1-4 at Los Angeles on Dec 5 and was outchanced
 
-Utah is 16-13-3, 6th in the Central. Game 32 (Dec 5, away): Utah lost 1-4; shots on goal Utah 24, LAK 36. Expected goals Utah 2.2, LAK 3.9 (5v5: Utah 1.8, LAK 2.3); replaying every shot by its quality, Utah wins 24% of the time.
+Utah hasn't played since Dec 5, when it lost 1-4 to the Los Angeles Kings on the road. The team is 16-13-3 with 35 points after 32 games, on a two-game losing streak (L2), and sits 6th in the Central Division. Shots on goal were Utah 24, Los Angeles 36. Expected goals were Utah 2.2, Los Angeles 3.9. Replaying every shot by its quality, Utah wins this game 24% of the time. Zac Jones scored Utah's goal, with assists from Kevin Stenlund and MacKenzie Weegar.
 
 What the numbers showed:
 
-- **Scoring.** Zac Jones (1G 0A).
-- **In net.** Anton Forsberg (LAK): allowed 1 on 24 shots worth 2.2 expected goals, 1.2 goals better than expected.
-- **In net.** Karel Vejmelka (UTA): allowed 4 on 36 shots worth 4.0 expected goals, 0.0 goals worse than expected.
-- **Player Impact (goals).** Best: Kevin Stenlund (+0.71), MacKenzie Weegar (+0.36), Zac Jones (+0.19). Lowest: Dylan Guenther (-0.44), Jack McBain (-0.38), Andrew Peeke (-0.38).
-- **Process vs. results.** 35 points vs. 40.0 expected from shot quality; expected goals 109.7 for, 94.8 against.
+- **Lineup.** Nick DeSimone came in and Tomas Lavoie came out compared with the previous game.
+- **Goaltending vs. expected.** Karel Vejmelka allowed 4 goals on 36 shots worth 4.0 expected goals, so he performed as expected. Anton Forsberg (LAK) was 1.2 goals better than expected.
+- **Chance quality.** Los Angeles had 19 dangerous shots (10%+ chance) to Utah's 5. At 5v5, expected goals were Utah 1.8, Los Angeles 2.3.
+- **Special teams.** Power-play goals were Utah 0, Los Angeles 1.
+- **Player Impact.** Best in goals: Stenlund (+0.71), Weegar (+0.36), Jones (+0.19). Lowest: Dylan Guenther (-0.44), Jack McBain (-0.38), Andrew Peeke (-0.38).
+- **Season process vs. results.** Utah has 35 points against 40.0 expected from shot quality. Season expected goals are 109.7 for and 94.8 against.
 
-**Where Utah stands:** 14th in the power rankings (likely 7th-23rd), Tier 4, rated +2.9 standings points per 84 games vs. an average team. Projected 96 points (80% range 85-106), 58% playoff odds, previously 66%.
+**Where Utah stands:** Power rank 14th (likely range 7th-23rd), down from 13th. Tier 4. Rating is +2.9 standings points per 84 games vs. an average team. Projection is 96 points, with an 80% range of 85-106. Playoff odds are 58%, down from 66%.
 
-**What to watch next:** Thursday vs. St. Louis Blues (Utah 59%); Saturday at Chicago Blackhawks (Utah 64%); Monday at Colorado Avalanche (Utah 32%).
+**What to watch next:** All three games are against Central Division teams.
+- Thursday, Dec 10, home vs. St. Louis Blues (20th): 59% Utah win chance.
+- Saturday, Dec 12, at Chicago Blackhawks (31st): 64%.
+- Monday, Dec 14, at Colorado Avalanche (2nd): 32%.
 
-*Data note: MoneyPuck data through Dec 5; NHL results through Dec 8. Brief generated automatically from the numbers on this page.*
+*Data note: MoneyPuck data through Dec 5; NHL results through Dec 8.*
