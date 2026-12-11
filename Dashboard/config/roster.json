@@ -1,5 +1,5 @@
 {
- "source": "NHL API roster, 2026-12-10",
+ "source": "NHL API roster, 2026-12-11",
  "players": [
   {
    "name": "Yegor Borikov",
@@ -9,15 +9,6 @@
    "height": "6' 1\"",
    "weight": 187,
    "playerId": "8485594"
-  },
-  {
-   "name": "Daniil But",
-   "pos": "L",
-   "number": 50,
-   "shoots": "R",
-   "height": "6' 5\"",
-   "weight": 203,
-   "playerId": "8484388"
   },
   {
    "name": "Michael Carcone",
@@ -144,15 +135,6 @@
    "height": "6' 2\"",
    "weight": 194,
    "playerId": "8480084"
-  },
-  {
-   "name": "Artem Duda",
-   "pos": "D",
-   "number": 84,
-   "shoots": "L",
-   "height": "6' 1\"",
-   "weight": 187,
-   "playerId": "8483436"
   },
   {
    "name": "Zac Jones",

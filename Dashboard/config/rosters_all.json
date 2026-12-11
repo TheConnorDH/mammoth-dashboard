@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10",
+ "fetched": "2026-12-11",
  "failed": [],
  "teams": {
   "ANA": [
@@ -408,12 +408,6 @@
     "name": "Matt Grzelcyk",
     "pos": "D",
     "number": 24
-   },
-   {
-    "playerId": "8478452",
-    "name": "Caleb Jones",
-    "pos": "D",
-    "number": null
    },
    {
     "playerId": "8484305",
@@ -2362,12 +2356,6 @@
     "number": 68
    },
    {
-    "playerId": "8479362",
-    "name": "Riley Tufte",
-    "pos": "L",
-    "number": 10
-   },
-   {
     "playerId": "8480990",
     "name": "Declan Chisholm",
     "pos": "D",
@@ -2615,7 +2603,7 @@
     "playerId": "8483441",
     "name": "Quinn Finley",
     "pos": "L",
-    "number": null
+    "number": 12
    },
    {
     "playerId": "8482476",
@@ -2762,12 +2750,6 @@
     "name": "Pavel Dorofeyev",
     "pos": "R",
     "number": 16
-   },
-   {
-    "playerId": "8475413",
-    "name": "Justin Dowling",
-    "pos": "C",
-    "number": 37
    },
    {
     "playerId": "8478446",
@@ -3040,12 +3022,6 @@
     "name": "Jordan Spence",
     "pos": "D",
     "number": 10
-   },
-   {
-    "playerId": "8484759",
-    "name": "Carter Yakemchuk",
-    "pos": "D",
-    "number": 26
    },
    {
     "playerId": "8482245",
@@ -3400,6 +3376,12 @@
     "name": "Jagger Firkus",
     "pos": "R",
     "number": 57
+   },
+   {
+    "playerId": "8484168",
+    "name": "Oscar Fisker Molgaard",
+    "pos": "C",
+    "number": 78
    },
    {
     "playerId": "8477919",
@@ -3864,6 +3846,12 @@
     "number": 38
    },
    {
+    "playerId": "8478424",
+    "name": "Jansen Harkins",
+    "pos": "C",
+    "number": 10
+   },
+   {
     "playerId": "8480995",
     "name": "Pontus Holmberg",
     "pos": "R",
@@ -4162,12 +4150,6 @@
     "number": 65
    },
    {
-    "playerId": "8484388",
-    "name": "Daniil But",
-    "pos": "L",
-    "number": 50
-   },
-   {
     "playerId": "8479619",
     "name": "Michael Carcone",
     "pos": "L",
@@ -4250,12 +4232,6 @@
     "name": "Nick DeSimone",
     "pos": "D",
     "number": 57
-   },
-   {
-    "playerId": "8483436",
-    "name": "Artem Duda",
-    "pos": "D",
-    "number": 84
    },
    {
     "playerId": "8481708",

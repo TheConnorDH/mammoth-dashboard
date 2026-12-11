@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09",
+ "fetched": "2026-12-10",
  "source": "ESPN injuries feed",
  "ok": true,
  "players": [
@@ -110,6 +110,19 @@
   {
    "team": "CGY",
    "teamName": "Calgary Flames",
+   "name": "Jonathan Huberdeau",
+   "pos": "LW",
+   "status": "Injured Reserve",
+   "ltir": false,
+   "injury": "Undisclosed",
+   "returnDate": "2026-12-15",
+   "updated": "2026-12-09",
+   "note": "Huberdeau (hip/undisclosed) joined the Flames for their six-game road trip, which begins Thursday versus the Islanders, Pat Steinberg of QR Calgary 770 AM reports.",
+   "detail": "It's not yet clear if Huberdeau's nearing a return. He sustained an undisclosed injury during his conditioning loan with AHL Calgary, and he was labeled week-to-week as of Dec. 1. The 33-year-old took part in Tuesday's morning skate, but a return date hasn't been announced for the winger."
+  },
+  {
+   "team": "CGY",
+   "teamName": "Calgary Flames",
    "name": "Brennan Othmann",
    "pos": "LW",
    "status": "Injured Reserve",
@@ -119,19 +132,6 @@
    "updated": "2026-12-07",
    "note": "ir",
    "detail": "ir"
-  },
-  {
-   "team": "CGY",
-   "teamName": "Calgary Flames",
-   "name": "Jonathan Huberdeau",
-   "pos": "LW",
-   "status": "Injured Reserve",
-   "ltir": false,
-   "injury": "Undisclosed",
-   "returnDate": "2026-12-15",
-   "updated": "2026-12-01",
-   "note": "Huberdeau (undisclosed) is considered week-to-week after sustaining an injury unrelated to his hip surgery, per Eric Francis of Sportsnet.",
-   "detail": "Huberdeau's season debut has unfortunately been postponed due to an undisclosed injury that has no relation to his hip surgery. The 33-year-old winger likely sustained his new injury during his recent conditioning stint with AHL Calgary, where he compiled five points over two appearances. His status will be closely monitored over the coming weeks to see the severity of his undisclosed injury."
   },
   {
    "team": "CGY",
@@ -1285,7 +1285,7 @@
    "status": "Day-To-Day",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-09",
+   "returnDate": "2026-12-12",
    "updated": "2026-12-08",
    "note": "Ekman-Larsson is day-to-day with an upper-body injury ahead of Wednesday's clash with Dallas, David Alter of The Hockey News reports.",
    "detail": "Ekman-Larson has yet to find the back of the net this year, going 30 games without scoring a goal while recording 26 shots. If the blueliner is unable to face the Stars, it could open the door for Nick Blankenburg to get into the lineup for the first time since Oct. 22 versus the Rangers."
@@ -1656,30 +1656,6 @@
   }
  ],
  "activated": [
-  {
-   "team": "COL",
-   "teamName": "Colorado Avalanche",
-   "name": "Cale Makar",
-   "pos": "D",
-   "injury": "Lower Body",
-   "since": "2026-11-25"
-  },
-  {
-   "team": "FLA",
-   "teamName": "Florida Panthers",
-   "name": "Brad Marchand",
-   "pos": "LW",
-   "injury": "Knee",
-   "since": "2026-11-25"
-  },
-  {
-   "team": "FLA",
-   "teamName": "Florida Panthers",
-   "name": "Aleksander Barkov",
-   "pos": "C",
-   "injury": "Knee",
-   "since": "2026-11-25"
-  },
   {
    "team": "DAL",
    "teamName": "Dallas Stars",

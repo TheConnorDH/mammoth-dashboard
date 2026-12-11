@@ -70,3 +70,4 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8482759,Viljami Marjala,L,EDM,2003-01-29,186,"6' 1""",FIN,L,57,L,NHL API player landing 2026-12-07
 8484310,Tristan Allard,L,TBL,2002-06-23,206,"6' 2""",CAN,L,13,L,NHL API player landing 2026-12-09
 8484996,Ilya Nabokov,G,COL,2003-03-27,179,"6' 0""",RUS,L,30,G,NHL API player landing 2026-12-09
+8484834,Ben Steeves,L,NJD,2002-05-10,165,"5' 8""",USA,L,68,L,NHL API player landing 2026-12-11
