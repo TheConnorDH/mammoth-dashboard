@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "failed": [],
  "teams": {
   "ANA": [
@@ -3740,6 +3740,12 @@
     "name": "Alexey Toropchenko",
     "pos": "R",
     "number": 13
+   },
+   {
+    "playerId": "8477573",
+    "name": "Nathan Walker",
+    "pos": "L",
+    "number": 26
    },
    {
     "playerId": "8482111",

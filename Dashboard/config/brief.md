@@ -1,17 +1,19 @@
-## Utah won 3-1 vs. St. Louis Blues
+## Utah beats St. Louis 3-1 while trailing in chance quality
 
-Utah is 17-13-3, 6th in the Central. Game 33 (Dec 10, home): Utah won 3-1; shots on goal Utah 24, STL 26. Expected goals Utah 2.8, STL 3.1 (5v5: Utah 1.6, STL 2.2); replaying every shot by its quality, Utah wins 43% of the time.
+Utah has not played since Dec 10, when it beat the St. Louis Blues 3-1 at home. The Mammoth are 17-13-3 with 37 points, a W1 streak and 6th place in the Central Division. Shots on goal were Utah 24 and St. Louis 26. Expected goals favored St. Louis, 3.1 to 2.8. Replaying every shot by its quality, Utah wins that game 43% of the time.
 
 What the numbers showed:
+- **Lineup changes.** John Marino, Kailer Yamamoto, Nate Schmidt and Nick Schmaltz came in. Artem Duda, Daniil But, Liam O'Brien and Nick DeSimone came out.
+- **Goaltending vs. expected.** Karel Vejmelka allowed 1 goal on shots worth 3.1 expected goals, 2.1 goals better than expected. St. Louis's Joel Hofer was 0.8 goals better than expected.
+- **Special teams.** Each team scored one power-play goal.
+- **Player Impact.** Best in goals: Vejmelka (+2.15), Logan Cooley (+0.74) and Dylan Guenther (+0.54). Lowest: Jack McBain (-0.60), Marino (-0.53) and Barrett Hayton (-0.53).
+- **Season process vs. results.** Utah has 37 points against 41.2 expected from shot quality.
 
-- **Scoring.** Nick Schmaltz (1G 0A, 1 PPG), Dylan Guenther (1G 0A), Logan Cooley (1G 2A).
-- **In net.** Joel Hofer (STL): allowed 2 on 23 shots worth 2.8 expected goals, 0.8 goals better than expected.
-- **In net.** Karel Vejmelka (UTA): allowed 1 on 26 shots worth 3.1 expected goals, 2.1 goals better than expected.
-- **Player Impact (goals).** Best: Karel Vejmelka (+2.15), Logan Cooley (+0.74), Dylan Guenther (+0.54). Lowest: Jack McBain (-0.60), John Marino (-0.53), Barrett Hayton (-0.53).
-- **Process vs. results.** 37 points vs. 41.2 expected from shot quality; expected goals 113.1 for, 98.0 against.
+**Where Utah stands:** 13th in the power rankings (likely range 7th-22nd), up from 14th, in Tier 4. The rating is +3.2 standings points per 84 games vs. an average team. The projection is 97 points, with an 80% range of 86-107. Playoff odds are 61%, up from 59%.
 
-**Where Utah stands:** 13th in the power rankings (likely 7th-22nd), Tier 4, rated +3.2 standings points per 84 games vs. an average team. Projected 97 points (80% range 87-107), 61% playoff odds, previously 59%.
+**What to watch next:**
+- Saturday, Dec 12: at the Chicago Blackhawks (31st), a division game. Utah's win chance is 64%.
+- Monday, Dec 14: at the Colorado Avalanche (2nd), a division game. Utah's win chance is 33%.
+- Tuesday, Dec 15: home vs. the New York Islanders (19th), with Utah on the second night of a back-to-back. Utah's win chance is 51%.
 
-**What to watch next:** Saturday at Chicago Blackhawks (Utah 64%); Monday at Colorado Avalanche (Utah 33%); Tuesday vs. New York Islanders (Utah 51%).
-
-*Data note: MoneyPuck data through Dec 10; NHL results through Dec 10. Brief generated automatically from the numbers on this page.*
+*Data note: MoneyPuck data through Dec 10; NHL results through Dec 10.*
