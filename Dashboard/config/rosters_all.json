@@ -1042,12 +1042,6 @@
     "number": 55
    },
    {
-    "playerId": "8482067",
-    "name": "Connor Mackey",
-    "pos": "D",
-    "number": 15
-   },
-   {
     "playerId": "8483506",
     "name": "Sam Rinzel",
     "pos": "D",
@@ -1078,12 +1072,6 @@
     "name": "T.J. Hughes",
     "pos": "R",
     "number": 13
-   },
-   {
-    "playerId": "8484497",
-    "name": "Maros Jedlicka",
-    "pos": "C",
-    "number": 55
    },
    {
     "playerId": "8475172",
@@ -2032,12 +2020,6 @@
     "name": "Michael McCarron",
     "pos": "C",
     "number": 47
-   },
-   {
-    "playerId": "8475752",
-    "name": "Tyler Pitlick",
-    "pos": "C",
-    "number": 19
    },
    {
     "playerId": "8485702",
@@ -3158,6 +3140,12 @@
     "number": 44
    },
    {
+    "playerId": "8484148",
+    "name": "Oliver Bonk",
+    "pos": "D",
+    "number": 59
+   },
+   {
     "playerId": "8482142",
     "name": "Jamie Drysdale",
     "pos": "D",
@@ -3194,10 +3182,10 @@
     "number": 8
    },
    {
-    "playerId": "8482783",
-    "name": "Aleksei Kolosov",
+    "playerId": "8481707",
+    "name": "Erik Portillo",
     "pos": "G",
-    "number": 35
+    "number": null
    },
    {
     "playerId": "8478435",
@@ -4148,6 +4136,12 @@
     "number": 8
    },
    {
+    "playerId": "8482515",
+    "name": "Artur Akhtyamov",
+    "pos": "G",
+    "number": 70
+   },
+   {
     "playerId": "8475683",
     "name": "Sergei Bobrovsky",
     "pos": "G",
@@ -4330,12 +4324,6 @@
     "name": "Filip Chytil",
     "pos": "C",
     "number": 77
-   },
-   {
-    "playerId": "8485385",
-    "name": "Braeden Cootes",
-    "pos": "C",
-    "number": 86
    },
    {
     "playerId": "8481032",

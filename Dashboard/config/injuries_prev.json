@@ -149,6 +149,32 @@
   {
    "team": "CHI",
    "teamName": "Chicago Blackhawks",
+   "name": "Patrick Kane",
+   "pos": "RW",
+   "status": "Injured Reserve",
+   "ltir": false,
+   "injury": "Lower Body",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-13",
+   "note": "Kane (lower body) will join the Blackhawks on their trip to Germany for the NHL Global Series, Ben Pope of the Chicago Sun-Times reports Saturday.",
+   "detail": "Kane is not guaranteed to be activated from injured reserve during the trip, but he's close enough to be in the mix. Kane has missed nine games already. The Blackhawks face the Senators for two games, the first of which is Friday."
+  },
+  {
+   "team": "CHI",
+   "teamName": "Chicago Blackhawks",
+   "name": "Bowen Byram",
+   "pos": "D",
+   "status": "Injured Reserve",
+   "ltir": false,
+   "injury": "Upper Body",
+   "returnDate": "2026-12-20",
+   "updated": "2026-12-13",
+   "note": "Byram (upper body) will join the Blackhawks on their trip to Germany for the NHL Global Series, Ben Pope of the Chicago Sun-Times reports Saturday.",
+   "detail": "Byram is not guaranteed to play, but he is far enough along in the recovery process that it's a possibility. The 25-year-old missed his 27th consecutive game Saturday versus the Mammoth. The Blackhawks play the Senators on Friday and Sunday in Germany, which are the last two games before the holiday break for the team."
+  },
+  {
+   "team": "CHI",
+   "teamName": "Chicago Blackhawks",
    "name": "Kevin Korchinski",
    "pos": "D",
    "status": "Injured Reserve",
@@ -162,32 +188,6 @@
   {
    "team": "CHI",
    "teamName": "Chicago Blackhawks",
-   "name": "Bowen Byram",
-   "pos": "D",
-   "status": "Injured Reserve",
-   "ltir": false,
-   "injury": "Upper Body",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-07",
-   "note": "Byram (upper body) will not be with the Blackhawks for their upcoming two-game road trip, Tracey Myers of NHL.com reports Monday.",
-   "detail": "Byram has already missed the Hawks' last 24 contests and will now be shelved for another two. The blueliner has managed one assist in six games this year to go with five shots, nine blocks and two hits. As of now, Byram remains without a clear recovery timeline and has yet to resume practicing with the team."
-  },
-  {
-   "team": "CHI",
-   "teamName": "Chicago Blackhawks",
-   "name": "Patrick Kane",
-   "pos": "RW",
-   "status": "Injured Reserve",
-   "ltir": false,
-   "injury": "Lower Body",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-07",
-   "note": "Kane (lower body) will not be with the Blackhawks for their upcoming two-game road trip, CHGO Blackhawks reports Monday.",
-   "detail": "Kane has already missed six games due to his lower-body injury and will be out for at least two more. Prior to getting hurt, the veteran winger was riding a six-game point streak during which he has notched one goal and eight assists, including seven power-play points. With Kane still shelved, Anton Frondell and Oliver Moore are likely to continue filling top-six roles."
-  },
-  {
-   "team": "CHI",
-   "teamName": "Chicago Blackhawks",
    "name": "Connor Bedard",
    "pos": "C",
    "status": "Injured Reserve",
@@ -197,6 +197,19 @@
    "updated": "2026-11-24",
    "note": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced.",
    "detail": "Bedard and the Blackhawks elected to go the surgical route rather than rehabbing with respect to the 21-year-old's shoulder injury, and his recovery timeline has now come into focus. The 2023 No. 1 overall pick was placed on injured reserve Sunday, which freed up a roster spot for the team. Roman Kantserov has been centering the top line of late, and he looked good in that role with six points over the weekend in games against Calgary and Vancouver, so he could be the biggest beneficiary of Bedard's absence."
+  },
+  {
+   "team": "COL",
+   "teamName": "Colorado Avalanche",
+   "name": "Brock Nelson",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Upper Body",
+   "returnDate": "2026-12-14",
+   "updated": "2026-12-13",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "COL",
@@ -227,19 +240,6 @@
   {
    "team": "COL",
    "teamName": "Colorado Avalanche",
-   "name": "Scott Wedgewood",
-   "pos": "G",
-   "status": "Out",
-   "ltir": false,
-   "injury": "Lower Body",
-   "returnDate": "2026-12-14",
-   "updated": "2026-12-10",
-   "note": "out",
-   "detail": "out"
-  },
-  {
-   "team": "COL",
-   "teamName": "Colorado Avalanche",
    "name": "Josh Manson",
    "pos": "D",
    "status": "Injured Reserve",
@@ -262,6 +262,19 @@
    "updated": "2026-12-05",
    "note": "Blackwood (ankle) is expected to miss at least one week, per Corey Masisak of The Denver Post on Saturday.",
    "detail": "Blackwood had been trying to manage an ankle issue, but the Avalanche will shut him down for a bit to give him some time to recover. Scott Wedgewood will handle most of the starting duties during Blackwood's absence, and Ilya Nabokov, who was recalled from AHL Colorado on Saturday, will serve as the backup."
+  },
+  {
+   "team": "DAL",
+   "teamName": "Dallas Stars",
+   "name": "Tyler Myers",
+   "pos": "D",
+   "status": "Out",
+   "ltir": false,
+   "injury": "Lower Body",
+   "returnDate": "2026-12-19",
+   "updated": "2026-12-13",
+   "note": "Myers (lower body) is expected to miss at least a week with the injury he sustained Saturday versus the Blues, Robert Tiffin of NHL.com reports.",
+   "detail": "Myers will likely miss a minimum of two games due to the injury. The Stars will need to make a roster move to fill out their defense, though that could be achieved if Kyle Capobianco (leg) can return from his conditioning loan in time to play Tuesday versus the Capitals. Myers will undergo an MRI on Monday to further clarify his timeline."
   },
   {
    "team": "DAL",
@@ -422,6 +435,19 @@
   {
    "team": "FLA",
    "teamName": "Florida Panthers",
+   "name": "Matthew Tkachuk",
+   "pos": "LW",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Upper Body",
+   "returnDate": "2026-12-14",
+   "updated": "2026-12-13",
+   "note": "day-to-day",
+   "detail": "day-to-day"
+  },
+  {
+   "team": "FLA",
+   "teamName": "Florida Panthers",
    "name": "Lars Eller",
    "pos": "C",
    "status": "Out",
@@ -437,13 +463,13 @@
    "teamName": "Los Angeles Kings",
    "name": "Quinton Byfield",
    "pos": "RW",
-   "status": "Day-To-Day",
+   "status": "Out",
    "ltir": false,
-   "injury": "Undisclosed",
-   "returnDate": "2026-12-12",
-   "updated": "2026-12-12",
-   "note": "day-to-day",
-   "detail": "day-to-day"
+   "injury": "Lower Body",
+   "returnDate": "2026-12-15",
+   "updated": "2026-12-13",
+   "note": "out",
+   "detail": "out"
   },
   {
    "team": "MIN",
@@ -916,28 +942,28 @@
   {
    "team": "TB",
    "teamName": "Tampa Bay Lightning",
-   "name": "Nikita Kucherov",
-   "pos": "RW",
-   "status": "Out",
-   "ltir": false,
-   "injury": "Upper Body",
-   "returnDate": "2026-12-13",
-   "updated": "2026-12-11",
-   "note": "out",
-   "detail": "out"
-  },
-  {
-   "team": "TB",
-   "teamName": "Tampa Bay Lightning",
    "name": "Anthony Cirelli",
    "pos": "C",
    "status": "Out",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-13",
-   "updated": "2026-12-11",
-   "note": "out",
-   "detail": "out"
+   "returnDate": "2026-12-15",
+   "updated": "2026-12-13",
+   "note": "Cirelli (lower body) is slated to miss Sunday's game versus the Blues, Benjamin Pierce of the Lightning's official site reports.",
+   "detail": "With no injured players returning, the Lightning are expected to be without Cirelli for a sixth straight game. He skated in practice Friday, which suggests he may be among the closest of the injured players to returning. His next chance to play is Tuesday versus the Penguins."
+  },
+  {
+   "team": "TB",
+   "teamName": "Tampa Bay Lightning",
+   "name": "Nikita Kucherov",
+   "pos": "RW",
+   "status": "Out",
+   "ltir": false,
+   "injury": "Upper Body",
+   "returnDate": "2026-12-15",
+   "updated": "2026-12-13",
+   "note": "Kucherov (upper body) is not expected to return to the lineup Sunday versus the Blues, Benjamin Pierce of the Lightning's official site reports.",
+   "detail": "The Lightning aren't expected to get anyone back, so Kucherov is lined up to miss a sixth straight game. His next chance to play is Tuesday in Pittsburgh, but there's been no indication he'll be ready for that contest yet."
   },
   {
    "team": "TB",
@@ -1731,6 +1757,14 @@
    "name": "Nick Bjugstad",
    "pos": "C",
    "injury": "Pectoral",
+   "since": "2026-12-13"
+  },
+  {
+   "team": "COL",
+   "teamName": "Colorado Avalanche",
+   "name": "Scott Wedgewood",
+   "pos": "G",
+   "injury": "Lower Body",
    "since": "2026-12-13"
   }
  ]

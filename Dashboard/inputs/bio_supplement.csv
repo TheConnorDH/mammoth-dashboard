@@ -73,3 +73,4 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8484834,Ben Steeves,L,NJD,2002-05-10,165,"5' 8""",USA,L,68,L,NHL API player landing 2026-12-11
 8483441,Quinn Finley,L,NYI,2004-08-08,189,"6' 1""",USA,L,12,L,NHL API player landing 2026-12-11
 8484238,Anton Wahlberg,C,ANA,2005-07-04,205,"6' 4""",SWE,L,24,C,NHL API player landing 2026-12-11
+8484497,Maros Jedlicka,C,COL,2002-10-23,194,"6' 2""",SVK,L,55,C,NHL API player landing 2026-12-13
