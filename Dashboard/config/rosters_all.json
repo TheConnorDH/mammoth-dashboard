@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-12",
+ "fetched": "2026-12-13",
  "failed": [],
  "teams": {
   "ANA": [
@@ -262,6 +262,12 @@
     "name": "Connor Clifton",
     "pos": "D",
     "number": 75
+   },
+   {
+    "playerId": "8480887",
+    "name": "Jordan Harris",
+    "pos": "D",
+    "number": 43
    },
    {
     "playerId": "8476854",
@@ -1510,6 +1516,12 @@
     "number": 32
    },
    {
+    "playerId": "8485545",
+    "name": "Michal Postava",
+    "pos": "G",
+    "number": 35
+   },
+   {
     "playerId": "8480193",
     "name": "Daniil Tarasov",
     "pos": "G",
@@ -2020,6 +2032,12 @@
     "name": "Michael McCarron",
     "pos": "C",
     "number": 47
+   },
+   {
+    "playerId": "8475752",
+    "name": "Tyler Pitlick",
+    "pos": "C",
+    "number": 19
    },
    {
     "playerId": "8485702",
@@ -3486,12 +3504,6 @@
     "number": 62
    },
    {
-    "playerId": "8482866",
-    "name": "Ville Ottavainen",
-    "pos": "D",
-    "number": 46
-   },
-   {
     "playerId": "8478916",
     "name": "Joey Daccord",
     "pos": "G",
@@ -3502,12 +3514,6 @@
     "name": "Philipp Grubauer",
     "pos": "G",
     "number": 31
-   },
-   {
-    "playerId": "8483668",
-    "name": "Nikke Kokko",
-    "pos": "G",
-    "number": 39
    }
   ],
   "SJS": [
@@ -4080,6 +4086,12 @@
     "name": "Noah Chadwick",
     "pos": "D",
     "number": 58
+   },
+   {
+    "playerId": "8484805",
+    "name": "Ben Danford",
+    "pos": "D",
+    "number": 38
    },
    {
     "playerId": "8475171",
