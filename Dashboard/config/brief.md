@@ -1,21 +1,19 @@
-## Utah wins 3-2 in overtime at Colorado in a game with near-even chances
+## Utah beats Colorado 3-2 in overtime in a game the chances had nearly even
 
-Utah (19-13-3, 41 points, 5th in the Central) beat the Colorado Avalanche 3-2 in overtime on Dec 14 and has won 3 straight. Colorado had more shots on goal, 22 to 18. Chance quality was close: expected goals were Utah 2.1, Colorado 2.0, and Utah had 9 dangerous shots (10% or better) to Colorado's 7. Replaying every shot by its quality gives Utah a 50% chance of winning.
+Utah is 19-13-3 (41 points in 35 games) and has won three straight. On Dec 14 in Colorado, the Mammoth won 3-2 in overtime. Colorado had more shots on goal, 22 to 18, but expected goals were close: Utah 2.1, Colorado 2.0. Utah had 9 dangerous shots (10% or better chance of scoring) to Colorado's 7. Replaying every shot by its quality, Utah wins 51% of the time. At 5v5 only, expected goals were Utah 0.9 and Colorado 1.2.
 
 What the numbers showed:
-- **Even-strength chances.** At 5v5, expected goals favored Colorado, 1.2 to 0.9. Across all situations, expected goals were Utah 2.1 and Colorado 2.0.
-- **Special teams.** Utah scored 1 power-play goal and Colorado scored none. It was one of Dmitri Simashev's 2 goals.
-- **Goaltending.** Karel Vejmelka started and made 20 saves on 22 shots. The packet has no goaltending-versus-expected figure for this game.
-- **Scoring.** Dylan Guenther had a goal and an assist. Clayton Keller, Jack McBain, Logan Cooley and MacKenzie Weegar each had an assist.
-- **Season process vs. results.** Utah has 41 points against 42.5 expected from shot quality. Season expected goals are 116.0 for and 100.4 against.
+- **Goaltending.** Karel Vejmelka stopped 20 of 22 shots, which matched the 2.0 expected goals on those shots (0.0 better than expected). Colorado's Scott Wedgewood allowed 3 on shots worth 2.1 expected goals, 0.9 worse than expected.
+- **Special teams.** Utah scored one power-play goal and Colorado scored none. Dmitri Simashev had two goals, one on the power play, and Dylan Guenther had a goal and an assist.
+- **Player Impact, best.** Jack McBain (+0.30), Simashev (+0.20) and MacKenzie Weegar (+0.14) rated highest in goals.
+- **Player Impact, lowest.** Guenther (-0.33), Lawson Crouse (-0.33) and Barrett Hayton (-0.28).
+- **Season process vs. results.** Utah has 41 points against 43.6 expected from shot quality. Season expected goals are 118.1 for and 102.5 against.
 
-**Where Utah stands:** Power rank 12th (likely range 6th-21st), Tier 4, with a rating of +5.1 standings points per 84 games vs. an average team. The projection is 100 points, with an 80% range of 90-109. Playoff odds are 77%, up from 71%. The power rank is unchanged at 12th.
+**Where Utah stands:** Power rank 11th (likely range 5th-21st), up from 12th. Tier 4, with a rating of +5.4 standings points per 84 games vs. an average team. The projection is 100 points, with an 80% range of 90-110. Playoff odds are 77%, up from 71%.
 
 **What to watch next:**
-- Tuesday, Dec 15, home vs. the New York Islanders (19th): Utah win chance 53%. This is the second night of a back-to-back for Utah.
-- Thursday, Dec 17, home vs. the Carolina Hurricanes (1st): 36%.
-- Saturday, Dec 19, away vs. the Edmonton Oilers (5th): 39%.
-
-None of these games is against a division opponent.
+- Tue, Dec 15, home vs. the New York Islanders (19th): Utah win chance 53%. Utah is on the second night of a back-to-back.
+- Thu, Dec 17, home vs. the Carolina Hurricanes (1st): 36%.
+- Sat, Dec 19, away vs. the Edmonton Oilers (6th): 41%.
 
 *Data note: MoneyPuck data through Dec 14; NHL results through Dec 14.*

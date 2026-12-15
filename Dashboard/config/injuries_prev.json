@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14",
+ "fetched": "2026-12-15",
  "source": "ESPN injuries feed",
  "ok": true,
  "players": [
@@ -34,13 +34,13 @@
    "teamName": "Boston Bruins",
    "name": "Hampus Lindholm",
    "pos": "D",
-   "status": "Out",
+   "status": "Day-To-Day",
    "ltir": false,
    "injury": "Undisclosed",
    "returnDate": "2026-12-15",
-   "updated": "2026-12-13",
-   "note": "Lindholm (undisclosed) won't play against Carolina on Sunday, Jim McBride of The Boston Globe reports.",
-   "detail": "Lindholm appeared to be hurt in Saturday's 5-3 loss to New Jersey, but he managed to return to the game. However, he is undergoing further testing in Boston ahead of Sunday's road matchup against the Hurricanes and will miss at least one game. Jonathan Aspirot will replace Lindholm in Sunday's lineup."
+   "updated": "2026-12-14",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "BOS",
@@ -188,19 +188,6 @@
   {
    "team": "COL",
    "teamName": "Colorado Avalanche",
-   "name": "Brock Nelson",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "ltir": false,
-   "injury": "Upper Body",
-   "returnDate": "2026-12-14",
-   "updated": "2026-12-13",
-   "note": "day-to-day",
-   "detail": "day-to-day"
-  },
-  {
-   "team": "COL",
-   "teamName": "Colorado Avalanche",
    "name": "Nathan MacKinnon",
    "pos": "C",
    "status": "Injured Reserve",
@@ -210,19 +197,6 @@
    "updated": "2026-12-12",
    "note": "MacKinnon (lower body) is ahead of schedule, but it remains unclear when he will be ready to return, per Jesse Montano Denver's Altitude Sports Radio on Saturday.",
    "detail": "MacKinnon participated in the morning skate, which included some work on the second power-play unit, but he won't play against Washington on Saturday. He was initially slated to miss at least 12 weeks, but it appears he will return earlier than expected. Still, it remains unclear when he will be activated from injured reserve. MacKinnon has earned 10 goals, 30 points and 71 shots on net in 20 appearances this campaign."
-  },
-  {
-   "team": "COL",
-   "teamName": "Colorado Avalanche",
-   "name": "Zachary L'Heureux",
-   "pos": "LW",
-   "status": "Injured Reserve",
-   "ltir": true,
-   "injury": "Upper Body",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-12",
-   "note": "L'Heureux has returned from his conditioning stint with AHL Colorado, per Evan Rawal of the Denver Gazette.",
-   "detail": "L'Heureux made one appearance with AHL Colorado during his conditioning stint, where he posted a plus-2 rating. The 23-year-old forward has appeared in three games with the Avalanche this season, recording an assist, a minus-1 rating, six shots on net and 10 hits. The Avalanche currently have a lot of moving pieces in their forward room given Nathan MacKinnon's (lower body) ramped up activity ahead of a potential return, so L'Heureux status will be closely monitored ahead of rejoining the NHL lineup."
   },
   {
    "team": "COL",
@@ -245,7 +219,7 @@
    "status": "Out",
    "ltir": false,
    "injury": "Ankle",
-   "returnDate": "2026-12-14",
+   "returnDate": "2026-12-18",
    "updated": "2026-12-05",
    "note": "Blackwood (ankle) is expected to miss at least one week, per Corey Masisak of The Denver Post on Saturday.",
    "detail": "Blackwood had been trying to manage an ankle issue, but the Avalanche will shut him down for a bit to give him some time to recover. Scott Wedgewood will handle most of the starting duties during Blackwood's absence, and Ilya Nabokov, who was recalled from AHL Colorado on Saturday, will serve as the backup."
@@ -357,6 +331,19 @@
   {
    "team": "EDM",
    "teamName": "Edmonton Oilers",
+   "name": "Trent Frederic",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Undisclosed",
+   "returnDate": "2026-12-17",
+   "updated": "2026-12-15",
+   "note": "day-to-day",
+   "detail": "day-to-day"
+  },
+  {
+   "team": "EDM",
+   "teamName": "Edmonton Oilers",
    "name": "Mattias Janmark",
    "pos": "C",
    "status": "Injured Reserve",
@@ -411,58 +398,19 @@
    "teamName": "Florida Panthers",
    "name": "Matthew Tkachuk",
    "pos": "LW",
-   "status": "Day-To-Day",
-   "ltir": false,
-   "injury": "Upper Body",
-   "returnDate": "2026-12-14",
-   "updated": "2026-12-13",
-   "note": "day-to-day",
-   "detail": "day-to-day"
-  },
-  {
-   "team": "FLA",
-   "teamName": "Florida Panthers",
-   "name": "Lars Eller",
-   "pos": "C",
    "status": "Out",
    "ltir": false,
-   "injury": "Undisclosed",
-   "returnDate": "2026-12-14",
-   "updated": "2026-12-12",
-   "note": "Eller (undisclosed) isn't expected to play against Detroit on Saturday, according to Rob Darragh of the Panthers' official site.",
-   "detail": "Despite participating in Saturday's morning skate, Eller is poised to miss his second straight game. He has contributed four goals, 11 points, 33 shots on net, 14 blocked shots and 26 hits in 31 appearances this season. Once he's healthy, Eller will be in the mix for a fourth-line role."
+   "injury": "Upper Body",
+   "returnDate": "2026-12-19",
+   "updated": "2026-12-14",
+   "note": "Tkachuk (upper body) won't play Monday against Philadelphia or Tuesday against Boston, Rob Darragh of the Panthers' official site reports.",
+   "detail": "Tkachuk didn't participate in Monday's morning skate after suffering an upper-body injury in Saturday's 5-4 shootout win over Detroit. He is considered day-to-day, but it's unclear whether he will be ready to return against Calgary on Saturday. The 29-year-old forward has compiled eight goals, 40 points, 76 shots on net, 71 hits, 42 PIM and five blocked shots in 33 appearances this season. Sandis Vilmanis is poised to occupy a top-six role for the Panthers during Tkachuk's absence."
   },
   {
    "team": "LA",
    "teamName": "Los Angeles Kings",
    "name": "Quinton Byfield",
    "pos": "RW",
-   "status": "Day-To-Day",
-   "ltir": false,
-   "injury": "Lower Body",
-   "returnDate": "2026-12-15",
-   "updated": "2026-12-13",
-   "note": "day-to-day",
-   "detail": "day-to-day"
-  },
-  {
-   "team": "MIN",
-   "teamName": "Minnesota Wild",
-   "name": "Nick Foligno",
-   "pos": "LW",
-   "status": "Day-To-Day",
-   "ltir": false,
-   "injury": "Personal",
-   "returnDate": "2026-12-15",
-   "updated": "2026-12-13",
-   "note": "day-to-day",
-   "detail": "day-to-day"
-  },
-  {
-   "team": "MIN",
-   "teamName": "Minnesota Wild",
-   "name": "Jonas Brodin",
-   "pos": "D",
    "status": "Day-To-Day",
    "ltir": false,
    "injury": "Lower Body",
@@ -502,13 +450,13 @@
    "teamName": "Montreal Canadiens",
    "name": "Ivan Demidov",
    "pos": "RW",
-   "status": "Day-To-Day",
+   "status": "Out",
    "ltir": false,
    "injury": "Undisclosed",
-   "returnDate": "2026-12-14",
-   "updated": "2026-12-13",
-   "note": "day-to-day",
-   "detail": "day-to-day"
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-15",
+   "note": "out",
+   "detail": "out"
   },
   {
    "team": "MTL",
@@ -518,7 +466,7 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-14",
+   "returnDate": "2026-12-22",
    "updated": "2026-12-12",
    "note": "Guhle (upper body) was placed on injured reserve Saturday, according to Arpon Basu of The Athletic.",
    "detail": "Montreal activated Zachary Bolduc (undisclosed) from the IR list in a corresponding move. Guhle will miss at least the next two games, starting with Saturday's matchup against Columbus, but it's unclear when he will be ready to return. He has chipped in two goals, seven points, 26 shots on net, 40 blocked shots, 51 hits and 21 PIM in 24 appearances this season."
@@ -747,41 +695,15 @@
   {
    "team": "PHI",
    "teamName": "Philadelphia Flyers",
-   "name": "Travis Konecny",
-   "pos": "RW",
-   "status": "Day-To-Day",
-   "ltir": false,
-   "injury": "Illness",
-   "returnDate": "2026-12-14",
-   "updated": "2026-12-13",
-   "note": "day-to-day",
-   "detail": "day-to-day"
-  },
-  {
-   "team": "PHI",
-   "teamName": "Philadelphia Flyers",
-   "name": "Cam York",
-   "pos": "D",
-   "status": "Day-To-Day",
-   "ltir": false,
-   "injury": "Undisclosed",
-   "returnDate": "2026-12-14",
-   "updated": "2026-12-13",
-   "note": "day-to-day",
-   "detail": "day-to-day"
-  },
-  {
-   "team": "PHI",
-   "teamName": "Philadelphia Flyers",
    "name": "Porter Martone",
    "pos": "RW",
-   "status": "Day-To-Day",
+   "status": "Out",
    "ltir": false,
    "injury": "Illness",
-   "returnDate": "2026-12-14",
-   "updated": "2026-12-12",
-   "note": "day-to-day",
-   "detail": "day-to-day"
+   "returnDate": "2026-12-16",
+   "updated": "2026-12-14",
+   "note": "out",
+   "detail": "out"
   },
   {
    "team": "PHI",
@@ -801,13 +723,13 @@
    "teamName": "Pittsburgh Penguins",
    "name": "Trevor van Riemsdyk",
    "pos": "D",
-   "status": "Day-To-Day",
+   "status": "Injured Reserve",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-15",
-   "updated": "2026-12-13",
-   "note": "day-to-day",
-   "detail": "day-to-day"
+   "returnDate": "2026-12-17",
+   "updated": "2026-12-14",
+   "note": "ir",
+   "detail": "ir"
   },
   {
    "team": "PIT",
@@ -817,7 +739,7 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-15",
+   "returnDate": "2026-12-18",
    "updated": "2026-12-04",
    "note": "Soderblom (upper body) practiced in a non-contact sweater Friday, Seth Rorabaugh of Tribune-Review Sports reports.",
    "detail": "Soderblom was previously classified as week-to-week, a status that will likely continue until he is cleared for contact. Even once given the all-clear, the 25-year-old winger is far from a lock to appear in the lineup regularly and figures to serve as a healthy scratch from time to time."
@@ -830,7 +752,7 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-15",
+   "returnDate": "2026-12-18",
    "updated": "2026-11-26",
    "note": "ir",
    "detail": "ir"
@@ -843,10 +765,23 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-29",
-   "updated": "2026-12-11",
-   "note": "Chernyshov (upper body) might participate in Saturday's practice, per Curtis Pashelka of The San Jose Mercury News.",
-   "detail": "Chernyshov returning to practice would be an encouraging step in the right direction, but it doesn't necessarily mean that he's close to returning. He hasn't been in the lineup since Oct. 22 due to the injury, so Chernyshov might undergo a conditioning stint in the minors before his next game with the Sharks."
+   "returnDate": "2026-12-19",
+   "updated": "2026-12-14",
+   "note": "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road trip, Max Miller of NHL.com reports.",
+   "detail": "Chernyshov has been sidelined since late October due to his upper-body injury, but he's been skating recently and appears to be trending in the right direction in his recovery. The Sharks' road trip begins Wednesday in Vegas and concludes against the Kraken on Dec. 22, and it seems possible that the 21-year-old will return to the lineup at some point during the trip."
+  },
+  {
+   "team": "SJ",
+   "teamName": "San Jose Sharks",
+   "name": "Tyler Toffoli",
+   "pos": "C",
+   "status": "Out",
+   "ltir": false,
+   "injury": "Illness",
+   "returnDate": "2026-12-16",
+   "updated": "2026-12-14",
+   "note": "Toffoli (illness) won't play against Vancouver on Monday, Curtis Pashelka of The San Jose Mercury News reports.",
+   "detail": "Toffoli is day-to-day and will miss at least one game with an illness, but it's unclear if he will be ready to play against Vegas on Wednesday. He has collected nine goals, 20 points, 66 shots on net, 13 hits and nine blocked shots in 36 appearances this season. Adam Gaudette will replace Toffoli in Monday's lineup against the Canucks."
   },
   {
    "team": "SJ",
@@ -916,28 +851,28 @@
   {
    "team": "TB",
    "teamName": "Tampa Bay Lightning",
-   "name": "Anthony Cirelli",
-   "pos": "C",
-   "status": "Out",
+   "name": "Nikita Kucherov",
+   "pos": "RW",
+   "status": "Day-To-Day",
    "ltir": false,
-   "injury": "Lower Body",
+   "injury": "Upper Body",
    "returnDate": "2026-12-15",
-   "updated": "2026-12-13",
-   "note": "Cirelli (lower body) is slated to miss Sunday's game versus the Blues, Benjamin Pierce of the Lightning's official site reports.",
-   "detail": "With no injured players returning, the Lightning are expected to be without Cirelli for a sixth straight game. He skated in practice Friday, which suggests he may be among the closest of the injured players to returning. His next chance to play is Tuesday versus the Penguins."
+   "updated": "2026-12-14",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "TB",
    "teamName": "Tampa Bay Lightning",
-   "name": "Nikita Kucherov",
-   "pos": "RW",
-   "status": "Out",
+   "name": "Anthony Cirelli",
+   "pos": "C",
+   "status": "Day-To-Day",
    "ltir": false,
-   "injury": "Upper Body",
+   "injury": "Lower Body",
    "returnDate": "2026-12-15",
-   "updated": "2026-12-13",
-   "note": "Kucherov (upper body) is not expected to return to the lineup Sunday versus the Blues, Benjamin Pierce of the Lightning's official site reports.",
-   "detail": "The Lightning aren't expected to get anyone back, so Kucherov is lined up to miss a sixth straight game. His next chance to play is Tuesday in Pittsburgh, but there's been no indication he'll be ready for that contest yet."
+   "updated": "2026-12-14",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "TB",
@@ -1090,7 +1025,7 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-14",
+   "returnDate": "2026-12-26",
    "updated": "2026-11-30",
    "note": "Sergachev (lower body) was placed on injured reserve Monday, per the NHL Media Site.",
    "detail": "Sergachev was already listed as week-to-week with a lower body injury that he suffered in Saturday's 7-4 loss to the Stars. Prior to going down, the 28-year-old blueliner was excellent, compiling seven goals, 26 points, 69 shots on net, 15 hits and 43 blocked shots over 28 appearances. In his absence, Dmitri Simashev and Nick DeSimone are projected to serve as Utah's top two left-shot defensemen."
@@ -1129,23 +1064,10 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-14",
+   "returnDate": "2026-12-19",
    "updated": "2026-12-12",
    "note": "DeBrusk (upper body) was moved to injured reserve Saturday, per Ben Kuzma of Postmedia.",
    "detail": "DeBrusk has nine goals and 17 points in 29 appearances with Vancouver in 2026-27. He hasn't played since Dec. 4 because of the injury. Moving DeBrusk to IR does open a roster spot that Vancouver could use to activate Elias Pettersson (upper body) if he's ready to return."
-  },
-  {
-   "team": "VAN",
-   "teamName": "Vancouver Canucks",
-   "name": "Brendan Gallagher",
-   "pos": "RW",
-   "status": "Injured Reserve",
-   "ltir": false,
-   "injury": "Lower Body",
-   "returnDate": "2026-12-16",
-   "updated": "2026-12-07",
-   "note": "Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
-   "detail": "Gallagher has yet to score a goal in 21 games this season while recording a mere 26 shots. Even once given the green light, Gallagher is far from a lock to play on a nightly basis and could find himself serving as a healthy scratch as the team tries to get its youngsters some ice time."
   },
   {
    "team": "VAN",
@@ -1198,6 +1120,19 @@
    "updated": "2026-09-29",
    "note": "ir-nr",
    "detail": "ir-nr"
+  },
+  {
+   "team": "VGK",
+   "teamName": "Vegas Golden Knights",
+   "name": "Brett Howden",
+   "pos": "C",
+   "status": "Out",
+   "ltir": false,
+   "injury": "Arm",
+   "returnDate": "2027-01-02",
+   "updated": "2026-12-14",
+   "note": "out",
+   "detail": "out"
   },
   {
    "team": "WSH",
@@ -1253,30 +1188,6 @@
   }
  ],
  "activated": [
-  {
-   "team": "BOS",
-   "teamName": "Boston Bruins",
-   "name": "James Hagens",
-   "pos": "C",
-   "injury": "Back",
-   "since": "2026-11-30"
-  },
-  {
-   "team": "BUF",
-   "teamName": "Buffalo Sabres",
-   "name": "Konsta Helenius",
-   "pos": "C",
-   "injury": "Upper Body",
-   "since": "2026-11-30"
-  },
-  {
-   "team": "PIT",
-   "teamName": "Pittsburgh Penguins",
-   "name": "Bryan Rust",
-   "pos": "RW",
-   "injury": "Lower Body",
-   "since": "2026-11-30"
-  },
   {
    "team": "EDM",
    "teamName": "Edmonton Oilers",
@@ -1724,6 +1635,30 @@
    "pos": "C",
    "injury": "Pectoral",
    "since": "2026-12-13"
+  },
+  {
+   "team": "COL",
+   "teamName": "Colorado Avalanche",
+   "name": "Zachary L'Heureux",
+   "pos": "LW",
+   "injury": "Upper Body",
+   "since": "2026-12-15"
+  },
+  {
+   "team": "FLA",
+   "teamName": "Florida Panthers",
+   "name": "Lars Eller",
+   "pos": "C",
+   "injury": "Undisclosed",
+   "since": "2026-12-15"
+  },
+  {
+   "team": "VAN",
+   "teamName": "Vancouver Canucks",
+   "name": "Brendan Gallagher",
+   "pos": "RW",
+   "injury": "Lower Body",
+   "since": "2026-12-15"
   }
  ]
 }
