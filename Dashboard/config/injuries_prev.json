@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13",
+ "fetched": "2026-12-14",
  "source": "ESPN injuries feed",
  "ok": true,
  "players": [
@@ -890,19 +890,6 @@
   {
    "team": "STL",
    "teamName": "St. Louis Blues",
-   "name": "Robert Thomas",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "ltir": false,
-   "injury": "Lower Body",
-   "returnDate": "2026-12-13",
-   "updated": "2026-12-13",
-   "note": "day-to-day",
-   "detail": "day-to-day"
-  },
-  {
-   "team": "STL",
-   "teamName": "St. Louis Blues",
    "name": "Tyler Tucker",
    "pos": "D",
    "status": "Injured Reserve",
@@ -1266,46 +1253,6 @@
   }
  ],
  "activated": [
-  {
-   "team": "ANA",
-   "teamName": "Anaheim Ducks",
-   "name": "Ryan Poehling",
-   "pos": "C",
-   "injury": "Knee",
-   "since": "2026-11-29"
-  },
-  {
-   "team": "CGY",
-   "teamName": "Calgary Flames",
-   "name": "Martin Pospisil",
-   "pos": "C",
-   "injury": "Upper Body",
-   "since": "2026-11-29"
-  },
-  {
-   "team": "COL",
-   "teamName": "Colorado Avalanche",
-   "name": "Gavin Brindley",
-   "pos": "C",
-   "injury": "Concussion",
-   "since": "2026-11-29"
-  },
-  {
-   "team": "EDM",
-   "teamName": "Edmonton Oilers",
-   "name": "Matt Savoie",
-   "pos": "C",
-   "injury": "Lower Body",
-   "since": "2026-11-29"
-  },
-  {
-   "team": "NJ",
-   "teamName": "New Jersey Devils",
-   "name": "Seamus Casey",
-   "pos": "D",
-   "injury": "Knee",
-   "since": "2026-11-29"
-  },
   {
    "team": "BOS",
    "teamName": "Boston Bruins",

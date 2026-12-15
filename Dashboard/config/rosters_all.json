@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14",
+ "fetched": "2026-12-15",
  "failed": [],
  "teams": {
   "ANA": [
@@ -3006,6 +3006,12 @@
     "number": 72
    },
    {
+    "playerId": "8483435",
+    "name": "Jorian Donovan",
+    "pos": "D",
+    "number": 56
+   },
+   {
     "playerId": "8482095",
     "name": "Tyler Kleven",
     "pos": "D",
@@ -3028,6 +3034,12 @@
     "name": "Jordan Spence",
     "pos": "D",
     "number": 10
+   },
+   {
+    "playerId": "8484759",
+    "name": "Carter Yakemchuk",
+    "pos": "D",
+    "number": 26
    },
    {
     "playerId": "8482245",
@@ -3326,6 +3338,12 @@
     "name": "Kris Letang",
     "pos": "D",
     "number": 58
+   },
+   {
+    "playerId": "8482470",
+    "name": "Ilya Solovyov",
+    "pos": "D",
+    "number": 7
    },
    {
     "playerId": "8481056",
@@ -3844,12 +3862,6 @@
     "name": "Brandon Hagel",
     "pos": "L",
     "number": 38
-   },
-   {
-    "playerId": "8478424",
-    "name": "Jansen Harkins",
-    "pos": "C",
-    "number": 10
    },
    {
     "playerId": "8480995",
