@@ -1062,6 +1062,12 @@
   ],
   "COL": [
    {
+    "playerId": "8486151",
+    "name": "Matthew DiMarsico",
+    "pos": "C",
+    "number": 14
+   },
+   {
     "playerId": "8486171",
     "name": "T.J. Hughes",
     "pos": "R",
@@ -3804,12 +3810,6 @@
   ],
   "TBL": [
    {
-    "playerId": "8481720",
-    "name": "Nick Abruzzese",
-    "pos": "C",
-    "number": 80
-   },
-   {
     "playerId": "8478519",
     "name": "Anthony Cirelli",
     "pos": "C",
@@ -3880,12 +3880,6 @@
     "name": "Sam O'Reilly",
     "pos": "R",
     "number": 23
-   },
-   {
-    "playerId": "8481592",
-    "name": "Jakob Pelletier",
-    "pos": "L",
-    "number": 22
    },
    {
     "playerId": "8478010",
