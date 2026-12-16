@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15",
+ "fetched": "2026-12-16",
  "failed": [],
  "teams": {
   "ANA": [
@@ -1998,6 +1998,12 @@
     "number": 38
    },
    {
+    "playerId": "8481560",
+    "name": "Arthur Kaliyev",
+    "pos": "R",
+    "number": 48
+   },
+   {
     "playerId": "8478864",
     "name": "Kirill Kaprizov",
     "pos": "L",
@@ -2312,12 +2318,6 @@
     "name": "Anthony Mantha",
     "pos": "R",
     "number": 39
-   },
-   {
-    "playerId": "8483397",
-    "name": "Marc McLaughlin",
-    "pos": "C",
-    "number": 21
    },
    {
     "playerId": "8478414",
@@ -3182,10 +3182,10 @@
     "number": 8
    },
    {
-    "playerId": "8481707",
-    "name": "Erik Portillo",
+    "playerId": "8482783",
+    "name": "Aleksei Kolosov",
     "pos": "G",
-    "number": 30
+    "number": 35
    },
    {
     "playerId": "8478435",
@@ -3742,12 +3742,6 @@
     "number": 13
    },
    {
-    "playerId": "8477573",
-    "name": "Nathan Walker",
-    "pos": "L",
-    "number": 26
-   },
-   {
     "playerId": "8482111",
     "name": "Justin Barron",
     "pos": "D",
@@ -3810,6 +3804,12 @@
   ],
   "TBL": [
    {
+    "playerId": "8481720",
+    "name": "Nick Abruzzese",
+    "pos": "C",
+    "number": 80
+   },
+   {
     "playerId": "8478519",
     "name": "Anthony Cirelli",
     "pos": "C",
@@ -3856,12 +3856,6 @@
     "name": "Pontus Holmberg",
     "pos": "R",
     "number": 29
-   },
-   {
-    "playerId": "8483752",
-    "name": "Dominic James",
-    "pos": "C",
-    "number": 17
    },
    {
     "playerId": "8476453",
@@ -3992,12 +3986,6 @@
     "number": 24
    },
    {
-    "playerId": "8485467",
-    "name": "Luke Haymes",
-    "pos": "C",
-    "number": 37
-   },
-   {
     "playerId": "8478057",
     "name": "Dakota Joshua",
     "pos": "C",
@@ -4070,12 +4058,6 @@
     "number": 3
    },
    {
-    "playerId": "8484464",
-    "name": "Noah Chadwick",
-    "pos": "D",
-    "number": 58
-   },
-   {
     "playerId": "8484805",
     "name": "Ben Danford",
     "pos": "D",
@@ -4092,12 +4074,6 @@
     "name": "Jake McCabe",
     "pos": "D",
     "number": 22
-   },
-   {
-    "playerId": "8484287",
-    "name": "Cole McWard",
-    "pos": "D",
-    "number": 82
    },
    {
     "playerId": "8477541",
@@ -4134,12 +4110,6 @@
     "name": "Chris Tanev",
     "pos": "D",
     "number": 8
-   },
-   {
-    "playerId": "8482515",
-    "name": "Artur Akhtyamov",
-    "pos": "G",
-    "number": 70
    },
    {
     "playerId": "8475683",
@@ -4548,6 +4518,12 @@
     "name": "Victor Olofsson",
     "pos": "L",
     "number": 95
+   },
+   {
+    "playerId": "8480007",
+    "name": "Jonas Rondbjerg",
+    "pos": "R",
+    "number": 46
    },
    {
     "playerId": "8475913",
