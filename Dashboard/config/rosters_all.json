@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17",
+ "fetched": "2026-12-18",
  "failed": [],
  "teams": {
   "ANA": [
@@ -50,6 +50,12 @@
     "name": "Jeff Malott",
     "pos": "L",
     "number": 39
+   },
+   {
+    "playerId": "8484201",
+    "name": "Nico Myatovic",
+    "pos": "L",
+    "number": 48
    },
    {
     "playerId": "8481754",
@@ -1062,12 +1068,6 @@
   ],
   "COL": [
    {
-    "playerId": "8486151",
-    "name": "Matthew DiMarsico",
-    "pos": "C",
-    "number": 14
-   },
-   {
     "playerId": "8486171",
     "name": "T.J. Hughes",
     "pos": "R",
@@ -1517,6 +1517,12 @@
    }
   ],
   "EDM": [
+   {
+    "playerId": "8479638",
+    "name": "Justin Brazeau",
+    "pos": "R",
+    "number": 15
+   },
    {
     "playerId": "8482703",
     "name": "Colton Dach",
@@ -2002,12 +2008,6 @@
     "name": "Ryan Hartman",
     "pos": "R",
     "number": 38
-   },
-   {
-    "playerId": "8481560",
-    "name": "Arthur Kaliyev",
-    "pos": "R",
-    "number": 48
    },
    {
     "playerId": "8478864",
@@ -3196,12 +3196,6 @@
   ],
   "PIT": [
    {
-    "playerId": "8479638",
-    "name": "Justin Brazeau",
-    "pos": "R",
-    "number": 16
-   },
-   {
     "playerId": "8483833",
     "name": "Atley Calvert",
     "pos": "C",
@@ -3772,6 +3766,12 @@
     "number": 55
    },
    {
+    "playerId": "8480157",
+    "name": "Calle Rosen",
+    "pos": "D",
+    "number": 43
+   },
+   {
     "playerId": "8481006",
     "name": "Tyler Tucker",
     "pos": "D",
@@ -3934,6 +3934,12 @@
     "name": "Dennis Hildeby",
     "pos": "G",
     "number": 35
+   },
+   {
+    "playerId": "8481544",
+    "name": "Mads Sogaard",
+    "pos": "G",
+    "number": 30
    },
    {
     "playerId": "8476883",
