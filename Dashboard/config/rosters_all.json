@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18",
+ "fetched": "2026-12-19",
  "failed": [],
  "teams": {
   "ANA": [
@@ -234,12 +234,6 @@
     "number": 51
    },
    {
-    "playerId": "8482634",
-    "name": "Alex Steeves",
-    "pos": "C",
-    "number": 21
-   },
-   {
     "playerId": "8478401",
     "name": "Pavel Zacha",
     "pos": "C",
@@ -274,6 +268,12 @@
     "name": "Jordan Harris",
     "pos": "D",
     "number": 43
+   },
+   {
+    "playerId": "8480035",
+    "name": "Henri Jokiharju",
+    "pos": "D",
+    "number": 20
    },
    {
     "playerId": "8476854",
@@ -1102,6 +1102,12 @@
     "name": "Artturi Lehkonen",
     "pos": "L",
     "number": 62
+   },
+   {
+    "playerId": "8482763",
+    "name": "Fabian Lysell",
+    "pos": "R",
+    "number": 22
    },
    {
     "playerId": "8477492",
@@ -1952,6 +1958,12 @@
     "name": "Anton Forsberg",
     "pos": "G",
     "number": 31
+   },
+   {
+    "playerId": "8484857",
+    "name": "Carter George",
+    "pos": "G",
+    "number": 70
    },
    {
     "playerId": "8475311",
@@ -3378,12 +3390,6 @@
     "number": 57
    },
    {
-    "playerId": "8484168",
-    "name": "Oscar Fisker Molgaard",
-    "pos": "C",
-    "number": 78
-   },
-   {
     "playerId": "8477919",
     "name": "Frederick Gaudreau",
     "pos": "C",
@@ -3728,6 +3734,12 @@
     "name": "Alexey Toropchenko",
     "pos": "R",
     "number": 13
+   },
+   {
+    "playerId": "8477573",
+    "name": "Nathan Walker",
+    "pos": "L",
+    "number": 26
    },
    {
     "playerId": "8482111",

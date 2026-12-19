@@ -10,8 +10,8 @@ What the numbers showed:
 - **Player Impact (goals).** Best: Karel Vejmelka (+2.64), Mikhail Sergachev (+0.40), Yegor Borikov (+0.18). Lowest: Anders Lee (-0.61), Lawson Crouse (-0.30), Dmitri Simashev (-0.28).
 - **Process vs. results.** 44 points vs. 46.3 expected from shot quality; expected goals 124.8 for, 107.6 against.
 
-**Where Utah stands:** 11th in the power rankings (likely 5th-20th), Tier 3, rated +6.1 standings points per 84 games vs. an average team. Projected 101 points (80% range 92-111), 83% playoff odds, previously 80%.
+**Where Utah stands:** 11th in the power rankings (likely 5th-20th), Tier 3, rated +6.1 standings points per 84 games vs. an average team. Projected 101 points (80% range 92-111), 82% playoff odds, previously 80%.
 
 **What to watch next:** Saturday at Edmonton Oilers (Utah 41%); Monday at Vancouver Canucks (Utah 72%); Saturday at Los Angeles Kings (Utah 50%).
 
-*Data note: MoneyPuck data through Dec 17; NHL results through Dec 17. Brief generated automatically from the numbers on this page.*
+*Data note: MoneyPuck data through Dec 17; NHL results through Dec 18. Brief generated automatically from the numbers on this page.*
