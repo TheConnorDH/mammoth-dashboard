@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19",
+ "fetched": "2026-12-20",
  "failed": [],
  "teams": {
   "ANA": [
@@ -262,12 +262,6 @@
     "name": "Connor Clifton",
     "pos": "D",
     "number": 75
-   },
-   {
-    "playerId": "8480887",
-    "name": "Jordan Harris",
-    "pos": "D",
-    "number": 43
    },
    {
     "playerId": "8480035",
@@ -988,12 +982,6 @@
     "number": 91
    },
    {
-    "playerId": "8482172",
-    "name": "Landon Slaggert",
-    "pos": "L",
-    "number": 84
-   },
-   {
     "playerId": "8482062",
     "name": "Cole Smith",
     "pos": "R",
@@ -1064,6 +1052,12 @@
     "name": "Spencer Knight",
     "pos": "G",
     "number": 30
+   },
+   {
+    "playerId": "8477484",
+    "name": "Spencer Martin",
+    "pos": "G",
+    "number": null
    }
   ],
   "COL": [
@@ -1102,12 +1096,6 @@
     "name": "Artturi Lehkonen",
     "pos": "L",
     "number": 62
-   },
-   {
-    "playerId": "8482763",
-    "name": "Fabian Lysell",
-    "pos": "R",
-    "number": 22
    },
    {
     "playerId": "8477492",
@@ -2204,12 +2192,6 @@
     "number": 85
    },
    {
-    "playerId": "8484403",
-    "name": "Florian Xhekaj",
-    "pos": "L",
-    "number": 63
-   },
-   {
     "playerId": "8478851",
     "name": "Alexandre Carrier",
     "pos": "D",
@@ -2220,12 +2202,6 @@
     "name": "Noah Dobson",
     "pos": "D",
     "number": 53
-   },
-   {
-    "playerId": "8483686",
-    "name": "Adam Engstrom",
-    "pos": "D",
-    "number": 42
    },
    {
     "playerId": "8482087",
@@ -2306,12 +2282,6 @@
     "name": "Arseny Gritsyuk",
     "pos": "R",
     "number": 81
-   },
-   {
-    "playerId": "8484177",
-    "name": "Lenni Hameenaho",
-    "pos": "R",
-    "number": 29
    },
    {
     "playerId": "8480002",
@@ -2624,6 +2594,12 @@
     "number": 63
    },
    {
+    "playerId": "8481237",
+    "name": "Kyle MacLean",
+    "pos": "C",
+    "number": 32
+   },
+   {
     "playerId": "8476419",
     "name": "Jean-Gabriel Pageau",
     "pos": "C",
@@ -2722,12 +2698,6 @@
     "number": 28
    },
    {
-    "playerId": "8477320",
-    "name": "Anton Blidh",
-    "pos": "L",
-    "number": 25
-   },
-   {
     "playerId": "8482877",
     "name": "Jaroslav Chmelar",
     "pos": "R",
@@ -2744,12 +2714,6 @@
     "name": "Pavel Dorofeyev",
     "pos": "R",
     "number": 16
-   },
-   {
-    "playerId": "8478446",
-    "name": "Glenn Gawdin",
-    "pos": "C",
-    "number": 15
    },
    {
     "playerId": "8481789",
@@ -3296,6 +3260,18 @@
     "name": "Elmer Soderblom",
     "pos": "L",
     "number": 25
+   },
+   {
+    "playerId": "8485351",
+    "name": "Bill Zonnon",
+    "pos": "R",
+    "number": 23
+   },
+   {
+    "playerId": "8483565",
+    "name": "Nick Blankenburg",
+    "pos": "D",
+    "number": null
    },
    {
     "playerId": "8483398",
@@ -3876,6 +3852,12 @@
     "number": 23
    },
    {
+    "playerId": "8481592",
+    "name": "Jakob Pelletier",
+    "pos": "L",
+    "number": 22
+   },
+   {
     "playerId": "8478010",
     "name": "Brayden Point",
     "pos": "C",
@@ -4044,12 +4026,6 @@
     "name": "Miles Wood",
     "pos": "L",
     "number": 18
-   },
-   {
-    "playerId": "8483565",
-    "name": "Nick Blankenburg",
-    "pos": "D",
-    "number": 3
    },
    {
     "playerId": "8484805",
@@ -4654,12 +4630,6 @@
     "number": 13
    },
    {
-    "playerId": "8484242",
-    "name": "Brayden Yager",
-    "pos": "C",
-    "number": 29
-   },
-   {
     "playerId": "8482459",
     "name": "Tyrel Bauer",
     "pos": "D",
@@ -4870,12 +4840,6 @@
     "name": "Charlie Lindgren",
     "pos": "G",
     "number": 79
-   },
-   {
-    "playerId": "8483532",
-    "name": "Clay Stevenson",
-    "pos": "G",
-    "number": 33
    },
    {
     "playerId": "8480313",
