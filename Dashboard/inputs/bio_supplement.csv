@@ -77,3 +77,4 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8484805,Ben Danford,D,TOR,2006-02-06,200,"6' 2""",CAN,R,38,D,NHL API player landing 2026-12-15
 8486151,Matthew DiMarsico,C,COL,2004-01-07,181,"6' 0""",USA,L,14,C,NHL API player landing 2026-12-17
 8485351,Bill Zonnon,R,PIT,2006-10-03,195,"6' 2""",CAN,L,23,R,NHL API player landing 2026-12-19
+8484857,Carter George,G,LAK,2006-05-20,196,"6' 1""",CAN,L,70,G,NHL API player landing 2026-12-21

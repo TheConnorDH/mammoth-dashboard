@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20",
+ "fetched": "2026-12-21",
  "failed": [],
  "teams": {
   "ANA": [
@@ -262,6 +262,12 @@
     "name": "Connor Clifton",
     "pos": "D",
     "number": 75
+   },
+   {
+    "playerId": "8480887",
+    "name": "Jordan Harris",
+    "pos": "D",
+    "number": 43
    },
    {
     "playerId": "8480035",
@@ -1052,12 +1058,6 @@
     "name": "Spencer Knight",
     "pos": "G",
     "number": 30
-   },
-   {
-    "playerId": "8477484",
-    "name": "Spencer Martin",
-    "pos": "G",
-    "number": null
    }
   ],
   "COL": [
@@ -1244,6 +1244,12 @@
     "number": 24
    },
    {
+    "playerId": "8486130",
+    "name": "Dylan Hryckowian",
+    "pos": "R",
+    "number": 46
+   },
+   {
     "playerId": "8484829",
     "name": "Justin Hryckowian",
     "pos": "C",
@@ -1290,6 +1296,12 @@
     "name": "Tyler Seguin",
     "pos": "C",
     "number": 91
+   },
+   {
+    "playerId": "8483514",
+    "name": "Matthew Seminoff",
+    "pos": "R",
+    "number": 43
    },
    {
     "playerId": "8479351",
@@ -1998,12 +2010,6 @@
     "number": 71
    },
    {
-    "playerId": "8479580",
-    "name": "Dylan Gambrell",
-    "pos": "C",
-    "number": 23
-   },
-   {
     "playerId": "8477451",
     "name": "Ryan Hartman",
     "pos": "R",
@@ -2026,6 +2032,12 @@
     "name": "Maxim Shabanov",
     "pos": "R",
     "number": 49
+   },
+   {
+    "playerId": "8484231",
+    "name": "Charlie Stramel",
+    "pos": "C",
+    "number": 15
    },
    {
     "playerId": "8481477",
@@ -2964,12 +2976,6 @@
     "number": 72
    },
    {
-    "playerId": "8483435",
-    "name": "Jorian Donovan",
-    "pos": "D",
-    "number": 56
-   },
-   {
     "playerId": "8482095",
     "name": "Tyler Kleven",
     "pos": "D",
@@ -3271,7 +3277,7 @@
     "playerId": "8483565",
     "name": "Nick Blankenburg",
     "pos": "D",
-    "number": null
+    "number": 77
    },
    {
     "playerId": "8483398",
@@ -3302,12 +3308,6 @@
     "name": "Kris Letang",
     "pos": "D",
     "number": 58
-   },
-   {
-    "playerId": "8482470",
-    "name": "Ilya Solovyov",
-    "pos": "D",
-    "number": 7
    },
    {
     "playerId": "8481056",
@@ -3620,6 +3620,12 @@
     "number": 30
    },
    {
+    "playerId": "8477480",
+    "name": "Eric Comrie",
+    "pos": "G",
+    "number": 1
+   },
+   {
     "playerId": "8477968",
     "name": "Alex Nedeljkovic",
     "pos": "G",
@@ -3752,12 +3758,6 @@
     "name": "Colton Parayko",
     "pos": "D",
     "number": 55
-   },
-   {
-    "playerId": "8480157",
-    "name": "Calle Rosen",
-    "pos": "D",
-    "number": 43
    },
    {
     "playerId": "8481006",
@@ -4688,6 +4688,12 @@
     "name": "Nico Daws",
     "pos": "G",
     "number": 35
+   },
+   {
+    "playerId": "8483711",
+    "name": "Domenic DiVincentiis",
+    "pos": "G",
+    "number": 50
    },
    {
     "playerId": "8479973",
