@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21",
+ "fetched": "2026-12-22",
  "failed": [],
  "teams": {
   "ANA": [
@@ -378,6 +378,12 @@
     "name": "Noah Ostlund",
     "pos": "C",
     "number": 86
+   },
+   {
+    "playerId": "8484255",
+    "name": "Jason Polin",
+    "pos": "R",
+    "number": 41
    },
    {
     "playerId": "8482097",
@@ -2690,6 +2696,12 @@
     "number": 8
    },
    {
+    "playerId": "8486136",
+    "name": "Joshua Kotai",
+    "pos": "G",
+    "number": 60
+   },
+   {
     "playerId": "8478009",
     "name": "Ilya Sorokin",
     "pos": "G",
@@ -3310,6 +3322,12 @@
     "number": 58
    },
    {
+    "playerId": "8485019",
+    "name": "Chase Pietila",
+    "pos": "D",
+    "number": 44
+   },
+   {
     "playerId": "8481056",
     "name": "Spencer Stastney",
     "pos": "D",
@@ -3466,6 +3484,12 @@
     "name": "Brandon Montour",
     "pos": "D",
     "number": 62
+   },
+   {
+    "playerId": "8482866",
+    "name": "Ville Ottavainen",
+    "pos": "D",
+    "number": 46
    },
    {
     "playerId": "8478916",
@@ -3928,12 +3952,6 @@
     "name": "Dennis Hildeby",
     "pos": "G",
     "number": 35
-   },
-   {
-    "playerId": "8481544",
-    "name": "Mads Sogaard",
-    "pos": "G",
-    "number": 30
    },
    {
     "playerId": "8476883",
@@ -4630,10 +4648,10 @@
     "number": 13
    },
    {
-    "playerId": "8482459",
-    "name": "Tyrel Bauer",
-    "pos": "D",
-    "number": 77
+    "playerId": "8486141",
+    "name": "Lucas Wahlin",
+    "pos": "R",
+    "number": null
    },
    {
     "playerId": "8476331",
@@ -4786,12 +4804,6 @@
     "name": "Tom Wilson",
     "pos": "R",
     "number": 43
-   },
-   {
-    "playerId": "8483430",
-    "name": "Ryan Chesley",
-    "pos": "D",
-    "number": 41
    },
    {
     "playerId": "8479345",

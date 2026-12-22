@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21",
+ "fetched": "2026-12-22",
  "source": "ESPN injuries feed",
  "ok": true,
  "players": [
@@ -557,7 +557,7 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-22",
+   "returnDate": "2026-12-27",
    "updated": "2026-12-17",
    "note": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday.",
    "detail": "Guhle will have served the required seven days on IR before Friday's matchup with Buffalo, so it's possible that he could be ready to go in that contest, though he hasn't been officially given the all-clear. Considering the defenseman has just three points in his last 17 outings, his impending return is unlikely to impact the majority of fantasy managers."
@@ -570,7 +570,7 @@
    "status": "Injured Reserve",
    "ltir": true,
    "injury": "Lower Body",
-   "returnDate": "2026-12-26",
+   "returnDate": "2026-12-22",
    "updated": "2026-12-17",
    "note": "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports.",
    "detail": "Kreider shifted to long-term injured reserve last week, but it seems possible that he could return to action at some point during the Canadiens' upcoming road trip, which begins Friday against the Sabres and runs through Tuesday against Columbus. Across 19 appearances this year, the 35-year-old has recorded three goals, six assists, 21 hits, eight blocked shots and six PIM while averaging 13:21 of ice time."
@@ -604,6 +604,19 @@
   {
    "team": "NYI",
    "teamName": "New York Islanders",
+   "name": "Ilya Sorokin",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Lower Body",
+   "returnDate": "2026-12-22",
+   "updated": "2026-12-22",
+   "note": "Sorokin is day-to-day due to a lower-body injury, the Islanders announced Monday.",
+   "detail": "Joshua Kotai was recalled from AHL Hamilton under emergency conditions as a result of Sorokin's injury. Sorokin hasn't been ruled out for Tuesday's home game against Boston, but it seems very unlikely that he'll be available since Kotai was elevated from the minors. Either way, Semyon Varlamov should be expected to draw the start against the Bruins. The Islanders' first game after the holiday break is a rematch against the Bruins on Saturday."
+  },
+  {
+   "team": "NYI",
+   "teamName": "New York Islanders",
    "name": "Bo Horvat",
    "pos": "C",
    "status": "Injured Reserve",
@@ -613,19 +626,6 @@
    "updated": "2026-12-21",
    "note": "Horvat (lower body) was placed on injured reserve Monday.",
    "detail": "Horvat will be out for 4-6 weeks after suffering a lower-body injury in Friday's 3-2 overtime win over Vegas. He has compiled 13 goals, 29 points, 99 shots on net, 18 blocked shots and 44 hits in 35 appearances this season."
-  },
-  {
-   "team": "NYI",
-   "teamName": "New York Islanders",
-   "name": "Ilya Sorokin",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "ltir": false,
-   "injury": "Undisclosed",
-   "returnDate": "2026-12-22",
-   "updated": "2026-12-21",
-   "note": "Sorokin (undisclosed) left Sunday's 4-3 overtime win over the Rangers in the third period, and there was no update on his status after the game, according to Stefen Rosner of NHL.com.",
-   "detail": "Sorokin stopped 20 of 22 shots before giving way to Semyon Varlamov. It's not yet known what caused Sorokin to leave Sunday's game, but he should be considered questionable, at best, for Tuesday's home matchup against Boston at this time. If Sorokin misses any time, Joshua Kotai and Vitek Vanecek will be the options to be elevated from AHL Hamilton."
   },
   {
    "team": "NYI",
@@ -801,13 +801,26 @@
    "teamName": "Philadelphia Flyers",
    "name": "Owen Tippett",
    "pos": "RW",
-   "status": "Out",
+   "status": "Day-To-Day",
    "ltir": false,
    "injury": "Lower Body",
    "returnDate": "2026-12-27",
-   "updated": "2026-12-20",
-   "note": "Tippett (undisclosed) will not play in Sunday's road clash against the Bruins and is also expected to miss Monday's home contest against the Blue Jackets, per Gabriela Carroll of The Philadelphia Inquirer.",
-   "detail": "Tippett's absence for Sunday is confirmed, and he's also in line to miss the second half of the Flyers' upcoming back-to-back. Prior to going down, the 27-year-old winger compiled seven goals, 12 points, 68 shots on net, 54 hits and 15 blocked shots across 29 games this season. In his absence, Noel Acciari is expected to slot into a depth role in Philadelphia's lineup. Tippett's status will be closely monitored Monday regarding the severity of his undisclosed issue."
+   "updated": "2026-12-22",
+   "note": "day-to-day",
+   "detail": "day-to-day"
+  },
+  {
+   "team": "PHI",
+   "teamName": "Philadelphia Flyers",
+   "name": "Matvei Michkov",
+   "pos": "RW",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Upper Body",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-22",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "PHI",
@@ -908,7 +921,7 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-22",
+   "returnDate": "2026-12-26",
    "updated": "2026-12-14",
    "note": "ir",
    "detail": "ir"
@@ -973,7 +986,7 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-22",
+   "returnDate": "2027-01-02",
    "updated": "2026-12-10",
    "note": "ir",
    "detail": "ir"
@@ -1024,8 +1037,8 @@
    "pos": "G",
    "status": "Day-To-Day",
    "ltir": false,
-   "injury": "Upper Body",
-   "returnDate": "2026-12-22",
+   "injury": "",
+   "returnDate": null,
    "updated": "2026-12-21",
    "note": "day-to-day",
    "detail": "day-to-day"
@@ -1064,7 +1077,7 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-22",
+   "returnDate": "2026-12-26",
    "updated": "2026-12-05",
    "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
    "detail": "Hagel has missed Tampa Bay's past two games and is set to miss his third straight when the Lightning face Ottawa on Saturday. He has 13 goals and 25 points in 22 appearances in 2026-27. Hagel should resume serving in a top-six capacity once he's healthy."
@@ -1142,7 +1155,7 @@
    "status": "Injured Reserve",
    "ltir": true,
    "injury": "Back",
-   "returnDate": "2027-04-10",
+   "returnDate": "2027-09-15",
    "updated": "2026-09-30",
    "note": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
    "detail": "There's no timetable for Domi's return after he had complications while undergoing surgery over the summer. The 31-year-old had 12 goals, 36 points and 95 PIM in 80 regular-season appearances with Toronto in 2025-26. Domi will likely serve in a middle-six capacity once he's ready to return."
@@ -1189,19 +1202,6 @@
   {
    "team": "UTA",
    "teamName": "Utah Mammoth",
-   "name": "Logan Cooley",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "ltir": false,
-   "injury": "Lower Body",
-   "returnDate": "2026-12-21",
-   "updated": "2026-12-20",
-   "note": "day-to-day",
-   "detail": "day-to-day"
-  },
-  {
-   "team": "UTA",
-   "teamName": "Utah Mammoth",
    "name": "Michael Carcone",
    "pos": "LW",
    "status": "Injured Reserve",
@@ -1230,13 +1230,13 @@
    "teamName": "Vancouver Canucks",
    "name": "Elias Pettersson",
    "pos": "C",
-   "status": "Day-To-Day",
+   "status": "Out",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-21",
-   "updated": "2026-12-20",
-   "note": "day-to-day",
-   "detail": "day-to-day"
+   "returnDate": "2027-01-05",
+   "updated": "2026-12-22",
+   "note": "Head coach Manny Malhotra said Monday that Pettersson (upper body) has no timeline for a return to the lineup and is week-to-week, Farhan Lalji of TSN reports.",
+   "detail": "Pettersson was hurt Wednesday against Anaheim after a collision with Paul Cotter. Marco Rossi scored an empty-net goal and had a power-play assist in Monday's 5-1 win over the Mammoth, so he should continue to handle the No. 1 center role while Pettersson is sidelined."
   },
   {
    "team": "VAN",
@@ -1324,8 +1324,8 @@
    "status": "Day-To-Day",
    "ltir": false,
    "injury": "Undisclosed",
-   "returnDate": "2026-12-21",
-   "updated": "2026-12-21",
+   "returnDate": "2026-12-22",
+   "updated": "2026-12-22",
    "note": "day-to-day",
    "detail": "day-to-day"
   },
@@ -1435,38 +1435,6 @@
   }
  ],
  "activated": [
-  {
-   "team": "ANA",
-   "teamName": "Anaheim Ducks",
-   "name": "A.J. Greer",
-   "pos": "LW",
-   "injury": "Upper Body",
-   "since": "2026-12-07"
-  },
-  {
-   "team": "DET",
-   "teamName": "Detroit Red Wings",
-   "name": "Simon Edvinsson",
-   "pos": "D",
-   "injury": "Not Injury Related",
-   "since": "2026-12-07"
-  },
-  {
-   "team": "TB",
-   "teamName": "Tampa Bay Lightning",
-   "name": "Victor Hedman",
-   "pos": "D",
-   "injury": "Lower Body",
-   "since": "2026-12-07"
-  },
-  {
-   "team": "WSH",
-   "teamName": "Washington Capitals",
-   "name": "Rasmus Sandin",
-   "pos": "D",
-   "injury": "Knee",
-   "since": "2026-12-07"
-  },
   {
    "team": "NYI",
    "teamName": "New York Islanders",
