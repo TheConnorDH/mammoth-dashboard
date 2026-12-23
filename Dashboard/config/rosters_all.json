@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22",
+ "fetched": "2026-12-23",
  "failed": [],
  "teams": {
   "ANA": [
@@ -2040,12 +2040,6 @@
     "number": 49
    },
    {
-    "playerId": "8484231",
-    "name": "Charlie Stramel",
-    "pos": "C",
-    "number": 15
-   },
-   {
     "playerId": "8481477",
     "name": "Nico Sturm",
     "pos": "C",
@@ -3876,12 +3870,6 @@
     "number": 23
    },
    {
-    "playerId": "8481592",
-    "name": "Jakob Pelletier",
-    "pos": "L",
-    "number": 22
-   },
-   {
     "playerId": "8478010",
     "name": "Brayden Point",
     "pos": "C",
@@ -4646,12 +4634,6 @@
     "name": "Gabriel Vilardi",
     "pos": "C",
     "number": 13
-   },
-   {
-    "playerId": "8486141",
-    "name": "Lucas Wahlin",
-    "pos": "R",
-    "number": null
    },
    {
     "playerId": "8476331",

@@ -1,18 +1,18 @@
 {
- "fetched": "2026-12-22",
+ "fetched": "2026-12-23",
  "source": "ESPN injuries feed",
  "ok": true,
  "players": [
   {
    "team": "ANA",
    "teamName": "Anaheim Ducks",
-   "name": "Ryan Poehling",
-   "pos": "C",
+   "name": "Troy Terry",
+   "pos": "RW",
    "status": "Day-To-Day",
    "ltir": false,
-   "injury": "Upper Body",
-   "returnDate": "2026-12-22",
-   "updated": "2026-12-21",
+   "injury": "Lower Body",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-23",
    "note": "day-to-day",
    "detail": "day-to-day"
   },
@@ -32,19 +32,6 @@
   {
    "team": "ANA",
    "teamName": "Anaheim Ducks",
-   "name": "Troy Terry",
-   "pos": "RW",
-   "status": "Out",
-   "ltir": false,
-   "injury": "Lower Body",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-10",
-   "note": "out",
-   "detail": "out"
-  },
-  {
-   "team": "ANA",
-   "teamName": "Anaheim Ducks",
    "name": "Tim Washe",
    "pos": "C",
    "status": "Injured Reserve",
@@ -60,13 +47,13 @@
    "teamName": "Boston Bruins",
    "name": "Will Borgen",
    "pos": "D",
-   "status": "Out",
+   "status": "Day-To-Day",
    "ltir": false,
    "injury": "Undisclosed",
    "returnDate": "2026-12-26",
-   "updated": "2026-12-20",
-   "note": "out",
-   "detail": "out"
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "BOS",
@@ -110,28 +97,28 @@
   {
    "team": "BUF",
    "teamName": "Buffalo Sabres",
-   "name": "Beck Malenstyn",
-   "pos": "LW",
+   "name": "Jiri Kulich",
+   "pos": "C",
    "status": "Day-To-Day",
    "ltir": false,
-   "injury": "Illness",
-   "returnDate": "2026-12-22",
-   "updated": "2026-12-21",
-   "note": "Malenstyn is dealing with an illness, according to Joe Yerdon of Bleacher Report on Sunday.",
-   "detail": "Malenstyn managed 6:17 of ice time during Sunday's 5-2 win over the Kings, but head coach Lindy Ruff eventually removed the forward from the game. As of now, Malenstyn should be considered questionable for Tuesday's game in Pittsburgh."
+   "injury": "Lower Body",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "BUF",
    "teamName": "Buffalo Sabres",
-   "name": "Jiri Kulich",
-   "pos": "C",
-   "status": "Out",
+   "name": "Ukko-Pekka Luukkonen",
+   "pos": "G",
+   "status": "Day-To-Day",
    "ltir": false,
    "injury": "Lower Body",
    "returnDate": "2026-12-26",
-   "updated": "2026-12-21",
-   "note": "Head coach Lindy Ruff said that Kulich played through a lower-body injury during Sunday's 5-2 win over the Kings and is doubtful for Tuesday's game in Pittsburgh, Joe Yerdon of Bleacher Report reports.",
-   "detail": "Kulich was held off the scoresheet for the third consecutive game Sunday, and he has not found the back of the net since Nov. 27 against the Penguins. Barring a change in his status, the Sabres will more than likely be recalling a forward from AHL Rochester, as the team is now short up front."
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "BUF",
@@ -193,8 +180,8 @@
    "status": "Day-To-Day",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-22",
-   "updated": "2026-12-20",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
    "note": "day-to-day",
    "detail": "day-to-day"
   },
@@ -329,30 +316,43 @@
    "detail": "Manson has been out since he got injured Oct. 28 versus the Devils. This update has him tracking to return right on time compared to the eight-week recovery period he was given. He will need to be activated from long-term injured reserve when ready to play."
   },
   {
-   "team": "DAL",
-   "teamName": "Dallas Stars",
-   "name": "Tyler Myers",
-   "pos": "D",
+   "team": "CBJ",
+   "teamName": "Columbus Blue Jackets",
+   "name": "Adam Fantilli",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Illness",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
+  },
+  {
+   "team": "CBJ",
+   "teamName": "Columbus Blue Jackets",
+   "name": "Dmitri Voronkov",
+   "pos": "LW",
    "status": "Day-To-Day",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-22",
-   "updated": "2026-12-21",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
    "note": "day-to-day",
    "detail": "day-to-day"
   },
   {
    "team": "DAL",
    "teamName": "Dallas Stars",
-   "name": "Mikko Rantanen",
-   "pos": "RW",
-   "status": "Injured Reserve",
+   "name": "Jason Robertson",
+   "pos": "LW",
+   "status": "Day-To-Day",
    "ltir": false,
-   "injury": "Hand",
-   "returnDate": "2027-01-15",
-   "updated": "2026-12-20",
-   "note": "ir",
-   "detail": "ir"
+   "injury": "Lower Body",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "DAL",
@@ -362,8 +362,21 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-19",
+   "returnDate": "2027-01-17",
+   "updated": "2026-12-22",
+   "note": "Seguin (lower body) is expected to miss several weeks, Stars radio analyst Bruce LeVine reports Tuesday.",
+   "detail": "Seguin has already missed two games and is currently on injured reserve, but this latest update speaks to a significantly more serious injury. In 33 games this year, the 34-year-old center has managed just five goals and eight assists and will likely miss the 30-point threshold for the third straight year."
+  },
+  {
+   "team": "DAL",
+   "teamName": "Dallas Stars",
+   "name": "Mikko Rantanen",
+   "pos": "RW",
+   "status": "Injured Reserve",
+   "ltir": false,
+   "injury": "Hand",
+   "returnDate": "2027-01-17",
+   "updated": "2026-12-20",
    "note": "ir",
    "detail": "ir"
   },
@@ -401,10 +414,10 @@
    "status": "Day-To-Day",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-22",
-   "updated": "2026-12-21",
-   "note": "Chiarot (upper body) is considered questionable heading into Tuesday's matchup with Toronto, Ansar Khan of MLive.com reports.",
-   "detail": "Chiarot was unable to play in Sunday's clash with the Lightning due to his upper-body problem and could be in danger of missing another game. In fact, with the NHL's Christmas break upcoming, it wouldn't be a shock to see the team hold the blueliner out of the lineup to give him the extra time to recover. Chiarot has scored just once in 35 games this year, so his potential absence is unlikely to significantly impact fantasy managers."
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "DET",
@@ -513,6 +526,19 @@
   {
    "team": "LA",
    "teamName": "Los Angeles Kings",
+   "name": "Kevin Fiala",
+   "pos": "LW",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Personal",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
+  },
+  {
+   "team": "LA",
+   "teamName": "Los Angeles Kings",
    "name": "Darcy Kuemper",
    "pos": "G",
    "status": "Injured Reserve",
@@ -541,13 +567,13 @@
    "teamName": "Montreal Canadiens",
    "name": "Ivan Demidov",
    "pos": "RW",
-   "status": "Out",
+   "status": "Day-To-Day",
    "ltir": false,
    "injury": "Undisclosed",
    "returnDate": "2026-12-26",
-   "updated": "2026-12-17",
-   "note": "out",
-   "detail": "out"
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "MTL",
@@ -561,19 +587,6 @@
    "updated": "2026-12-17",
    "note": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday.",
    "detail": "Guhle will have served the required seven days on IR before Friday's matchup with Buffalo, so it's possible that he could be ready to go in that contest, though he hasn't been officially given the all-clear. Considering the defenseman has just three points in his last 17 outings, his impending return is unlikely to impact the majority of fantasy managers."
-  },
-  {
-   "team": "MTL",
-   "teamName": "Montreal Canadiens",
-   "name": "Chris Kreider",
-   "pos": "LW",
-   "status": "Injured Reserve",
-   "ltir": true,
-   "injury": "Lower Body",
-   "returnDate": "2026-12-22",
-   "updated": "2026-12-17",
-   "note": "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports.",
-   "detail": "Kreider shifted to long-term injured reserve last week, but it seems possible that he could return to action at some point during the Canadiens' upcoming road trip, which begins Friday against the Sabres and runs through Tuesday against Columbus. Across 19 appearances this year, the 35-year-old has recorded three goals, six assists, 21 hits, eight blocked shots and six PIM while averaging 13:21 of ice time."
   },
   {
    "team": "NJ",
@@ -609,10 +622,10 @@
    "status": "Day-To-Day",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-22",
-   "updated": "2026-12-22",
-   "note": "Sorokin is day-to-day due to a lower-body injury, the Islanders announced Monday.",
-   "detail": "Joshua Kotai was recalled from AHL Hamilton under emergency conditions as a result of Sorokin's injury. Sorokin hasn't been ruled out for Tuesday's home game against Boston, but it seems very unlikely that he'll be available since Kotai was elevated from the minors. Either way, Semyon Varlamov should be expected to draw the start against the Bruins. The Islanders' first game after the holiday break is a rematch against the Bruins on Saturday."
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "NYI",
@@ -648,7 +661,7 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Shoulder",
-   "returnDate": "2026-12-26",
+   "returnDate": "2026-12-30",
    "updated": "2026-12-19",
    "note": "Pulock (shoulder) was placed on injured reserve Saturday, retroactive to Nov. 19.",
    "detail": "Pulock has been out for one month with a shoulder issue, but he'll ultimately move to IR to likely open up a roster spot for a forward to be called up. When healthy this season, the 32-year-old blueliner has compiled four points, a plus-7 rating, 15 shots on net, 12 hits and 30 blocked shots across 17 games this season. He appears to be on track to return in the near future, so his status will be monitored closely for the time being."
@@ -801,13 +814,13 @@
    "teamName": "Philadelphia Flyers",
    "name": "Owen Tippett",
    "pos": "RW",
-   "status": "Day-To-Day",
+   "status": "Injured Reserve",
    "ltir": false,
    "injury": "Lower Body",
-   "returnDate": "2026-12-27",
+   "returnDate": "2027-01-07",
    "updated": "2026-12-22",
-   "note": "day-to-day",
-   "detail": "day-to-day"
+   "note": "ir",
+   "detail": "ir"
   },
   {
    "team": "PHI",
@@ -856,8 +869,21 @@
    "status": "Day-To-Day",
    "ltir": false,
    "injury": "Upper Body",
-   "returnDate": "2026-12-22",
-   "updated": "2026-12-21",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
+  },
+  {
+   "team": "PIT",
+   "teamName": "Pittsburgh Penguins",
+   "name": "Samuel Girard",
+   "pos": "D",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Lower Body",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
    "note": "day-to-day",
    "detail": "day-to-day"
   },
@@ -942,6 +968,32 @@
   {
    "team": "SJ",
    "teamName": "San Jose Sharks",
+   "name": "Ivar Stenberg",
+   "pos": "LW",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Lower Body",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
+  },
+  {
+   "team": "SJ",
+   "teamName": "San Jose Sharks",
+   "name": "Michael Misa",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Upper Body",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
+  },
+  {
+   "team": "SJ",
+   "teamName": "San Jose Sharks",
    "name": "Yaroslav Askarov",
    "pos": "G",
    "status": "Injured Reserve",
@@ -977,6 +1029,19 @@
    "updated": "2026-11-15",
    "note": "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports.",
    "detail": "Musty suffered an upper-body injury ahead of training camp and was expected to have a long-term absence. He's been on non-roster injured reserve to begin the regular season, and it's not yet clear when he'll be deemed healthy. Once the 21-year-old is cleared to return to game action, he'll presumably be sent to AHL San Jose."
+  },
+  {
+   "team": "SEA",
+   "teamName": "Seattle Kraken",
+   "name": "Ryker Evans",
+   "pos": "D",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Upper Body",
+   "returnDate": "2026-12-29",
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "SEA",
@@ -1033,15 +1098,15 @@
   {
    "team": "TB",
    "teamName": "Tampa Bay Lightning",
-   "name": "Andrei Vasilevskiy",
-   "pos": "G",
-   "status": "Day-To-Day",
+   "name": "Brandon Hagel",
+   "pos": "LW",
+   "status": "Injured Reserve",
    "ltir": false,
-   "injury": "",
-   "returnDate": null,
-   "updated": "2026-12-21",
-   "note": "day-to-day",
-   "detail": "day-to-day"
+   "injury": "Lower Body",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-22",
+   "note": "Hagel (lower body) is hoping to play against the Panthers on Saturday, Erik Erlendsson of LightningInsider.com reports.",
+   "detail": "Hagel has missed the Bolts' last 11 contests and will be sidelined for at least one more when the team faces the Blues on Tuesday. Still, Hagel appears to be trending in the right direction and should fill a top-six role once given the all-clear. He figures to remain a point-per-game player whenever he does return to the lineup."
   },
   {
    "team": "TB",
@@ -1068,19 +1133,6 @@
    "updated": "2026-12-07",
    "note": "ir",
    "detail": "ir"
-  },
-  {
-   "team": "TB",
-   "teamName": "Tampa Bay Lightning",
-   "name": "Brandon Hagel",
-   "pos": "LW",
-   "status": "Injured Reserve",
-   "ltir": false,
-   "injury": "Lower Body",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-05",
-   "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
-   "detail": "Hagel has missed Tampa Bay's past two games and is set to miss his third straight when the Lightning face Ottawa on Saturday. He has 13 goals and 25 points in 22 appearances in 2026-27. Hagel should resume serving in a top-six capacity once he's healthy."
   },
   {
    "team": "TB",
@@ -1319,13 +1371,26 @@
   {
    "team": "VGK",
    "teamName": "Vegas Golden Knights",
+   "name": "Rasmus Andersson",
+   "pos": "D",
+   "status": "Day-To-Day",
+   "ltir": false,
+   "injury": "Lower Body",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
+  },
+  {
+   "team": "VGK",
+   "teamName": "Vegas Golden Knights",
    "name": "Victor Olofsson",
    "pos": "LW",
    "status": "Day-To-Day",
    "ltir": false,
    "injury": "Undisclosed",
-   "returnDate": "2026-12-22",
-   "updated": "2026-12-22",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
    "note": "day-to-day",
    "detail": "day-to-day"
   },
@@ -1371,41 +1436,41 @@
   {
    "team": "WPG",
    "teamName": "Winnipeg Jets",
-   "name": "Elias Salomonsson",
-   "pos": "D",
+   "name": "Nico Daws",
+   "pos": "G",
    "status": "Day-To-Day",
    "ltir": false,
    "injury": "Undisclosed",
-   "returnDate": "2026-12-22",
-   "updated": "2026-12-21",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
    "note": "day-to-day",
    "detail": "day-to-day"
   },
   {
    "team": "WPG",
    "teamName": "Winnipeg Jets",
-   "name": "Kyle Connor",
-   "pos": "LW",
+   "name": "Elias Salomonsson",
+   "pos": "D",
    "status": "Day-To-Day",
    "ltir": false,
-   "injury": "Undisclosed",
-   "returnDate": "2026-12-22",
-   "updated": "2026-12-21",
-   "note": "Connor (undisclosed) exited Sunday's 5-3 loss to the Stars late in the third period, and there was no update on his status after the game, according to Ken Wiebe of The Winnipeg Free Press.",
-   "detail": "Connor left the game after getting hit by a puck on an attempted dump-in by teammate Neal Pionk. Connor proceeded to slamm his stick against the boards in frustration, which could be a bad sign if he immediately knew something was wrong regarding a potential injury. Connor can be considered day-to-day until there is an update on his status ahead of Tuesday's game in Nashville."
+   "injury": "Lower Body",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23",
+   "note": "day-to-day",
+   "detail": "day-to-day"
   },
   {
    "team": "WPG",
    "teamName": "Winnipeg Jets",
-   "name": "Nico Daws",
-   "pos": "G",
-   "status": "Out",
+   "name": "Tyrel Bauer",
+   "pos": "D",
+   "status": "Injured Reserve",
    "ltir": false,
-   "injury": "Undisclosed",
+   "injury": "Personal",
    "returnDate": "2026-12-26",
-   "updated": "2026-12-21",
-   "note": "Head coach Scott Arniel said Sunday that he doesn't think Daws (illness/undisclosed) will travel with the team for Tuesday's game in Nashville, Ken Wiebe of The Winnipeg Free Press reports.",
-   "detail": "Daws was not available for Sunday's rematch against the Stars, and he is poised to miss a second consecutive game Tuesday against the Predators. After the Christmas break, the Jets will resume play Saturday in Minnesota. Daws is currently day-to-day, so he could be available for that game, though that has yet to be determined."
+   "updated": "2026-12-22",
+   "note": "Bauer (personal) was granted non-roster status and won't play against Nashville on Tuesday, Ken Wiebe of The Winnipeg Free Press reports.",
+   "detail": "Bauer has one goal, two points, 14 blocked shots, 50 hits and 42 PIM in 26 appearances this season. It's unclear when he will return to the lineup. According to Mitchell Clinton of the Jets' official site, Bauer is currently with his family after the death of his grandmother."
   },
   {
    "team": "WPG",
@@ -1802,6 +1867,14 @@
    "pos": "D",
    "injury": "Knee",
    "since": "2026-12-21"
+  },
+  {
+   "team": "MTL",
+   "teamName": "Montreal Canadiens",
+   "name": "Chris Kreider",
+   "pos": "LW",
+   "injury": "Lower Body",
+   "since": "2026-12-23"
   }
  ]
 }
