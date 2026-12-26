@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25",
+ "fetched": "2026-12-26",
  "failed": [],
  "teams": {
   "ANA": [
@@ -4582,6 +4582,12 @@
     "number": 81
    },
    {
+    "playerId": "8479393",
+    "name": "Noah Gregor",
+    "pos": "L",
+    "number": 73
+   },
+   {
     "playerId": "8480113",
     "name": "Alex Iafallo",
     "pos": "L",
@@ -4634,6 +4640,12 @@
     "name": "Gabriel Vilardi",
     "pos": "C",
     "number": 13
+   },
+   {
+    "playerId": "8482459",
+    "name": "Tyrel Bauer",
+    "pos": "D",
+    "number": 77
    },
    {
     "playerId": "8476331",

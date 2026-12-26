@@ -13,6 +13,6 @@ What the numbers showed:
 
 **Where Utah stands:** 11th in the power rankings (likely 6th-20th), Tier 4, rated +4.9 standings points per 84 games vs. an average team. Projected 99 points (80% range 90-108), 69% playoff odds, previously 80%.
 
-**What to watch next:** Saturday at Los Angeles Kings (Utah 48%); Tuesday vs. New Jersey Devils (Utah 47%); Thursday vs. Colorado Avalanche (Utah 43%).
+**What to watch next:** Saturday at Los Angeles Kings (Utah 49%); Tuesday vs. New Jersey Devils (Utah 47%); Thursday vs. Colorado Avalanche (Utah 43%).
 
 *Data note: MoneyPuck data through Dec 21; NHL results through Dec 22. Brief generated automatically from the numbers on this page.*
