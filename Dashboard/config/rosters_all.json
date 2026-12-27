@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-26",
+ "fetched": "2026-12-27",
  "failed": [],
  "teams": {
   "ANA": [
@@ -310,6 +310,12 @@
     "name": "Jeremy Swayman",
     "pos": "G",
     "number": 1
+   },
+   {
+    "playerId": "8485538",
+    "name": "Simon Zajicek",
+    "pos": "G",
+    "number": 85
    }
   ],
   "BUF": [
@@ -2338,6 +2344,12 @@
     "number": 17
    },
    {
+    "playerId": "8484834",
+    "name": "Ben Steeves",
+    "pos": "L",
+    "number": 68
+   },
+   {
     "playerId": "8480990",
     "name": "Declan Chisholm",
     "pos": "D",
@@ -3044,6 +3056,12 @@
     "number": 86
    },
    {
+    "playerId": "8483731",
+    "name": "Alex Bump",
+    "pos": "L",
+    "number": 20
+   },
+   {
     "playerId": "8478047",
     "name": "Michael Bunting",
     "pos": "L",
@@ -3206,6 +3224,12 @@
     "name": "Connor Dewar",
     "pos": "C",
     "number": 19
+   },
+   {
+    "playerId": "8481019",
+    "name": "David Gustafsson",
+    "pos": "C",
+    "number": 13
    },
    {
     "playerId": "8485414",
@@ -4524,6 +4548,12 @@
     "name": "Noah Hanifin",
     "pos": "D",
     "number": 15
+   },
+   {
+    "playerId": "8485138",
+    "name": "Viliam Kmec",
+    "pos": "D",
+    "number": 74
    },
    {
     "playerId": "8478468",

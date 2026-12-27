@@ -1,18 +1,16 @@
-## Utah lost 1-5 at Vancouver Canucks
+## Utah lost 0-4 at Los Angeles Kings
 
-Utah is 20-14-5, 6th in the Central. Game 39 (Dec 21, away): Utah lost 1-5; shots on goal Utah 32, VAN 21. Expected goals Utah 2.9, VAN 2.0 (5v5: Utah 1.9, VAN 1.7); replaying every shot by its quality, Utah wins 66% of the time.
+Utah is 20-15-5, 7th in the Central. Game 40 (Dec 26, away): Utah lost 0-4; shots on goal Utah 31, LAK 29. Expected goals Utah 2.9, LAK 3.0 (5v5: Utah 2.5, LAK 1.9); replaying every shot by its quality, Utah wins 48% of the time.
 
 What the numbers showed:
 
-- **Scoring.** Dylan Guenther (1G 0A).
-- **In net.** Sebastian Cossa (UTA): allowed 0 on 4 shots worth 0.4 expected goals, 0.4 goals better than expected.
-- **In net.** Karel Vejmelka (UTA): allowed 4 on 16 shots worth 1.8 expected goals, 2.2 goals worse than expected.
-- **In net.** Leevi Merilinen (VAN): allowed 1 on 32 shots worth 2.9 expected goals, 1.9 goals better than expected.
-- **Player Impact (goals).** Best: Logan Cooley (+0.46), Dylan Guenther (+0.46), Sebastian Cossa (+0.38). Lowest: Karel Vejmelka (-2.24), Clayton Keller (-0.47), Anders Lee (-0.44).
-- **Process vs. results.** 45 points vs. 48.7 expected from shot quality; expected goals 130.4 for, 112.9 against.
+- **In net.** Anton Forsberg (LAK): allowed 0 on 31 shots worth 2.9 expected goals, 2.9 goals better than expected.
+- **In net.** Karel Vejmelka (UTA): allowed 3 on 28 shots worth 3.0 expected goals, 0.0 goals worse than expected.
+- **Player Impact (goals).** Best: Barrett Hayton (+0.19), Dmitri Simashev (+0.19), Jack McBain (+0.10). Lowest: Nick Schmaltz (-0.70), Clayton Keller (-0.59), Lawson Crouse (-0.41).
+- **Process vs. results.** 45 points vs. 49.4 expected from shot quality; expected goals 133.3 for, 117.1 against.
 
-**Where Utah stands:** 11th in the power rankings (likely 6th-20th), Tier 4, rated +4.9 standings points per 84 games vs. an average team. Projected 99 points (80% range 90-108), 69% playoff odds, previously 80%.
+**Where Utah stands:** 12th in the power rankings (likely 6th-21st), Tier 4, rated +4.0 standings points per 84 games vs. an average team. Projected 97 points (80% range 88-107), 60% playoff odds, previously 69%.
 
-**What to watch next:** Saturday at Los Angeles Kings (Utah 49%); Tuesday vs. New Jersey Devils (Utah 47%); Thursday vs. Colorado Avalanche (Utah 43%).
+**What to watch next:** Tuesday vs. New Jersey Devils (Utah 47%); Thursday vs. Colorado Avalanche (Utah 43%); Saturday vs. Vancouver Canucks (Utah 78%).
 
-*Data note: MoneyPuck data through Dec 21; NHL results through Dec 22. Brief generated automatically from the numbers on this page.*
+*Data note: MoneyPuck data through Dec 26; NHL results through Dec 26. Brief generated automatically from the numbers on this page.*
