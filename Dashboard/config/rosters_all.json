@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27",
+ "fetched": "2026-12-28",
  "failed": [],
  "teams": {
   "ANA": [
@@ -315,7 +315,7 @@
     "playerId": "8485538",
     "name": "Simon Zajicek",
     "pos": "G",
-    "number": 85
+    "number": 34
    }
   ],
   "BUF": [
@@ -1376,6 +1376,12 @@
     "number": 1
    },
    {
+    "playerId": "8477990",
+    "name": "Brandon Halverson",
+    "pos": "G",
+    "number": 33
+   },
+   {
     "playerId": "8479979",
     "name": "Jake Oettinger",
     "pos": "G",
@@ -1966,6 +1972,12 @@
     "number": 64
    },
    {
+    "playerId": "8482922",
+    "name": "Kirill Kirsanov",
+    "pos": "D",
+    "number": 78
+   },
+   {
     "playerId": "8476341",
     "name": "Anton Forsberg",
     "pos": "G",
@@ -2032,6 +2044,12 @@
     "name": "Kirill Kaprizov",
     "pos": "L",
     "number": 97
+   },
+   {
+    "playerId": "8483478",
+    "name": "Rieger Lorenz",
+    "pos": "L",
+    "number": 61
    },
    {
     "playerId": "8477446",
@@ -2136,6 +2154,12 @@
     "name": "Owen Beck",
     "pos": "C",
     "number": 62
+   },
+   {
+    "playerId": "8482132",
+    "name": "Brett Berard",
+    "pos": "L",
+    "number": 37
    },
    {
     "playerId": "8482737",
@@ -2702,12 +2726,6 @@
     "number": 8
    },
    {
-    "playerId": "8486136",
-    "name": "Joshua Kotai",
-    "pos": "G",
-    "number": 60
-   },
-   {
     "playerId": "8478009",
     "name": "Ilya Sorokin",
     "pos": "G",
@@ -2798,12 +2816,6 @@
     "name": "Max Sasson",
     "pos": "C",
     "number": 63
-   },
-   {
-    "playerId": "8483669",
-    "name": "Adam Sykora",
-    "pos": "L",
-    "number": 38
    },
    {
     "playerId": "8475765",
@@ -3180,12 +3192,6 @@
     "name": "Cam York",
     "pos": "D",
     "number": 8
-   },
-   {
-    "playerId": "8482783",
-    "name": "Aleksei Kolosov",
-    "pos": "G",
-    "number": 35
    },
    {
     "playerId": "8478435",
@@ -3760,12 +3766,6 @@
     "number": 13
    },
    {
-    "playerId": "8477573",
-    "name": "Nathan Walker",
-    "pos": "L",
-    "number": 26
-   },
-   {
     "playerId": "8482111",
     "name": "Justin Barron",
     "pos": "D",
@@ -4308,6 +4308,12 @@
     "number": 74
    },
    {
+    "playerId": "8480441",
+    "name": "Trey Fix-Wolansky",
+    "pos": "R",
+    "number": 64
+   },
+   {
     "playerId": "8475848",
     "name": "Brendan Gallagher",
     "pos": "R",
@@ -4366,6 +4372,12 @@
     "name": "Marco Rossi",
     "pos": "C",
     "number": 23
+   },
+   {
+    "playerId": "8480851",
+    "name": "Akil Thomas",
+    "pos": "C",
+    "number": 44
    },
    {
     "playerId": "8481163",
