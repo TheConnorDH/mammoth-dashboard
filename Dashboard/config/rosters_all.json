@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28",
+ "fetched": "2026-12-29",
  "failed": [],
  "teams": {
   "ANA": [
@@ -140,6 +140,12 @@
     "name": "Stian Solberg",
     "pos": "D",
     "number": 50
+   },
+   {
+    "playerId": "8476316",
+    "name": "Laurent Brossoit",
+    "pos": "G",
+    "number": 31
    },
    {
     "playerId": "8480843",
@@ -310,12 +316,6 @@
     "name": "Jeremy Swayman",
     "pos": "G",
     "number": 1
-   },
-   {
-    "playerId": "8485538",
-    "name": "Simon Zajicek",
-    "pos": "G",
-    "number": 34
    }
   ],
   "BUF": [
@@ -2046,12 +2046,6 @@
     "number": 97
    },
    {
-    "playerId": "8483478",
-    "name": "Rieger Lorenz",
-    "pos": "L",
-    "number": 61
-   },
-   {
     "playerId": "8477446",
     "name": "Michael McCarron",
     "pos": "C",
@@ -2234,6 +2228,12 @@
     "number": 85
    },
    {
+    "playerId": "8484403",
+    "name": "Florian Xhekaj",
+    "pos": "L",
+    "number": 63
+   },
+   {
     "playerId": "8478851",
     "name": "Alexandre Carrier",
     "pos": "D",
@@ -2244,6 +2244,12 @@
     "name": "Noah Dobson",
     "pos": "D",
     "number": 53
+   },
+   {
+    "playerId": "8483686",
+    "name": "Adam Engstrom",
+    "pos": "D",
+    "number": 42
    },
    {
     "playerId": "8482087",
@@ -3232,12 +3238,6 @@
     "number": 19
    },
    {
-    "playerId": "8481019",
-    "name": "David Gustafsson",
-    "pos": "C",
-    "number": 13
-   },
-   {
     "playerId": "8485414",
     "name": "Ben Kindel",
     "pos": "C",
@@ -3344,12 +3344,6 @@
     "name": "Kris Letang",
     "pos": "D",
     "number": 58
-   },
-   {
-    "playerId": "8485019",
-    "name": "Chase Pietila",
-    "pos": "D",
-    "number": 44
    },
    {
     "playerId": "8481056",
@@ -3536,12 +3530,6 @@
     "number": 71
    },
    {
-    "playerId": "8484994",
-    "name": "Igor Chernyshov",
-    "pos": "L",
-    "number": 92
-   },
-   {
     "playerId": "8480848",
     "name": "Ty Dellandrea",
     "pos": "C",
@@ -3552,6 +3540,12 @@
     "name": "Adam Gaudette",
     "pos": "R",
     "number": 81
+   },
+   {
+    "playerId": "8480825",
+    "name": "Patrick Giles",
+    "pos": "R",
+    "number": 54
    },
    {
     "playerId": "8476624",
@@ -4742,12 +4736,6 @@
     "name": "Nico Daws",
     "pos": "G",
     "number": 35
-   },
-   {
-    "playerId": "8483711",
-    "name": "Domenic DiVincentiis",
-    "pos": "G",
-    "number": 50
    },
    {
     "playerId": "8479973",
