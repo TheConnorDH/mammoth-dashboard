@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29",
+ "fetched": "2026-12-30",
  "failed": [],
  "teams": {
   "ANA": [
@@ -818,12 +818,6 @@
     "number": 43
    },
    {
-    "playerId": "8482747",
-    "name": "Brennan Othmann",
-    "pos": "L",
-    "number": 78
-   },
-   {
     "playerId": "8481028",
     "name": "Martin Pospisil",
     "pos": "C",
@@ -1442,6 +1436,12 @@
     "name": "Emmitt Finnie",
     "pos": "C",
     "number": 58
+   },
+   {
+    "playerId": "8483459",
+    "name": "Dylan James",
+    "pos": "L",
+    "number": 70
    },
    {
     "playerId": "8483464",
@@ -2494,6 +2494,12 @@
     "name": "Nino Niederreiter",
     "pos": "R",
     "number": 28
+   },
+   {
+    "playerId": "8483696",
+    "name": "Cole O'Hara",
+    "pos": "R",
+    "number": 19
    },
    {
     "playerId": "8475158",
@@ -3816,6 +3822,12 @@
   ],
   "TBL": [
    {
+    "playerId": "8481720",
+    "name": "Nick Abruzzese",
+    "pos": "C",
+    "number": 80
+   },
+   {
     "playerId": "8478519",
     "name": "Anthony Cirelli",
     "pos": "C",
@@ -3864,6 +3876,12 @@
     "number": 29
    },
    {
+    "playerId": "8483752",
+    "name": "Dominic James",
+    "pos": "C",
+    "number": 17
+   },
+   {
     "playerId": "8476453",
     "name": "Nikita Kucherov",
     "pos": "R",
@@ -3886,6 +3904,12 @@
     "name": "Sam O'Reilly",
     "pos": "R",
     "number": 23
+   },
+   {
+    "playerId": "8481592",
+    "name": "Jakob Pelletier",
+    "pos": "L",
+    "number": 22
    },
    {
     "playerId": "8478010",
