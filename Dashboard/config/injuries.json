@@ -385,13 +385,13 @@
    "teamName": "Edmonton Oilers",
    "name": "Shakir Mukhamadullin",
    "pos": "D",
-   "status": "Day-To-Day",
+   "status": "Injured Reserve",
    "ltir": false,
    "injury": "Undisclosed",
-   "returnDate": "2026-12-30",
-   "updated": "2026-12-29",
-   "note": "day-to-day",
-   "detail": "day-to-day"
+   "returnDate": "2027-01-05",
+   "updated": "2026-12-30",
+   "note": "Mukhamadullin (undisclosed) was placed on injured reserve Wednesday.",
+   "detail": "Mukhamadullin hasn't played since Dec. 17 because of the injury. He's recorded a goal and two points in 31 appearances with Edmonton in 2026-27. Josh Brown was recalled by the Oilers in a corresponding move."
   },
   {
    "team": "EDM",
@@ -1272,7 +1272,7 @@
    "status": "Injured Reserve",
    "ltir": false,
    "injury": "Undisclosed",
-   "returnDate": "2026-12-30",
+   "returnDate": "2027-01-30",
    "updated": "2026-09-29",
    "note": "ir-nr",
    "detail": "ir-nr"
