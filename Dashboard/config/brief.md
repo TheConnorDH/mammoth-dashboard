@@ -10,8 +10,8 @@ What the numbers showed:
 - **Player Impact (goals).** Best: Anders Lee (+1.40), Vincent Trocheck (+0.89), Yegor Borikov (+0.46). Lowest: Lawson Crouse (-0.60), John Marino (-0.55), Jack McBain (-0.44).
 - **Process vs. results.** 47 points vs. 51.1 expected from shot quality; expected goals 137.2 for, 119.0 against.
 
-**Where Utah stands:** 12th in the power rankings (likely 6th-20th), Tier 4, rated +5.2 standings points per 84 games vs. an average team. Projected 99 points (80% range 90-108), 72% playoff odds, previously 63%.
+**Where Utah stands:** 12th in the power rankings (likely 6th-20th), Tier 4, rated +5.2 standings points per 84 games vs. an average team. Projected 99 points (80% range 90-108), 71% playoff odds, previously 63%.
 
 **What to watch next:** Thursday vs. Colorado Avalanche (Utah 43%); Saturday vs. Vancouver Canucks (Utah 78%); Tuesday vs. Ottawa Senators (Utah 52%).
 
-*Data note: MoneyPuck data through Dec 29; NHL results through Dec 29. Brief generated automatically from the numbers on this page.*
+*Data note: MoneyPuck data through Dec 29; NHL results through Dec 30. Brief generated automatically from the numbers on this page.*

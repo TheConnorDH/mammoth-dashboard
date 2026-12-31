@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-30",
+ "fetched": "2026-12-31",
  "failed": [],
  "teams": {
   "ANA": [
@@ -1590,12 +1590,6 @@
     "number": 13
    },
    {
-    "playerId": "8479368",
-    "name": "Max Jones",
-    "pos": "L",
-    "number": 46
-   },
-   {
     "playerId": "8478472",
     "name": "Mathieu Joseph",
     "pos": "R",
@@ -2040,6 +2034,12 @@
     "number": 97
    },
    {
+    "playerId": "8483478",
+    "name": "Rieger Lorenz",
+    "pos": "L",
+    "number": 61
+   },
+   {
     "playerId": "8477446",
     "name": "Michael McCarron",
     "pos": "C",
@@ -2384,6 +2384,12 @@
     "name": "Brenden Dillon",
     "pos": "D",
     "number": 5
+   },
+   {
+    "playerId": "8482194",
+    "name": "Ethan Edwards",
+    "pos": "D",
+    "number": 73
    },
    {
     "playerId": "8476462",
@@ -3868,12 +3874,6 @@
     "name": "Dominic James",
     "pos": "C",
     "number": 17
-   },
-   {
-    "playerId": "8476453",
-    "name": "Nikita Kucherov",
-    "pos": "R",
-    "number": 86
    },
    {
     "playerId": "8482518",
