@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31",
+ "fetched": "2027-01-01",
  "failed": [],
  "teams": {
   "ANA": [
@@ -912,6 +912,12 @@
     "name": "Dustin Wolf",
     "pos": "G",
     "number": 32
+   },
+   {
+    "playerId": "8485012",
+    "name": "Kirill Zarubin",
+    "pos": "G",
+    "number": 40
    }
   ],
   "CHI": [
@@ -1510,12 +1516,6 @@
     "number": 54
    },
    {
-    "playerId": "8476434",
-    "name": "John Gibson",
-    "pos": "G",
-    "number": 36
-   },
-   {
     "playerId": "8478470",
     "name": "Samuel Montembeault",
     "pos": "G",
@@ -1970,12 +1970,6 @@
     "name": "Anton Forsberg",
     "pos": "G",
     "number": 31
-   },
-   {
-    "playerId": "8484857",
-    "name": "Carter George",
-    "pos": "G",
-    "number": 70
    },
    {
     "playerId": "8475311",
@@ -2630,6 +2624,12 @@
     "number": 12
    },
    {
+    "playerId": "8480853",
+    "name": "Liam Foudy",
+    "pos": "C",
+    "number": 43
+   },
+   {
     "playerId": "8482476",
     "name": "Emil Heineman",
     "pos": "L",
@@ -2688,6 +2688,12 @@
     "name": "Tony DeAngelo",
     "pos": "D",
     "number": 77
+   },
+   {
+    "playerId": "8483448",
+    "name": "Isaiah George",
+    "pos": "D",
+    "number": 36
    },
    {
     "playerId": "8477018",
@@ -2810,12 +2816,6 @@
     "name": "Gabe Perreault",
     "pos": "R",
     "number": 94
-   },
-   {
-    "playerId": "8479390",
-    "name": "Taylor Raddysh",
-    "pos": "R",
-    "number": 14
    },
    {
     "playerId": "8482460",
@@ -3816,12 +3816,6 @@
   ],
   "TBL": [
    {
-    "playerId": "8481720",
-    "name": "Nick Abruzzese",
-    "pos": "C",
-    "number": 80
-   },
-   {
     "playerId": "8478519",
     "name": "Anthony Cirelli",
     "pos": "C",
@@ -3892,12 +3886,6 @@
     "name": "Sam O'Reilly",
     "pos": "R",
     "number": 23
-   },
-   {
-    "playerId": "8481592",
-    "name": "Jakob Pelletier",
-    "pos": "L",
-    "number": 22
    },
    {
     "playerId": "8478010",
@@ -4508,6 +4496,12 @@
     "number": 48
    },
    {
+    "playerId": "8482125",
+    "name": "Alexander Holtz",
+    "pos": "R",
+    "number": 10
+   },
+   {
     "playerId": "8479353",
     "name": "Brett Howden",
     "pos": "C",
@@ -4538,12 +4532,6 @@
     "number": 95
    },
    {
-    "playerId": "8480007",
-    "name": "Jonas Rondbjerg",
-    "pos": "R",
-    "number": 46
-   },
-   {
     "playerId": "8475913",
     "name": "Mark Stone",
     "pos": "R",
@@ -4566,12 +4554,6 @@
     "name": "Noah Hanifin",
     "pos": "D",
     "number": 15
-   },
-   {
-    "playerId": "8485138",
-    "name": "Viliam Kmec",
-    "pos": "D",
-    "number": 74
    },
    {
     "playerId": "8478468",
